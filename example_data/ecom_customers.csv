@@ -1,0 +1,1501 @@
+customer_id,first_name,last_name,email_address,phone,gender,date_of_birth,city,state_province,country_code,registration_date,subscription_tier,is_active,lifetime_spend,loyalty_points,referral_source
+C-000001,Ethan,Lopez,ethanlopez6719@hey.com,+1-745-351-9164,F,1979-07-27,Charlotte,NC,US,2023-09-15,pro,False,10560.9,34036,organic
+C-000002,Noah,Robinson,noah_robinson959@outlook.com,+1-677-227-3276,F,1995-01-06,Phoenix,AZ,US,2024-12-24,pro,True,11904.88,21330,social
+C-000003,Aiden,Lee,aiden.lee3351@gmail.com,+1-980-119-5241,,1988-08-21,Charlotte,NC,US,2023-03-15,enterprise,False,1680.52,42777,partner
+C-000004,Olivia,Thomas,olivia.thomas6043@protonmail.com,+1-843-244-5291,F,1990-04-04,Miami,FL,US,2024-01-19,pro,True,12918.53,44831,
+C-000005,Ivy,Perez,ivy.perez71@yahoo.com,+1-441-458-4744,M,,San Diego,CA,US,2022-05-15,pro,True,10425.63,39433,paid_ad
+C-000006,Ethan,King,ethan.king4938@outlook.com,+1-778-777-5096,F,2004-06-05,Atlanta,GA,US,2024-04-29,basic,True,11764.76,11542,partner
+C-000007,Olivia,Lee,olivialee1203@gmail.com,+1-730-228-4444,,1967-11-19,Portland,OR,US,2022-04-04,basic,True,7320.75,47961,referral
+C-000008,Karen,Garcia,karengarcia1769@icloud.com,,M,1960-01-16,Phoenix,AZ,US,2022-08-02,free,True,433.8,4029,organic
+C-000009,Nora,Flores,nora_flores3051@protonmail.com,+1-950-564-8194,F,1979-06-29,San Diego,CA,US,2023-03-02,enterprise,False,13000.45,27421,partner
+C-000010,Ivy,Wilson,ivy.wilson2940@outlook.com,+1-215-222-6494,,1980-01-01,San Antonio,TX,US,2023-10-01,enterprise,True,3212.73,30449,partner
+C-000011,Fiona,Scott,fiona.scott8353@outlook.com,+1-461-782-3582,NB,,Los Angeles,CA,US,2024-06-02,free,True,1012.68,8731,referral
+C-000012,Bob,Perez,bob.perez5946@protonmail.com,+1-703-728-6346,,,Denver,CO,US,2023-06-01,free,True,5451.32,41724,referral
+C-000013,Gavin,Miller,gavin_miller3784@gmail.com,+1-780-240-4479,M,1969-09-10,Los Angeles,CA,US,2024-06-11,enterprise,True,14149.1,46258,
+C-000014,Rita,Ramirez,rita.ramirez8427@gmail.com,,F,1996-07-04,Detroit,MI,US,2022-11-23,enterprise,False,11827.8,42251,referral
+C-000015,Julia,Jackson,juliajackson1825@protonmail.com,+1-488-425-9214,,1981-05-10,Austin,TX,US,2024-01-01,pro,True,6317.62,30632,partner
+C-000016,Tina,Jackson,tina_jackson6236@hey.com,+1-623-630-3205,M,1985-07-22,San Diego,CA,US,2024-08-17,basic,True,7578.29,30379,partner
+C-000017,Rita,Jackson,ritajackson4619@yahoo.com,+1-691-926-6976,,1993-08-26,Dallas,TX,US,2024-11-27,free,True,1520.45,40124,paid_ad
+C-000018,Mia,Jones,miajones4284@hey.com,+1-393-973-8112,M,,Charlotte,NC,US,2023-06-05,enterprise,True,1039.95,8139,organic
+C-000019,Luna,Moore,luna.moore9569@yahoo.com,,M,1972-05-09,Phoenix,AZ,US,2024-02-29,enterprise,True,14643.04,22185,social
+C-000020,Vince,Perez,vinceperez4568@protonmail.com,,M,,Detroit,MI,US,2023-04-28,pro,True,13194.68,35963,referral
+C-000021,Bella,Wright,bellawright3806@outlook.com,,F,1969-10-29,San Diego,CA,US,2022-09-15,enterprise,False,6305.93,31148,referral
+C-000022,Rita,White,rita_white9529@protonmail.com,+1-861-132-5647,NB,,Miami,FL,US,2023-12-13,enterprise,True,7547.46,23838,referral
+C-000023,Eve,Allen,eve.allen7203@protonmail.com,+1-206-244-2886,F,1985-04-10,Detroit,MI,US,2023-07-04,free,True,10065.71,30313,referral
+C-000024,Harper,Allen,harper_allen4807@icloud.com,,NB,,Dallas,TX,US,2023-10-04,enterprise,True,4633.22,20564,paid_ad
+C-000025,Vince,Williams,vince_williams2473@gmail.com,+1-835-423-6163,NB,,Phoenix,AZ,US,2023-06-19,pro,True,7961.67,10458,organic
+C-000026,Ethan,Taylor,ethan.taylor2182@yahoo.com,+1-663-468-7798,,1971-03-15,Boston,MA,US,2022-04-21,pro,False,6753.1,455,
+C-000027,Marco,King,marco.king1902@icloud.com,+1-618-607-7493,F,1979-10-30,Atlanta,GA,US,2024-06-24,free,True,12601.14,41942,partner
+C-000028,Eve,Moore,eve.moore5362@protonmail.com,+1-686-980-5492,NB,1993-08-29,Houston,TX,US,2024-01-28,pro,True,277.8,34375,
+C-000029,Bella,Hernandez,bella.hernandez4422@gmail.com,,M,,Phoenix,AZ,US,2023-01-22,basic,True,13419.38,17928,organic
+C-000030,Jack,Williams,jackwilliams6065@icloud.com,,M,1961-02-24,Austin,TX,US,2024-01-06,enterprise,True,9316.21,15911,organic
+C-000031,Jack,Thompson,jack.thompson6010@protonmail.com,,,,Austin,TX,US,2022-01-07,free,False,11684.37,30133,organic
+C-000032,Frank,Anderson,frankanderson7648@yahoo.com,+1-402-336-8716,F,1967-01-11,New York,NY,US,2022-06-14,enterprise,False,11286.64,34223,paid_ad
+C-000033,Jack,Thomas,jack_thomas327@hey.com,+1-942-231-5515,F,1981-06-26,Portland,OR,US,2023-02-06,enterprise,True,12439.05,10336,social
+C-000034,Yara,Lewis,yaralewis4289@icloud.com,,NB,,Charlotte,NC,US,2022-08-30,pro,True,5201.46,8038,partner
+C-000035,Mia,Rodriguez,mia.rodriguez9950@icloud.com,+1-937-885-7712,,2003-09-11,Minneapolis,MN,US,2022-10-15,pro,False,4797.88,40328,partner
+C-000036,Pete,Lopez,petelopez7538@hey.com,+1-245-412-3667,M,1984-07-25,Dallas,TX,US,2024-04-27,basic,True,8524.53,44719,partner
+C-000037,Bella,Robinson,bella_robinson8560@outlook.com,+1-216-732-4292,M,1978-03-23,Portland,OR,US,2024-11-29,pro,True,6406.69,5464,referral
+C-000038,Ethan,Scott,ethanscott5602@gmail.com,,NB,,Atlanta,GA,US,2023-09-06,free,False,10237.14,44203,referral
+C-000039,Karen,Hernandez,karen.hernandez8770@outlook.com,+1-943-434-6595,,1976-09-09,Chicago,IL,US,2023-06-12,enterprise,True,11444.83,29518,organic
+C-000040,Gavin,Williams,gavin.williams3340@gmail.com,+1-310-706-3296,NB,1967-04-03,Los Angeles,CA,US,2024-04-28,basic,True,1536.25,1038,
+C-000041,Grace,Scott,grace.scott7817@yahoo.com,,,1991-08-25,Dallas,TX,US,2024-11-19,enterprise,True,430.15,48741,partner
+C-000042,Caleb,White,caleb_white2441@gmail.com,+1-879-227-3679,F,1980-02-07,Seattle,WA,US,2024-04-13,pro,False,12850.89,26050,referral
+C-000043,Wendy,Wilson,wendy.wilson4055@gmail.com,+1-312-814-5092,M,1997-10-21,Phoenix,AZ,US,2024-02-29,basic,True,14845.4,3911,paid_ad
+C-000044,Noah,Lee,noahlee3798@gmail.com,+1-704-359-8905,M,1975-07-26,Miami,FL,US,2023-03-22,pro,True,8380.69,2459,social
+C-000045,Aiden,Lee,aiden.lee2827@outlook.com,+1-885-826-5325,M,1971-09-27,Atlanta,GA,US,2024-03-17,free,False,8822.68,43740,paid_ad
+C-000046,Fiona,Anderson,fionaanderson6170@outlook.com,,F,1976-05-18,New York,NY,US,2024-02-19,pro,False,13983.47,5245,referral
+C-000047,Pete,Moore,pete_moore6088@protonmail.com,+1-826-152-1232,M,,Phoenix,AZ,US,2023-09-18,enterprise,True,13086.57,34020,referral
+C-000048,Nora,Thomas,norathomas8260@gmail.com,+1-276-200-1403,F,,Minneapolis,MN,US,2024-08-27,free,False,13011.86,18881,social
+C-000049,Marco,Flores,marcoflores1931@yahoo.com,+1-617-173-1913,M,,Los Angeles,CA,US,2024-10-26,free,True,495.87,16723,
+C-000050,Frank,Miller,frank_miller7802@protonmail.com,,M,1972-09-09,Charlotte,NC,US,2024-05-26,basic,True,2637.2,41498,partner
+C-000051,Jack,Gonzalez,jackgonzalez4894@protonmail.com,+1-655-468-1455,NB,2004-04-28,San Diego,CA,US,2022-04-08,free,True,14106.88,21244,referral
+C-000052,Xander,Wilson,xander_wilson8596@yahoo.com,+1-475-321-8310,F,,Miami,FL,US,2022-03-04,basic,True,11183.73,2219,organic
+C-000053,Grace,Sanchez,grace_sanchez3954@yahoo.com,+1-814-597-8142,M,,Orlando,FL,US,2022-04-29,enterprise,True,14390.65,39097,partner
+C-000054,Marco,Robinson,marco_robinson3288@yahoo.com,+1-955-503-6229,,,Portland,OR,US,2022-08-07,pro,True,12598.97,19264,social
+C-000055,Marco,Miller,marco_miller6954@protonmail.com,,M,2001-05-21,Denver,CO,US,2024-08-19,pro,True,845.28,2438,social
+C-000056,Nora,White,nora.white1347@gmail.com,,M,1990-02-07,Nashville,TN,US,2023-03-10,basic,True,510.21,176,organic
+C-000057,Eve,Miller,eve.miller9681@outlook.com,+1-482-115-7992,M,1968-10-02,Portland,OR,US,2022-03-02,enterprise,True,4764.05,23973,referral
+C-000058,Diana,Clark,dianaclark821@protonmail.com,+1-648-123-3788,M,,Houston,TX,US,2024-06-30,basic,True,2866.5,23519,organic
+C-000059,Olivia,Harris,olivia.harris6431@gmail.com,+1-628-367-7089,,2003-07-10,New York,NY,US,2022-08-05,enterprise,True,186.62,48310,
+C-000060,Ivy,Hill,ivy_hill7586@hey.com,+1-622-731-9460,NB,1982-08-03,Denver,CO,US,2024-11-24,basic,True,1179.98,25432,organic
+C-000061,Sam,King,sam_king7509@gmail.com,+1-792-724-7263,M,1972-09-26,Boston,MA,US,2022-06-05,free,True,13597.72,15783,social
+C-000062,Carol,Perez,carol_perez2366@outlook.com,+1-645-728-7346,,1991-07-30,Detroit,MI,US,2023-11-27,free,True,3210.43,45441,
+C-000063,Wendy,Gonzalez,wendy.gonzalez2528@hey.com,+1-958-581-4776,NB,1993-06-22,Dallas,TX,US,2023-11-21,basic,True,6948.65,617,paid_ad
+C-000064,Mia,Thomas,mia.thomas7368@protonmail.com,+1-912-568-7423,NB,,Atlanta,GA,US,2023-10-03,basic,True,7473.95,37441,referral
+C-000065,Tina,Brown,tina_brown2809@yahoo.com,+1-853-315-3607,NB,1962-05-22,Charlotte,NC,US,2023-12-08,free,False,1537.67,6277,paid_ad
+C-000066,Vince,Robinson,vince_robinson2460@protonmail.com,+1-811-142-3258,NB,1967-01-19,Miami,FL,US,2022-09-05,pro,False,4766.74,1619,referral
+C-000067,Ivy,Miller,ivy.miller8696@protonmail.com,+1-516-814-1789,,,Chicago,IL,US,2023-01-17,free,True,13314.71,44757,paid_ad
+C-000068,Sam,Jones,samjones709@outlook.com,+1-335-156-9421,M,2002-10-10,Los Angeles,CA,US,2022-06-17,basic,False,1477.21,23607,organic
+C-000069,Pete,Martinez,pete_martinez4493@hey.com,+1-971-487-5115,M,,Denver,CO,US,2022-05-17,free,True,13030.7,13332,
+C-000070,Eve,Jackson,eve.jackson8259@protonmail.com,+1-501-786-3319,,1963-07-31,Minneapolis,MN,US,2022-08-09,enterprise,True,7003.39,17310,partner
+C-000071,Zane,Gonzalez,zanegonzalez623@icloud.com,,,1961-09-14,Charlotte,NC,US,2023-12-15,enterprise,True,14307.37,40568,social
+C-000072,Diana,Scott,dianascott1892@outlook.com,+1-241-310-2885,F,,Detroit,MI,US,2024-09-08,enterprise,True,8343.01,46711,organic
+C-000073,Alice,Davis,alice_davis2438@yahoo.com,+1-507-892-4164,NB,1994-05-23,Boston,MA,US,2023-07-05,free,True,9447.82,9488,partner
+C-000074,Grace,Anderson,grace.anderson6205@yahoo.com,+1-514-198-8760,F,1966-03-11,Los Angeles,CA,US,2024-11-07,pro,True,13121.22,30905,social
+C-000075,Marco,Wilson,marcowilson4340@hey.com,+1-260-176-2518,NB,2001-06-07,San Diego,CA,US,2024-11-18,free,True,12557.68,36543,paid_ad
+C-000076,Karen,Miller,karenmiller2368@yahoo.com,+1-495-343-6437,M,1989-04-17,Houston,TX,US,2024-03-30,basic,True,14655.36,9538,referral
+C-000077,Yara,Johnson,yara_johnson520@hey.com,+1-708-372-4829,NB,1964-05-24,Seattle,WA,US,2023-04-22,enterprise,True,9777.51,6473,referral
+C-000078,Karen,Johnson,karen.johnson9818@yahoo.com,+1-802-394-1086,,1984-01-08,New York,NY,US,2022-11-27,pro,True,7627.72,5035,partner
+C-000079,Ian,Garcia,iangarcia8155@gmail.com,+1-819-661-9731,,2001-03-18,Austin,TX,US,2022-08-30,basic,False,8143.62,41085,social
+C-000080,Caleb,Smith,caleb.smith4029@icloud.com,,F,,Charlotte,NC,US,2022-07-25,free,True,5827.06,44876,referral
+C-000081,Xander,White,xander.white9760@yahoo.com,+1-327-319-3446,F,1961-01-02,New York,NY,US,2024-09-17,enterprise,True,4064.92,48871,paid_ad
+C-000082,Frank,Harris,frank.harris8272@outlook.com,+1-587-696-2654,M,1962-10-03,Charlotte,NC,US,2024-07-09,basic,False,717.03,29670,organic
+C-000083,Grace,Flores,graceflores4008@yahoo.com,+1-494-540-3371,M,,Houston,TX,US,2023-01-23,pro,True,11849.96,570,
+C-000084,Eve,Miller,evemiller6481@hey.com,+1-371-175-1933,M,1970-03-30,Atlanta,GA,US,2023-01-17,basic,True,4481.76,40949,referral
+C-000085,Sam,Davis,sam.davis7124@yahoo.com,+1-982-897-2930,NB,1985-07-28,Minneapolis,MN,US,2022-04-28,free,False,3177.58,34269,social
+C-000086,Diana,Lopez,diana.lopez7520@protonmail.com,+1-992-800-3668,NB,1998-06-20,Charlotte,NC,US,2023-06-20,enterprise,False,1502.31,3397,referral
+C-000087,Xander,Harris,xander.harris7904@gmail.com,+1-507-337-2262,F,,Seattle,WA,US,2023-08-13,enterprise,True,8390.02,29910,social
+C-000088,Carol,Jackson,carol.jackson3122@icloud.com,+1-825-174-2210,NB,2001-07-24,Miami,FL,US,2022-07-09,free,True,2402.9,17974,referral
+C-000089,Alice,Lee,alice_lee9866@outlook.com,+1-349-630-5656,M,1996-02-02,Atlanta,GA,US,2022-07-02,pro,True,6394.51,26202,organic
+C-000090,Jack,Walker,jackwalker3203@hey.com,+1-983-205-3081,NB,1971-07-22,Minneapolis,MN,US,2024-08-25,free,False,11623.2,43205,
+C-000091,Leo,Jackson,leo_jackson522@gmail.com,+1-298-423-9568,F,1977-09-07,Nashville,TN,US,2024-05-20,pro,True,64.2,37313,organic
+C-000092,Ethan,Clark,ethan_clark9404@yahoo.com,+1-604-442-3009,M,2003-06-06,New York,NY,US,2022-09-17,basic,True,12461.03,2007,
+C-000093,Yara,Miller,yaramiller6154@gmail.com,+1-694-749-3486,F,1961-06-09,San Antonio,TX,US,2022-11-23,free,True,14847.76,21340,referral
+C-000094,Gavin,Lee,gavin_lee1624@outlook.com,+1-609-644-9038,M,1964-01-18,Portland,OR,US,2024-04-15,basic,False,10750.58,45766,
+C-000095,Julia,Moore,julia_moore986@outlook.com,,M,1985-07-12,Atlanta,GA,US,2023-02-24,enterprise,False,2007.37,45310,
+C-000096,Fiona,Clark,fiona.clark8684@icloud.com,,M,1987-06-20,Detroit,MI,US,2023-12-26,pro,True,1138.43,40842,organic
+C-000097,Alice,Torres,alicetorres7552@outlook.com,+1-905-351-2181,M,1988-12-15,Atlanta,GA,US,2024-03-13,enterprise,True,10295.93,7949,organic
+C-000098,Quinn,Garcia,quinngarcia3068@yahoo.com,,,1966-05-09,Miami,FL,US,2023-10-28,pro,True,13578.15,10133,social
+C-000099,Pete,Williams,pete_williams4304@hey.com,+1-314-308-2225,,1962-05-30,Miami,FL,US,2022-07-22,enterprise,True,3950.27,29010,paid_ad
+C-000100,Diana,Hill,dianahill169@icloud.com,,NB,1978-07-24,Atlanta,GA,US,2024-07-06,enterprise,True,8674.76,1465,partner
+C-000101,Frank,Walker,frank_walker9377@hey.com,+1-430-991-8189,,1966-10-07,Los Angeles,CA,US,2024-04-11,pro,True,14791.68,6169,partner
+C-000102,Sam,Jones,sam.jones7839@gmail.com,,NB,1995-06-04,Boston,MA,US,2023-05-04,enterprise,True,14702.76,13508,social
+C-000103,Bob,Scott,bob_scott2289@protonmail.com,+1-380-686-7270,M,1994-07-13,Seattle,WA,US,2024-03-17,free,True,237.12,45352,partner
+C-000104,Mia,Lewis,mia_lewis5336@icloud.com,,F,,Phoenix,AZ,US,2024-11-11,enterprise,True,4131.85,3438,social
+C-000105,Marco,Young,marco_young2811@icloud.com,,F,2001-12-04,Boston,MA,US,2024-02-13,basic,True,12998.24,4278,referral
+C-000106,Rita,Clark,ritaclark435@yahoo.com,,M,2002-05-25,San Diego,CA,US,2022-10-28,free,True,12389.86,6732,referral
+C-000107,Karen,Taylor,karen.taylor7928@icloud.com,+1-303-467-2498,F,,Minneapolis,MN,US,2023-07-21,free,True,8138.81,32382,referral
+C-000108,Fiona,Hill,fionahill5388@gmail.com,,,1979-09-30,Miami,FL,US,2023-12-20,free,True,4114.04,49096,paid_ad
+C-000109,Harper,Ramirez,harperramirez9401@hey.com,+1-503-692-8610,NB,,Minneapolis,MN,US,2023-02-17,free,False,7096.61,46387,partner
+C-000110,Marco,Robinson,marco.robinson3415@protonmail.com,+1-775-638-7538,M,1993-03-16,Los Angeles,CA,US,2023-06-23,free,True,5049.42,9900,organic
+C-000111,Nora,Wilson,nora_wilson7270@outlook.com,+1-446-566-7876,F,1964-02-06,Seattle,WA,US,2022-11-05,basic,True,541.21,9894,paid_ad
+C-000112,Fiona,Robinson,fiona_robinson8646@hey.com,,F,1979-02-25,Boston,MA,US,2023-11-05,basic,True,7333.5,22751,
+C-000113,Pete,Thomas,pete_thomas2542@gmail.com,+1-664-530-4315,F,,San Diego,CA,US,2024-08-02,enterprise,True,2282.53,38212,paid_ad
+C-000114,Harper,Brown,harperbrown6460@outlook.com,,,1989-04-23,Boston,MA,US,2023-06-17,pro,True,2778.25,24158,partner
+C-000115,Zane,Flores,zane.flores3212@gmail.com,,,1967-03-27,Nashville,TN,US,2024-12-08,free,True,293.53,23832,partner
+C-000116,Marco,Taylor,marcotaylor5128@gmail.com,+1-431-932-4597,F,2002-02-20,San Antonio,TX,US,2022-08-10,free,False,7395.03,8605,partner
+C-000117,Leo,Taylor,leo_taylor2917@hey.com,+1-944-821-5627,F,1984-05-16,Dallas,TX,US,2022-09-28,free,True,11454.11,15672,organic
+C-000118,Bob,Wilson,bob.wilson3730@yahoo.com,,M,,Orlando,FL,US,2023-03-07,free,True,5607.0,22332,referral
+C-000119,Kyle,Miller,kyle_miller7025@icloud.com,+1-644-533-7634,,2000-03-28,San Diego,CA,US,2023-08-06,free,True,7599.22,6172,partner
+C-000120,Ethan,Allen,ethan.allen8850@yahoo.com,,F,1976-02-18,Phoenix,AZ,US,2022-04-21,pro,True,1711.48,49059,paid_ad
+C-000121,Mia,Flores,miaflores818@icloud.com,+1-379-467-1304,NB,1970-10-20,Detroit,MI,US,2023-03-17,free,False,4775.11,28151,organic
+C-000122,Rita,Perez,ritaperez5734@yahoo.com,+1-296-959-3337,F,1974-10-30,Phoenix,AZ,US,2022-08-31,enterprise,False,4361.48,6446,
+C-000123,Hank,Hernandez,hankhernandez9283@yahoo.com,+1-673-658-9960,NB,1964-02-09,Detroit,MI,US,2023-05-14,pro,True,12734.22,38317,partner
+C-000124,Frank,Rodriguez,frank_rodriguez7174@yahoo.com,+1-558-279-9789,NB,,Boston,MA,US,2022-04-09,basic,True,1396.51,46508,paid_ad
+C-000125,Nora,Clark,nora.clark3856@gmail.com,,M,2004-03-11,Dallas,TX,US,2023-11-28,pro,True,8808.33,2435,social
+C-000126,Ivy,Anderson,ivyanderson6994@yahoo.com,+1-619-921-9628,NB,1968-12-27,Chicago,IL,US,2022-07-28,pro,True,844.68,41562,organic
+C-000127,Harper,Jones,harperjones8673@protonmail.com,+1-460-976-6770,F,1970-05-25,Houston,TX,US,2023-06-24,pro,True,13916.71,48202,
+C-000128,Bella,Lee,bellalee8253@outlook.com,+1-427-621-4804,F,1987-11-20,Denver,CO,US,2022-05-19,enterprise,True,2088.47,6683,
+C-000129,Olivia,Thomas,olivia.thomas2388@yahoo.com,+1-428-400-1790,F,1998-10-10,Los Angeles,CA,US,2022-10-03,enterprise,True,7272.92,24794,referral
+C-000130,Harper,White,harper_white5041@yahoo.com,+1-588-155-2325,M,2005-01-13,Austin,TX,US,2023-12-26,pro,True,12558.58,38552,partner
+C-000131,Gavin,Martin,gavinmartin2502@yahoo.com,+1-361-243-1759,NB,1980-12-01,Seattle,WA,US,2022-06-29,pro,True,4662.13,3965,organic
+C-000132,Tina,Flores,tina_flores737@gmail.com,+1-565-449-6351,,1981-07-13,Detroit,MI,US,2023-02-10,basic,True,12940.63,30188,social
+C-000133,Fiona,Brown,fionabrown4720@yahoo.com,+1-278-230-5043,,,Chicago,IL,US,2023-04-26,basic,True,12651.84,35721,referral
+C-000134,Jack,Brown,jack.brown1639@protonmail.com,+1-848-443-9686,M,1963-08-23,Seattle,WA,US,2022-06-02,free,True,11264.31,12417,paid_ad
+C-000135,Rita,King,rita_king8469@hey.com,+1-714-118-9842,M,,Austin,TX,US,2022-01-09,enterprise,True,8397.04,35486,
+C-000136,David,Nguyen,davidnguyen1068@icloud.com,+1-873-509-4878,NB,1962-07-19,Houston,TX,US,2023-10-15,basic,True,6176.35,23204,social
+C-000137,Aiden,Martinez,aiden.martinez49@gmail.com,,M,1972-02-15,Miami,FL,US,2023-01-15,pro,True,4710.61,23967,organic
+C-000138,Wendy,Sanchez,wendy_sanchez2156@outlook.com,+1-438-958-4160,NB,1981-05-01,Dallas,TX,US,2022-10-13,free,True,8318.2,31373,referral
+C-000139,Ivy,Lewis,ivy_lewis5180@icloud.com,+1-239-905-5978,F,,Denver,CO,US,2022-07-28,pro,False,10262.08,35124,social
+C-000140,Alice,Gonzalez,alice_gonzalez1305@gmail.com,+1-876-939-1865,F,1973-07-24,Minneapolis,MN,US,2024-03-29,enterprise,True,790.98,22439,paid_ad
+C-000141,Grace,King,grace_king9757@outlook.com,+1-258-270-2194,F,1975-05-06,Atlanta,GA,US,2022-01-03,basic,False,13892.81,16574,referral
+C-000142,Bob,Wilson,bob_wilson1397@yahoo.com,+1-469-260-7807,F,1985-12-26,Seattle,WA,US,2022-05-23,basic,True,2108.64,29531,paid_ad
+C-000143,Karen,Williams,karen.williams8734@icloud.com,+1-547-637-4570,M,1968-05-30,Charlotte,NC,US,2023-11-27,enterprise,False,7067.44,45733,paid_ad
+C-000144,Quinn,Walker,quinn_walker9201@hey.com,+1-461-853-1292,,1974-12-29,Detroit,MI,US,2023-04-13,free,False,5806.48,47818,
+C-000145,Leo,Allen,leo_allen3719@hey.com,+1-784-818-4249,,1995-12-20,Seattle,WA,US,2024-02-25,enterprise,False,3311.06,49335,paid_ad
+C-000146,Eve,Garcia,eve_garcia1657@gmail.com,+1-729-515-2725,,,New York,NY,US,2022-02-26,basic,True,13137.51,27270,social
+C-000147,Diana,Hill,diana_hill3161@outlook.com,+1-444-376-7450,F,1988-07-21,Phoenix,AZ,US,2022-04-14,pro,True,14872.15,31471,organic
+C-000148,Julia,Rodriguez,julia_rodriguez7504@gmail.com,+1-237-667-3555,NB,1967-02-25,Seattle,WA,US,2024-09-29,free,True,7372.77,14887,
+C-000149,Kyle,Martin,kylemartin805@protonmail.com,+1-829-629-9960,,1998-11-16,Austin,TX,US,2024-06-18,basic,True,13394.18,13847,social
+C-000150,Yara,Lewis,yara_lewis8591@protonmail.com,,F,2000-02-26,Houston,TX,US,2022-05-13,pro,True,3134.45,45617,referral
+C-000151,Quinn,Smith,quinn_smith446@outlook.com,+1-702-131-4202,,,Austin,TX,US,2024-04-13,enterprise,True,3037.73,4241,social
+C-000152,Fiona,Smith,fiona_smith861@hey.com,+1-376-338-5009,F,2005-02-15,Miami,FL,US,2023-10-26,free,False,8188.04,43893,referral
+C-000153,Bob,Wright,bobwright7117@gmail.com,+1-249-582-5149,NB,,San Diego,CA,US,2022-04-10,enterprise,False,2807.44,20787,referral
+C-000154,Yara,Davis,yara.davis3697@yahoo.com,+1-730-179-2210,M,1963-02-14,Los Angeles,CA,US,2022-12-13,enterprise,True,4777.53,35561,paid_ad
+C-000155,Pete,Walker,pete.walker1027@protonmail.com,+1-370-571-2201,,1977-08-28,Dallas,TX,US,2022-08-24,pro,True,13334.57,35115,partner
+C-000156,Julia,Allen,julia_allen5357@outlook.com,+1-506-294-2903,NB,,Austin,TX,US,2023-02-10,enterprise,True,8586.51,47847,paid_ad
+C-000157,Sam,Torres,sam.torres3575@icloud.com,+1-372-238-5149,M,,New York,NY,US,2022-12-12,enterprise,True,11616.98,10628,
+C-000158,Aiden,Clark,aiden.clark9595@outlook.com,+1-765-119-1948,,,Dallas,TX,US,2023-05-21,free,True,13438.42,6071,paid_ad
+C-000159,Vince,White,vince_white3166@hey.com,+1-482-249-8895,,,Orlando,FL,US,2022-12-27,pro,True,8209.33,30895,
+C-000160,Ethan,Jackson,ethan.jackson4286@yahoo.com,+1-376-303-8437,M,1978-12-23,Minneapolis,MN,US,2024-02-03,pro,True,1434.49,25213,
+C-000161,Kyle,Johnson,kyle.johnson6732@hey.com,+1-700-385-2204,M,1987-10-07,Dallas,TX,US,2024-12-28,pro,True,3262.51,45781,paid_ad
+C-000162,Hank,Moore,hank.moore1740@outlook.com,+1-204-958-8731,M,1981-12-10,Nashville,TN,US,2024-01-24,enterprise,True,12078.0,10795,social
+C-000163,Alice,Gonzalez,alice_gonzalez2367@gmail.com,+1-577-282-6400,,2003-02-19,Charlotte,NC,US,2024-01-14,enterprise,True,2100.44,47556,partner
+C-000164,Yara,Johnson,yarajohnson9818@icloud.com,,NB,1975-02-17,Atlanta,GA,US,2024-06-01,basic,False,6462.19,29775,referral
+C-000165,David,Allen,david.allen5323@icloud.com,,F,1985-07-09,Denver,CO,US,2023-06-26,basic,True,11139.61,15535,referral
+C-000166,Rita,Young,ritayoung2624@outlook.com,+1-967-429-9920,,,Denver,CO,US,2024-12-12,basic,True,2068.58,43949,social
+C-000167,Yara,Thomas,yarathomas9963@icloud.com,+1-747-852-2921,M,1982-09-01,Austin,TX,US,2024-03-23,enterprise,True,909.98,44938,paid_ad
+C-000168,Karen,Sanchez,karen_sanchez9300@gmail.com,+1-260-720-2476,F,1965-06-13,Minneapolis,MN,US,2023-09-07,basic,False,3716.14,43903,partner
+C-000169,Tina,Lopez,tinalopez6414@protonmail.com,+1-626-999-7792,F,1996-07-31,Minneapolis,MN,US,2024-06-15,basic,True,4749.05,17785,paid_ad
+C-000170,Vince,Rodriguez,vince.rodriguez7217@hey.com,,,,Houston,TX,US,2022-09-24,pro,True,11108.41,29976,social
+C-000171,Hank,Sanchez,hanksanchez7238@hey.com,+1-631-254-1737,F,,Nashville,TN,US,2023-07-13,free,True,12929.62,12492,
+C-000172,Kyle,Scott,kyle_scott3142@protonmail.com,+1-824-262-1166,,,Orlando,FL,US,2023-06-06,free,True,2539.55,35548,social
+C-000173,Aiden,Robinson,aiden.robinson7807@gmail.com,+1-869-211-8894,,2000-11-19,San Antonio,TX,US,2022-05-12,pro,True,11239.26,6275,partner
+C-000174,Hank,Rodriguez,hank_rodriguez315@protonmail.com,+1-281-136-8797,F,,Nashville,TN,US,2022-03-15,enterprise,False,8228.25,48025,social
+C-000175,Rita,Lee,rita.lee1061@outlook.com,+1-898-956-2033,,1964-12-30,Seattle,WA,US,2023-11-26,free,True,4493.33,5974,social
+C-000176,David,Thompson,david.thompson183@outlook.com,+1-966-901-9833,M,1960-09-03,Atlanta,GA,US,2023-06-19,pro,True,10067.55,16466,
+C-000177,Jack,Smith,jack_smith8644@yahoo.com,+1-614-115-9919,M,1984-12-11,New York,NY,US,2023-11-16,pro,True,4093.58,36763,organic
+C-000178,Nora,Lewis,nora.lewis3873@protonmail.com,+1-797-379-4842,,1987-04-14,San Diego,CA,US,2022-02-16,free,True,2462.08,9563,partner
+C-000179,Julia,Jones,julia.jones258@hey.com,+1-712-690-7475,M,,Miami,FL,US,2024-10-18,pro,True,6949.29,1203,
+C-000180,Xander,Rodriguez,xander_rodriguez9024@icloud.com,+1-789-302-8491,,,Portland,OR,US,2023-05-06,pro,True,8271.97,28723,social
+C-000181,David,Thomas,davidthomas7973@protonmail.com,,NB,,Charlotte,NC,US,2023-05-20,basic,True,14573.91,34370,referral
+C-000182,Fiona,Martinez,fiona.martinez7833@hey.com,+1-721-724-4977,,,Austin,TX,US,2022-09-12,free,True,1865.61,20408,referral
+C-000183,Tina,Anderson,tina_anderson3913@protonmail.com,+1-491-629-2809,F,1973-07-12,Seattle,WA,US,2024-06-07,enterprise,True,6029.46,18993,referral
+C-000184,Uma,Jackson,uma_jackson6474@yahoo.com,+1-936-300-6335,F,1996-03-24,Miami,FL,US,2024-06-28,basic,False,1441.25,3851,organic
+C-000185,Caleb,Brown,caleb_brown4983@icloud.com,,,1999-11-26,Orlando,FL,US,2024-10-19,basic,True,8656.06,1460,paid_ad
+C-000186,Vince,Sanchez,vincesanchez8641@yahoo.com,,NB,1994-08-12,Seattle,WA,US,2024-02-18,basic,False,8976.78,20067,referral
+C-000187,Tina,Rodriguez,tina.rodriguez4148@yahoo.com,,M,,San Antonio,TX,US,2022-03-27,enterprise,True,1884.68,14578,organic
+C-000188,Jack,Rodriguez,jack.rodriguez4660@gmail.com,+1-569-762-4211,NB,,Phoenix,AZ,US,2023-12-26,free,True,14472.7,21222,paid_ad
+C-000189,Julia,Williams,julia.williams9225@protonmail.com,+1-835-333-7331,,,Boston,MA,US,2023-07-01,basic,False,10483.48,32412,paid_ad
+C-000190,Yara,Thompson,yara.thompson2454@yahoo.com,+1-318-493-4739,NB,1987-12-03,New York,NY,US,2024-09-27,enterprise,True,11834.56,8332,organic
+C-000191,Ian,Lopez,ianlopez1771@hey.com,+1-273-520-9171,,1974-07-10,Boston,MA,US,2023-05-04,enterprise,True,12409.52,6421,partner
+C-000192,Ivy,Jones,ivyjones1367@icloud.com,+1-985-524-9292,,1988-09-05,Nashville,TN,US,2022-12-06,pro,True,8376.66,1730,partner
+C-000193,Julia,Thompson,juliathompson7226@yahoo.com,+1-201-305-6955,NB,,Phoenix,AZ,US,2022-11-25,free,False,5138.08,4190,social
+C-000194,Olivia,Garcia,olivia.garcia9305@icloud.com,+1-627-436-5444,F,,Nashville,TN,US,2023-03-30,pro,True,13718.57,4578,
+C-000195,Kyle,Young,kyle_young1954@hey.com,,M,1973-04-20,Denver,CO,US,2023-03-01,basic,False,10774.39,33978,organic
+C-000196,Caleb,Brown,caleb_brown232@outlook.com,+1-474-229-3512,NB,1973-05-05,Chicago,IL,US,2022-03-15,pro,True,5862.43,9117,partner
+C-000197,Ivy,Martinez,ivy_martinez1857@gmail.com,+1-401-987-7223,NB,1998-07-23,Miami,FL,US,2024-05-01,pro,True,2555.18,45538,organic
+C-000198,Diana,Smith,diana.smith4430@icloud.com,+1-515-737-9898,NB,1979-11-03,Phoenix,AZ,US,2022-08-31,basic,True,6877.72,43616,organic
+C-000199,Julia,Perez,julia.perez2379@gmail.com,,M,,Portland,OR,US,2022-10-14,enterprise,True,10895.63,11046,partner
+C-000200,Leo,Perez,leoperez7033@hey.com,+1-694-429-9011,,1963-12-06,Houston,TX,US,2023-01-28,free,True,5960.83,24717,
+C-000201,Ethan,Young,ethan.young1583@hey.com,,NB,1986-12-20,Portland,OR,US,2022-10-22,pro,True,3699.15,37934,social
+C-000202,Luna,Torres,luna.torres6845@yahoo.com,+1-380-644-8775,NB,2001-01-08,Dallas,TX,US,2023-09-01,basic,True,11424.69,42556,referral
+C-000203,Wendy,Hernandez,wendyhernandez2669@gmail.com,,M,,San Antonio,TX,US,2024-09-10,free,True,13777.44,28142,organic
+C-000204,Xander,Clark,xander_clark7591@protonmail.com,+1-404-610-9405,M,1997-02-08,Houston,TX,US,2022-12-20,enterprise,True,11696.12,3072,partner
+C-000205,Karen,Hernandez,karenhernandez6738@gmail.com,+1-387-338-6798,M,1972-01-25,Atlanta,GA,US,2023-11-03,enterprise,True,12770.91,47990,referral
+C-000206,Jack,Jackson,jackjackson3341@outlook.com,+1-968-632-4653,M,1973-09-19,Miami,FL,US,2023-08-24,pro,False,8276.76,5427,
+C-000207,Quinn,Scott,quinnscott6380@protonmail.com,+1-900-561-5601,,1977-10-01,Orlando,FL,US,2022-12-24,enterprise,False,9318.07,41285,paid_ad
+C-000208,Pete,Scott,pete_scott8519@gmail.com,+1-663-833-8500,M,1961-04-21,Miami,FL,US,2023-11-26,pro,True,14327.82,7979,referral
+C-000209,Rita,Garcia,rita.garcia435@hey.com,+1-996-894-8158,,,Seattle,WA,US,2022-04-21,enterprise,True,11244.07,41416,paid_ad
+C-000210,Carol,Lee,carol_lee98@hey.com,+1-680-761-8909,,,Houston,TX,US,2022-05-14,pro,False,2363.61,4736,
+C-000211,Noah,Perez,noah.perez5886@icloud.com,+1-973-301-2352,,1991-10-23,Nashville,TN,US,2024-06-25,basic,True,9074.2,48111,referral
+C-000212,Caleb,Brown,caleb.brown3984@gmail.com,+1-298-417-1906,,1997-12-14,Nashville,TN,US,2022-08-03,basic,True,11794.08,249,organic
+C-000213,Vince,Jackson,vince_jackson709@protonmail.com,,NB,1971-09-27,Portland,OR,US,2023-07-29,pro,True,10160.46,25316,social
+C-000214,Fiona,Flores,fionaflores4188@hey.com,+1-944-198-1926,F,,Nashville,TN,US,2022-07-01,basic,False,7426.49,34378,social
+C-000215,Vince,Nguyen,vince.nguyen1479@gmail.com,,,1976-09-28,Seattle,WA,US,2024-12-12,basic,True,11465.48,36757,paid_ad
+C-000216,David,King,david.king1464@gmail.com,+1-601-522-1571,NB,,Chicago,IL,US,2024-04-03,basic,True,14426.06,38532,referral
+C-000217,Karen,Lee,karen_lee6294@gmail.com,+1-905-974-1945,NB,1980-01-19,Los Angeles,CA,US,2023-08-12,pro,False,1654.2,13106,referral
+C-000218,Bob,Flores,bob.flores1416@gmail.com,,M,1999-04-05,Nashville,TN,US,2022-06-22,enterprise,True,12617.09,45817,organic
+C-000219,Alice,Lee,alice_lee4188@outlook.com,,F,1979-11-19,Phoenix,AZ,US,2022-11-07,pro,True,14853.28,7123,partner
+C-000220,Mia,Taylor,mia.taylor9939@gmail.com,+1-794-327-4327,NB,,Austin,TX,US,2022-08-22,free,True,5911.21,17415,social
+C-000221,Jack,Smith,jack.smith9270@outlook.com,+1-745-964-2860,NB,1969-05-09,Chicago,IL,US,2023-08-20,enterprise,True,8697.31,13975,referral
+C-000222,Zane,Ramirez,zane_ramirez6048@gmail.com,+1-875-996-7684,,2004-11-29,San Diego,CA,US,2024-05-26,enterprise,True,4043.65,17400,social
+C-000223,Hank,Sanchez,hank_sanchez5858@gmail.com,+1-593-805-1470,,1996-05-24,Denver,CO,US,2023-09-11,pro,True,1233.01,5865,
+C-000224,Pete,Harris,pete_harris9520@icloud.com,+1-489-675-1759,,1986-02-14,San Diego,CA,US,2023-07-14,free,True,1063.55,4427,social
+C-000225,David,Taylor,david.taylor5213@outlook.com,+1-207-370-2218,M,1978-04-24,Dallas,TX,US,2024-01-12,basic,True,8349.11,30983,social
+C-000226,Uma,Torres,umatorres6362@icloud.com,+1-675-319-9501,M,1994-02-24,Seattle,WA,US,2024-09-18,free,True,1801.34,45577,referral
+C-000227,Uma,Nguyen,umanguyen8179@outlook.com,,,1984-02-14,Orlando,FL,US,2024-04-10,free,True,11239.36,12810,organic
+C-000228,Hank,Young,hank.young5163@gmail.com,+1-937-773-6854,NB,1986-09-12,Denver,CO,US,2024-04-30,free,True,5345.45,28566,partner
+C-000229,Sam,Moore,sam_moore4202@icloud.com,+1-479-996-6301,M,1993-03-17,Atlanta,GA,US,2024-09-14,free,True,3468.13,15337,social
+C-000230,Bella,Lopez,bella.lopez6604@hey.com,+1-289-254-6807,M,1987-01-31,Portland,OR,US,2023-06-14,free,True,297.04,34296,paid_ad
+C-000231,Yara,Lopez,yaralopez7531@icloud.com,,F,1965-07-10,Houston,TX,US,2022-03-07,enterprise,True,7895.35,6229,
+C-000232,Ian,Moore,ianmoore7543@protonmail.com,+1-974-471-4881,,1970-08-28,Houston,TX,US,2023-10-24,enterprise,False,9837.29,1783,paid_ad
+C-000233,Gavin,Jackson,gavin_jackson5831@outlook.com,+1-930-304-9929,M,1995-12-20,Los Angeles,CA,US,2022-02-07,pro,True,9080.91,21774,paid_ad
+C-000234,Diana,Wright,diana_wright2812@gmail.com,+1-356-215-3206,,1969-03-23,Dallas,TX,US,2022-10-02,basic,True,12156.87,28019,social
+C-000235,Nora,Hernandez,nora_hernandez5469@icloud.com,+1-867-585-4872,M,1983-12-07,Atlanta,GA,US,2022-07-16,free,True,11052.66,9001,paid_ad
+C-000236,Zane,Hill,zane_hill1368@protonmail.com,,NB,1970-01-22,Phoenix,AZ,US,2024-01-10,enterprise,True,4044.73,16632,
+C-000237,Sam,Scott,sam_scott9976@gmail.com,+1-586-867-9979,,1968-06-04,New York,NY,US,2023-09-02,enterprise,True,931.75,28107,social
+C-000238,Carol,Garcia,carol_garcia2608@protonmail.com,+1-772-938-4181,M,,Phoenix,AZ,US,2023-08-13,basic,False,9764.23,37727,organic
+C-000239,Julia,Miller,julia.miller4952@gmail.com,+1-389-680-3907,NB,,Orlando,FL,US,2022-11-03,free,True,11742.42,23025,paid_ad
+C-000240,Luna,Thompson,luna_thompson384@icloud.com,+1-705-999-4266,NB,1984-02-19,Dallas,TX,US,2023-03-28,enterprise,True,14941.36,49635,partner
+C-000241,Grace,Williams,grace.williams3453@gmail.com,+1-967-820-2229,,2000-12-08,Austin,TX,US,2024-09-29,pro,True,2093.78,22992,paid_ad
+C-000242,Julia,Gonzalez,julia.gonzalez9193@outlook.com,+1-878-476-4388,M,1970-08-15,Minneapolis,MN,US,2023-12-19,enterprise,True,5586.83,1228,
+C-000243,Luna,Perez,lunaperez5757@outlook.com,,M,1980-08-18,New York,NY,US,2023-09-12,free,True,2894.9,4418,
+C-000244,Ethan,Walker,ethanwalker9342@gmail.com,+1-366-654-4817,M,1968-12-13,San Diego,CA,US,2024-01-21,pro,True,5150.52,21599,social
+C-000245,Olivia,Rodriguez,olivia_rodriguez9672@outlook.com,+1-431-519-3676,M,2005-07-27,Phoenix,AZ,US,2022-03-19,pro,False,7689.78,49728,social
+C-000246,Leo,Clark,leo.clark5454@icloud.com,+1-263-785-1317,M,1982-11-25,Minneapolis,MN,US,2022-08-23,enterprise,True,5666.82,21285,social
+C-000247,Hank,Ramirez,hankramirez3868@outlook.com,,M,,Boston,MA,US,2023-05-05,free,True,6280.33,40179,partner
+C-000248,Karen,Allen,karenallen5278@outlook.com,+1-552-348-5481,F,1966-10-03,Detroit,MI,US,2024-07-19,pro,True,2519.04,30286,organic
+C-000249,Yara,Wright,yara_wright9547@yahoo.com,+1-351-696-7789,F,1995-12-11,Portland,OR,US,2023-11-09,pro,False,11129.89,16790,organic
+C-000250,Zane,Lewis,zane.lewis3196@gmail.com,+1-475-673-2113,,1991-03-06,San Antonio,TX,US,2022-09-30,enterprise,True,10802.17,30435,paid_ad
+C-000251,Xander,Wilson,xander.wilson4985@yahoo.com,,M,,Austin,TX,US,2022-11-19,enterprise,True,11715.2,12001,referral
+C-000252,Bob,Hill,bob_hill9682@outlook.com,+1-511-537-1093,,,Boston,MA,US,2023-03-15,pro,True,5297.55,17329,
+C-000253,Caleb,Perez,caleb.perez3244@icloud.com,+1-388-389-9079,F,1966-07-08,Seattle,WA,US,2022-11-24,free,True,12484.22,45786,paid_ad
+C-000254,Hank,Anderson,hank.anderson2918@icloud.com,+1-485-171-4119,NB,1993-05-22,Chicago,IL,US,2024-11-24,basic,False,7083.03,830,social
+C-000255,Ivy,Lopez,ivy_lopez7212@outlook.com,,,,Detroit,MI,US,2024-08-18,enterprise,True,287.83,43843,social
+C-000256,Eve,Jackson,eve_jackson2916@yahoo.com,+1-759-148-1316,,,Los Angeles,CA,US,2023-05-24,basic,True,6433.45,43585,social
+C-000257,Alice,Smith,alice.smith2600@icloud.com,+1-715-106-4417,F,1968-08-01,Orlando,FL,US,2022-12-31,pro,True,11749.46,34703,social
+C-000258,Noah,Sanchez,noah_sanchez8265@hey.com,+1-823-699-9226,M,,Orlando,FL,US,2023-10-20,free,False,577.71,21547,referral
+C-000259,Sam,Thomas,samthomas1638@yahoo.com,+1-955-807-5338,M,,Dallas,TX,US,2022-08-05,pro,True,13302.36,3807,partner
+C-000260,Bob,Martin,bob.martin6710@yahoo.com,,NB,,Minneapolis,MN,US,2023-05-25,basic,True,12697.92,38357,organic
+C-000261,Grace,Jones,grace_jones5806@gmail.com,+1-263-134-4524,F,1987-10-05,Minneapolis,MN,US,2024-09-06,pro,True,14331.17,23810,paid_ad
+C-000262,Uma,Garcia,uma.garcia1909@yahoo.com,+1-569-487-5704,NB,,Austin,TX,US,2022-02-07,basic,True,744.88,27698,social
+C-000263,Wendy,Taylor,wendy_taylor2026@icloud.com,+1-984-829-7079,NB,1987-04-21,Nashville,TN,US,2023-12-06,enterprise,False,4849.78,16258,social
+C-000264,Ian,White,ianwhite8876@hey.com,+1-424-105-7560,,1977-01-07,Chicago,IL,US,2023-02-17,pro,True,10609.75,26380,partner
+C-000265,Bella,Perez,bella.perez6425@yahoo.com,+1-971-170-8865,M,1981-09-06,San Diego,CA,US,2024-07-06,pro,True,2612.08,43217,organic
+C-000266,Harper,Taylor,harper_taylor335@gmail.com,+1-920-774-8541,,2000-04-02,Atlanta,GA,US,2024-10-19,basic,False,5675.18,13819,paid_ad
+C-000267,Leo,Garcia,leo.garcia403@icloud.com,,NB,1961-12-06,Minneapolis,MN,US,2023-08-22,basic,False,995.94,19849,organic
+C-000268,Wendy,Johnson,wendyjohnson1690@protonmail.com,+1-898-531-7943,NB,1997-08-03,Charlotte,NC,US,2024-10-26,enterprise,True,4178.3,24985,
+C-000269,Hank,Harris,hank_harris8864@gmail.com,+1-296-962-4284,F,1980-03-27,Dallas,TX,US,2024-09-16,enterprise,True,12551.55,33462,partner
+C-000270,Leo,Wright,leowright2988@gmail.com,+1-640-653-2050,F,1978-06-07,Nashville,TN,US,2022-09-12,pro,True,4158.5,5802,paid_ad
+C-000271,Rita,Davis,rita.davis2043@gmail.com,+1-205-575-2158,F,1996-08-29,Boston,MA,US,2023-02-24,pro,True,2311.42,25210,organic
+C-000272,Xander,Jackson,xanderjackson3309@protonmail.com,+1-950-599-1002,,1985-06-29,Dallas,TX,US,2024-09-16,free,True,10588.55,17920,
+C-000273,Frank,Thompson,frank_thompson3891@icloud.com,+1-636-952-9556,M,2002-02-02,Detroit,MI,US,2022-08-01,pro,True,9894.63,22398,referral
+C-000274,Yara,Martinez,yara_martinez7650@icloud.com,+1-483-487-5144,F,,Austin,TX,US,2023-05-16,free,True,1690.56,42935,social
+C-000275,Grace,Allen,graceallen1551@yahoo.com,+1-238-911-3676,F,2001-08-13,Houston,TX,US,2023-06-06,enterprise,True,13234.0,5386,
+C-000276,Fiona,Martin,fionamartin8465@hey.com,+1-381-810-2734,NB,,San Diego,CA,US,2024-04-03,free,True,8501.43,40054,referral
+C-000277,Ethan,Lopez,ethan.lopez5554@outlook.com,+1-452-658-4501,F,1964-02-12,Atlanta,GA,US,2024-01-11,pro,True,13045.8,253,paid_ad
+C-000278,Uma,Miller,umamiller9488@gmail.com,+1-351-904-7790,M,,San Diego,CA,US,2023-12-20,pro,False,7180.5,26583,paid_ad
+C-000279,Luna,Smith,lunasmith2147@yahoo.com,+1-613-789-2625,M,2003-10-11,Los Angeles,CA,US,2022-05-11,pro,True,10984.68,2006,referral
+C-000280,David,Anderson,david.anderson5076@yahoo.com,,F,1984-02-29,Nashville,TN,US,2022-09-18,pro,True,8269.53,14018,paid_ad
+C-000281,Wendy,Flores,wendy.flores7967@yahoo.com,+1-635-468-5647,,1996-05-12,Boston,MA,US,2022-02-24,pro,True,1914.29,19019,partner
+C-000282,Mia,Lee,mia.lee5008@hey.com,+1-651-885-5472,,,Denver,CO,US,2023-04-09,basic,True,11416.55,45582,social
+C-000283,Nora,Hill,nora_hill8384@outlook.com,,M,1998-05-26,Phoenix,AZ,US,2024-05-30,basic,True,8805.69,9302,social
+C-000284,Carol,Moore,carol_moore2153@outlook.com,+1-387-440-2691,NB,1986-03-24,Houston,TX,US,2024-10-20,basic,True,9408.42,26213,organic
+C-000285,Hank,Allen,hank.allen8805@icloud.com,+1-683-753-5689,NB,1982-12-19,San Diego,CA,US,2023-05-13,enterprise,False,12592.62,48699,organic
+C-000286,Fiona,Sanchez,fiona_sanchez8170@outlook.com,+1-872-197-7964,M,1977-12-04,San Antonio,TX,US,2023-12-30,basic,True,6549.12,36572,social
+C-000287,Noah,Smith,noah.smith8300@protonmail.com,+1-532-233-7375,F,1960-11-04,Los Angeles,CA,US,2022-07-24,free,True,14476.93,48436,partner
+C-000288,Luna,Young,lunayoung4862@protonmail.com,+1-634-364-4371,,2003-09-07,Dallas,TX,US,2023-11-08,free,True,5996.97,10377,social
+C-000289,Tina,Rodriguez,tina.rodriguez8837@protonmail.com,+1-557-614-8772,F,1968-07-24,Portland,OR,US,2023-09-12,free,True,2296.89,32638,paid_ad
+C-000290,Eve,Williams,eve.williams1311@hey.com,+1-903-102-5640,F,1979-04-13,San Antonio,TX,US,2023-04-27,pro,True,7051.53,32388,partner
+C-000291,Hank,Ramirez,hank.ramirez5009@yahoo.com,+1-728-469-9585,M,1975-11-29,Dallas,TX,US,2023-05-17,pro,False,14223.79,46570,organic
+C-000292,Marco,Hill,marco_hill6347@yahoo.com,+1-323-355-7046,NB,1998-05-23,Dallas,TX,US,2023-08-12,basic,True,10364.8,25703,partner
+C-000293,Ethan,Jackson,ethan.jackson8502@hey.com,+1-597-271-2063,F,1968-05-28,Denver,CO,US,2023-01-08,pro,True,1504.91,48521,partner
+C-000294,Diana,Rodriguez,dianarodriguez953@gmail.com,,F,1992-02-27,Phoenix,AZ,US,2023-10-23,basic,True,11202.33,28462,paid_ad
+C-000295,Zane,Harris,zane.harris2172@gmail.com,+1-710-162-8998,,2003-02-06,Boston,MA,US,2022-04-02,free,True,2096.65,16475,paid_ad
+C-000296,Frank,Gonzalez,frank_gonzalez4619@gmail.com,+1-298-242-2968,,1986-01-16,New York,NY,US,2023-03-15,enterprise,True,12301.65,1913,
+C-000297,Eve,Wright,eve.wright9514@outlook.com,+1-656-147-1235,F,1983-04-28,Detroit,MI,US,2024-11-21,pro,True,41.68,3973,partner
+C-000298,Jack,Hernandez,jack_hernandez2953@yahoo.com,,,1966-05-05,Houston,TX,US,2023-10-30,pro,True,9685.44,49544,
+C-000299,Hank,Hill,hank_hill7@yahoo.com,+1-773-977-1047,,1973-11-23,Phoenix,AZ,US,2023-09-12,basic,True,13062.15,22520,social
+C-000300,Quinn,Lopez,quinn.lopez8733@hey.com,+1-849-339-6387,NB,,Portland,OR,US,2023-03-09,free,True,8744.2,34248,organic
+C-000301,Pete,Lopez,petelopez173@yahoo.com,+1-447-965-3622,NB,2003-01-10,Los Angeles,CA,US,2022-12-11,enterprise,True,7649.12,28709,social
+C-000302,Frank,Lopez,frank_lopez9412@outlook.com,+1-759-375-7861,F,1976-03-05,Minneapolis,MN,US,2024-08-23,free,False,4222.14,19294,partner
+C-000303,Alice,Taylor,alice_taylor8336@gmail.com,,NB,1994-04-29,Atlanta,GA,US,2023-07-26,pro,False,4932.03,48171,social
+C-000304,Kyle,Scott,kyle_scott1089@gmail.com,+1-892-316-1773,,,Miami,FL,US,2024-05-09,basic,True,6122.11,4215,organic
+C-000305,Quinn,Brown,quinn_brown7456@yahoo.com,+1-970-766-7968,,,Chicago,IL,US,2023-06-24,enterprise,False,3572.68,14966,paid_ad
+C-000306,Marco,Flores,marco_flores5124@protonmail.com,+1-583-183-4141,F,1996-07-16,Minneapolis,MN,US,2022-02-21,pro,True,2058.16,15873,referral
+C-000307,Noah,Johnson,noahjohnson9685@outlook.com,,F,1998-09-04,Atlanta,GA,US,2023-04-20,basic,True,9573.85,27887,referral
+C-000308,Ian,Lopez,ianlopez9680@gmail.com,+1-416-484-3141,NB,1982-12-29,Portland,OR,US,2022-08-15,enterprise,False,5351.71,2301,
+C-000309,Frank,Hernandez,frank.hernandez5673@outlook.com,+1-581-985-8545,NB,1980-05-23,Chicago,IL,US,2024-12-28,free,True,1981.25,10154,partner
+C-000310,Kyle,Scott,kyle.scott9118@icloud.com,,M,1971-03-01,Orlando,FL,US,2022-12-16,basic,True,7633.69,20203,referral
+C-000311,Luna,Gonzalez,luna.gonzalez7490@outlook.com,,F,1961-03-17,Charlotte,NC,US,2022-03-02,free,True,6093.64,17215,
+C-000312,David,Walker,davidwalker7979@protonmail.com,+1-566-970-5858,,1998-06-05,Chicago,IL,US,2022-02-11,enterprise,True,7969.87,9335,partner
+C-000313,Tina,Torres,tina.torres4089@icloud.com,+1-722-441-7496,F,,Charlotte,NC,US,2022-08-07,basic,True,8634.9,44293,partner
+C-000314,Vince,Robinson,vince_robinson1564@gmail.com,,M,2003-12-31,Charlotte,NC,US,2023-07-14,free,True,4086.0,44374,social
+C-000315,Marco,Lee,marco.lee8474@outlook.com,+1-516-129-9983,F,,Chicago,IL,US,2022-04-07,enterprise,True,14893.66,32862,partner
+C-000316,Nora,Nguyen,nora_nguyen616@protonmail.com,+1-795-477-3088,M,1993-10-08,Atlanta,GA,US,2022-11-11,free,True,12161.77,28833,
+C-000317,Uma,Scott,umascott8817@icloud.com,+1-393-653-5299,M,1970-03-04,Atlanta,GA,US,2022-02-05,enterprise,False,10192.18,5915,organic
+C-000318,Nora,Perez,nora.perez4391@hey.com,+1-402-737-3593,M,1979-09-13,Boston,MA,US,2024-08-22,enterprise,True,4929.64,18661,social
+C-000319,Noah,Harris,noahharris625@icloud.com,+1-782-997-9649,F,,Chicago,IL,US,2024-05-20,free,False,9412.34,43136,social
+C-000320,Carol,Johnson,carol.johnson9560@protonmail.com,+1-482-353-1039,F,1962-03-28,Dallas,TX,US,2023-10-14,pro,False,6708.77,8768,referral
+C-000321,Caleb,King,caleb_king9728@hey.com,+1-856-855-3796,F,1980-11-29,Austin,TX,US,2024-08-31,basic,True,10922.74,36164,partner
+C-000322,David,Smith,david_smith1292@outlook.com,+1-327-258-2706,,,Chicago,IL,US,2024-02-04,basic,True,2708.03,41994,referral
+C-000323,Nora,Flores,nora_flores2191@yahoo.com,+1-484-870-8986,NB,,Nashville,TN,US,2023-05-25,enterprise,True,6881.3,14395,social
+C-000324,Hank,Lopez,hank.lopez8663@hey.com,+1-463-115-7821,NB,1960-12-26,New York,NY,US,2023-06-16,basic,False,6643.39,48019,paid_ad
+C-000325,Gavin,Sanchez,gavin_sanchez9383@protonmail.com,,NB,1987-03-16,Miami,FL,US,2022-01-20,free,True,12392.85,39272,
+C-000326,Leo,Jackson,leo_jackson6146@protonmail.com,+1-869-704-7820,,1999-03-20,Austin,TX,US,2024-02-14,free,True,10301.47,18518,referral
+C-000327,Olivia,Jones,olivia_jones4298@icloud.com,,NB,1976-09-14,Phoenix,AZ,US,2022-03-04,free,True,12934.47,41366,partner
+C-000328,Vince,Scott,vince_scott4969@protonmail.com,+1-746-928-4236,NB,1967-02-01,Seattle,WA,US,2024-01-01,free,True,4328.3,25518,social
+C-000329,Zane,Johnson,zane.johnson2542@protonmail.com,+1-666-226-9393,F,1997-04-05,Charlotte,NC,US,2022-12-17,free,False,3618.3,43924,partner
+C-000330,Ivy,Martinez,ivy_martinez1003@hey.com,+1-967-357-1161,F,1979-01-15,New York,NY,US,2022-08-12,basic,True,9560.89,38001,partner
+C-000331,Ethan,Johnson,ethanjohnson5892@outlook.com,+1-885-985-6269,M,1974-09-03,Boston,MA,US,2022-01-26,pro,True,1114.96,18571,organic
+C-000332,Gavin,White,gavin.white137@gmail.com,+1-947-159-6617,,1976-03-25,Chicago,IL,US,2022-04-14,free,False,2946.73,10623,paid_ad
+C-000333,Carol,Lewis,carollewis3030@outlook.com,+1-480-538-6277,,1965-07-03,San Antonio,TX,US,2022-07-23,pro,False,14501.64,25263,organic
+C-000334,Diana,Gonzalez,dianagonzalez2701@outlook.com,+1-576-187-2163,M,1974-05-11,Detroit,MI,US,2023-10-26,pro,True,8211.64,11023,referral
+C-000335,Ian,Perez,ian.perez3432@outlook.com,+1-572-401-6633,,1966-04-09,Miami,FL,US,2024-09-17,pro,True,7855.4,2072,paid_ad
+C-000336,Aiden,Harris,aidenharris4635@gmail.com,,M,1998-11-30,Phoenix,AZ,US,2022-07-30,pro,True,11329.49,33808,organic
+C-000337,Leo,Ramirez,leoramirez7281@gmail.com,+1-988-344-9605,NB,1997-07-17,Houston,TX,US,2023-07-27,pro,True,6893.54,31810,referral
+C-000338,Pete,Miller,petemiller7782@icloud.com,+1-967-588-7748,NB,1993-11-19,Phoenix,AZ,US,2022-01-13,enterprise,True,6748.12,41526,
+C-000339,Bella,Jackson,bella.jackson602@hey.com,+1-562-870-8703,,1987-02-07,Miami,FL,US,2023-04-10,basic,True,11515.21,48368,
+C-000340,Rita,Williams,rita_williams1000@hey.com,+1-242-334-7923,M,1968-05-16,Chicago,IL,US,2022-09-12,basic,True,2286.2,8618,referral
+C-000341,Xander,Lewis,xanderlewis8954@outlook.com,+1-744-821-5215,,,Detroit,MI,US,2024-07-17,basic,True,1204.43,40630,partner
+C-000342,Bella,Sanchez,bella.sanchez9717@protonmail.com,+1-966-685-1875,NB,1969-04-23,Chicago,IL,US,2022-01-13,enterprise,True,7687.85,24992,organic
+C-000343,Ian,Flores,ian.flores1276@outlook.com,+1-337-118-5843,F,,Nashville,TN,US,2022-09-23,enterprise,True,6275.97,36729,social
+C-000344,Olivia,Jones,olivia.jones4772@protonmail.com,,,1984-07-31,Atlanta,GA,US,2022-06-10,pro,True,647.55,36799,referral
+C-000345,Leo,Garcia,leo.garcia4762@icloud.com,+1-692-465-5099,M,2000-11-13,Nashville,TN,US,2024-07-04,basic,True,14651.99,27526,organic
+C-000346,Harper,Ramirez,harper_ramirez2897@icloud.com,,M,1993-02-28,Minneapolis,MN,US,2022-09-29,enterprise,True,6428.03,5512,
+C-000347,Quinn,Walker,quinnwalker3943@outlook.com,+1-211-450-2685,M,1990-05-31,Los Angeles,CA,US,2023-10-05,enterprise,False,4075.39,8405,paid_ad
+C-000348,Nora,Ramirez,noraramirez9555@icloud.com,+1-886-256-2351,,,San Diego,CA,US,2024-10-06,enterprise,True,7962.03,21387,partner
+C-000349,Tina,Young,tina.young1944@yahoo.com,+1-717-411-8042,F,1988-01-20,New York,NY,US,2023-07-19,basic,True,4529.97,47900,paid_ad
+C-000350,Jack,Smith,jack.smith4276@hey.com,+1-229-961-3893,M,,Chicago,IL,US,2024-06-01,basic,False,5964.5,3577,
+C-000351,Rita,Sanchez,rita_sanchez7948@gmail.com,+1-485-579-6192,,1992-05-19,Portland,OR,US,2022-03-09,pro,False,2036.05,11888,partner
+C-000352,Harper,Sanchez,harper_sanchez1260@outlook.com,,F,1962-05-13,Los Angeles,CA,US,2024-09-13,basic,False,12380.63,515,
+C-000353,Wendy,Anderson,wendy_anderson7939@protonmail.com,+1-899-494-2272,,1975-04-29,San Antonio,TX,US,2023-10-03,basic,True,7391.05,46621,referral
+C-000354,Julia,Lee,julialee6283@protonmail.com,+1-909-554-5762,NB,,Orlando,FL,US,2024-10-18,pro,True,673.65,31847,social
+C-000355,Sam,Hill,sam_hill3760@hey.com,+1-285-304-8676,M,,Chicago,IL,US,2024-10-11,pro,True,4024.38,11514,organic
+C-000356,David,Scott,david.scott1972@hey.com,,,1994-05-18,Orlando,FL,US,2022-02-06,enterprise,True,9105.08,7643,partner
+C-000357,Sam,Lee,sam_lee9842@yahoo.com,+1-529-528-8607,M,,San Antonio,TX,US,2022-03-10,enterprise,True,11611.23,17038,paid_ad
+C-000358,Vince,Flores,vince_flores2898@icloud.com,+1-373-831-3797,F,1969-02-28,Detroit,MI,US,2022-05-01,basic,True,3341.5,46171,paid_ad
+C-000359,Bob,Martin,bobmartin1473@hey.com,,NB,,Portland,OR,US,2024-04-07,free,False,7114.25,22557,paid_ad
+C-000360,Kyle,Robinson,kyle.robinson209@outlook.com,+1-917-401-9900,F,1971-12-30,Austin,TX,US,2024-04-15,enterprise,True,14351.5,7353,referral
+C-000361,David,Rodriguez,david.rodriguez5609@icloud.com,+1-341-172-9793,,,Charlotte,NC,US,2024-11-16,free,False,11523.68,44904,partner
+C-000362,Frank,Thomas,frank_thomas7002@gmail.com,+1-245-667-2534,NB,,Dallas,TX,US,2022-09-26,basic,True,14165.36,13114,paid_ad
+C-000363,Aiden,Ramirez,aiden_ramirez9221@hey.com,+1-811-221-3906,,1962-06-16,San Antonio,TX,US,2022-03-19,basic,True,1550.63,13101,referral
+C-000364,Ivy,Clark,ivy_clark3974@icloud.com,+1-940-149-5319,F,,New York,NY,US,2024-05-22,basic,False,7924.28,23884,partner
+C-000365,Quinn,Brown,quinn_brown1376@protonmail.com,,NB,,Detroit,MI,US,2024-11-08,enterprise,True,1657.94,1700,organic
+C-000366,Julia,Harris,juliaharris9420@outlook.com,,NB,,San Diego,CA,US,2023-02-25,free,True,9760.96,13496,partner
+C-000367,Nora,Thompson,norathompson8535@gmail.com,+1-494-871-7247,NB,,Phoenix,AZ,US,2024-11-18,pro,True,4957.93,30639,partner
+C-000368,Mia,White,mia.white9320@icloud.com,+1-866-690-1052,NB,1983-09-05,Detroit,MI,US,2022-08-30,basic,True,4509.59,24281,paid_ad
+C-000369,Wendy,Lewis,wendy.lewis4498@hey.com,+1-794-489-5597,NB,2002-08-22,Miami,FL,US,2024-10-31,free,False,11881.41,37533,partner
+C-000370,Diana,Taylor,dianataylor7394@hey.com,+1-921-378-1338,NB,1981-06-25,Houston,TX,US,2024-09-30,enterprise,True,5278.59,35373,
+C-000371,Quinn,Scott,quinn_scott6970@hey.com,,M,,Los Angeles,CA,US,2023-02-24,free,True,2226.17,29568,organic
+C-000372,Carol,Smith,carol.smith3312@icloud.com,+1-378-761-4684,F,1974-09-02,Minneapolis,MN,US,2024-05-16,enterprise,True,5175.91,44022,paid_ad
+C-000373,Gavin,Lopez,gavin_lopez8441@yahoo.com,+1-951-168-6070,,,Phoenix,AZ,US,2022-10-11,basic,True,244.16,22496,organic
+C-000374,Leo,Thompson,leo.thompson7833@yahoo.com,+1-316-682-4488,F,1976-12-12,Dallas,TX,US,2022-05-25,enterprise,True,7556.6,8354,organic
+C-000375,Hank,Young,hank.young4084@yahoo.com,,,1980-03-18,New York,NY,US,2024-07-18,free,True,9610.95,1608,partner
+C-000376,Zane,Clark,zane.clark5262@gmail.com,+1-546-887-9639,F,,Orlando,FL,US,2024-02-22,pro,True,8627.86,31750,social
+C-000377,Aiden,Thompson,aiden.thompson4257@yahoo.com,+1-798-248-1215,,1988-11-03,Minneapolis,MN,US,2023-03-29,free,False,13612.2,4329,
+C-000378,Luna,Brown,lunabrown7686@protonmail.com,+1-351-762-2050,M,1981-12-03,Phoenix,AZ,US,2024-07-08,free,True,3972.33,6270,referral
+C-000379,Ivy,Harris,ivy.harris2368@hey.com,,,1968-04-01,San Diego,CA,US,2022-06-17,basic,True,7869.18,20519,paid_ad
+C-000380,Leo,Thomas,leo.thomas4523@gmail.com,+1-428-845-9877,NB,,Seattle,WA,US,2024-03-20,enterprise,True,14009.04,44819,referral
+C-000381,Ivy,Jones,ivy_jones262@outlook.com,+1-675-360-1144,NB,1970-07-02,Atlanta,GA,US,2022-07-01,free,True,14593.12,30126,partner
+C-000382,Nora,Walker,nora_walker9148@protonmail.com,+1-297-119-9635,,2005-06-29,Houston,TX,US,2024-10-21,free,False,91.61,25474,partner
+C-000383,Yara,Allen,yaraallen9910@icloud.com,+1-202-664-8232,,,Phoenix,AZ,US,2023-02-18,pro,False,11375.05,48828,
+C-000384,Zane,Scott,zane_scott3907@hey.com,+1-943-759-6255,F,1967-01-14,Dallas,TX,US,2024-10-14,free,True,6883.83,44449,social
+C-000385,David,Brown,david.brown4768@hey.com,,F,2000-06-07,Houston,TX,US,2023-01-31,free,True,10778.56,33256,
+C-000386,Eve,Jackson,eve_jackson3081@outlook.com,+1-214-847-4020,,1963-12-19,Miami,FL,US,2023-07-14,free,False,11984.36,4234,referral
+C-000387,Diana,Wilson,dianawilson8417@icloud.com,+1-739-706-5355,F,1989-12-09,Phoenix,AZ,US,2023-08-02,pro,True,5933.93,43970,
+C-000388,Leo,Clark,leoclark4090@protonmail.com,,NB,,Chicago,IL,US,2023-06-18,pro,True,14867.17,31519,paid_ad
+C-000389,Noah,Miller,noahmiller2172@outlook.com,+1-773-852-2466,NB,1981-01-03,Houston,TX,US,2024-03-09,pro,False,6029.27,76,
+C-000390,Gavin,Thomas,gavinthomas8859@icloud.com,+1-696-668-1113,M,1982-02-13,Orlando,FL,US,2022-05-18,basic,True,10636.85,31958,referral
+C-000391,Olivia,Wright,olivia_wright6595@yahoo.com,+1-401-955-6122,NB,2003-05-09,Los Angeles,CA,US,2024-01-27,enterprise,True,12226.68,45487,organic
+C-000392,Wendy,Sanchez,wendysanchez3244@outlook.com,+1-436-487-1027,NB,2005-04-28,San Diego,CA,US,2023-10-07,free,False,700.03,16321,organic
+C-000393,Rita,Ramirez,rita_ramirez4781@gmail.com,,NB,1998-08-27,Los Angeles,CA,US,2022-04-22,pro,False,7221.8,43509,
+C-000394,Alice,Torres,alice_torres2930@protonmail.com,+1-686-618-6913,F,1963-04-30,Phoenix,AZ,US,2024-06-10,pro,True,13141.84,34653,paid_ad
+C-000395,Harper,Lee,harper.lee6684@icloud.com,+1-306-613-4910,F,1974-12-07,Denver,CO,US,2022-06-14,free,False,9825.56,16150,paid_ad
+C-000396,Diana,Moore,diana_moore4338@icloud.com,+1-764-239-1417,NB,1974-11-26,New York,NY,US,2023-09-24,enterprise,True,13831.32,38969,social
+C-000397,Frank,Garcia,frankgarcia9822@yahoo.com,+1-685-658-8692,M,1986-06-09,Atlanta,GA,US,2023-09-27,basic,True,6342.53,39829,referral
+C-000398,Uma,Harris,umaharris157@yahoo.com,,,1982-05-30,Portland,OR,US,2024-05-16,pro,True,7698.31,15277,paid_ad
+C-000399,Luna,Clark,lunaclark2129@protonmail.com,+1-580-698-3178,,,San Diego,CA,US,2024-04-29,basic,True,3667.32,28002,
+C-000400,Harper,Perez,harper.perez7046@yahoo.com,+1-392-769-6817,NB,,Denver,CO,US,2022-06-19,free,True,3486.96,35870,paid_ad
+C-000401,Xander,Rodriguez,xander.rodriguez1151@hey.com,+1-281-713-7524,F,1984-08-01,Nashville,TN,US,2024-04-19,pro,True,12807.74,9977,
+C-000402,Diana,Perez,diana_perez3166@yahoo.com,+1-253-955-3706,M,1961-09-21,Phoenix,AZ,US,2022-06-01,pro,True,6695.31,31818,organic
+C-000403,Harper,Thompson,harperthompson9644@protonmail.com,+1-996-673-8606,F,1962-08-21,Denver,CO,US,2022-12-15,pro,True,747.34,38557,partner
+C-000404,Leo,Moore,leomoore6203@hey.com,+1-260-109-8988,NB,2000-08-31,Minneapolis,MN,US,2024-08-02,free,False,6809.49,33469,paid_ad
+C-000405,Pete,Martin,petemartin2877@protonmail.com,+1-465-531-2739,NB,1982-12-15,Chicago,IL,US,2024-02-16,pro,False,7593.18,42584,
+C-000406,Leo,Perez,leoperez182@protonmail.com,+1-399-930-3399,F,1987-03-08,Miami,FL,US,2024-06-29,enterprise,True,11501.08,32435,partner
+C-000407,Zane,Sanchez,zane_sanchez8203@icloud.com,,,1963-05-21,Chicago,IL,US,2022-02-24,pro,True,9724.07,8947,referral
+C-000408,Mia,Scott,mia_scott1337@outlook.com,,,1988-02-16,Chicago,IL,US,2022-12-31,free,True,12023.98,27594,
+C-000409,Ian,Lee,ian.lee5574@icloud.com,+1-416-443-2826,,1984-10-07,Chicago,IL,US,2024-06-02,enterprise,True,1703.52,29433,organic
+C-000410,Karen,Lewis,karen.lewis980@icloud.com,+1-308-643-5373,F,1997-04-20,Phoenix,AZ,US,2023-10-05,free,True,11295.64,31189,paid_ad
+C-000411,Mia,Wilson,miawilson1500@gmail.com,+1-658-302-2238,,,Phoenix,AZ,US,2023-06-27,enterprise,True,8224.04,28410,social
+C-000412,Bella,Wilson,bella.wilson8254@outlook.com,+1-861-742-3820,,1995-09-08,Denver,CO,US,2023-08-08,enterprise,True,6034.7,32525,paid_ad
+C-000413,Leo,Smith,leo.smith1977@icloud.com,,M,1976-01-22,Nashville,TN,US,2023-04-06,enterprise,True,12410.49,38468,social
+C-000414,Uma,Anderson,uma_anderson7170@gmail.com,,,1972-06-19,Los Angeles,CA,US,2024-01-03,basic,True,2411.52,22505,paid_ad
+C-000415,Ivy,Scott,ivy.scott5055@protonmail.com,+1-496-917-5510,,1970-06-10,Nashville,TN,US,2022-03-23,basic,True,11171.99,19477,organic
+C-000416,Wendy,Harris,wendyharris97@icloud.com,+1-511-800-2596,NB,1965-03-06,Houston,TX,US,2023-12-04,enterprise,True,13205.99,11904,partner
+C-000417,Quinn,Nguyen,quinn.nguyen4871@icloud.com,+1-625-747-7141,F,1980-05-12,Los Angeles,CA,US,2023-06-16,free,True,12208.5,12161,partner
+C-000418,Grace,Thompson,grace.thompson5103@yahoo.com,+1-349-177-3865,NB,,Los Angeles,CA,US,2022-03-13,enterprise,True,3519.45,31579,
+C-000419,Sam,Scott,sam_scott5059@protonmail.com,+1-733-162-8883,F,1974-06-16,Houston,TX,US,2023-10-07,basic,True,11824.78,27158,partner
+C-000420,Sam,Young,sam.young8246@yahoo.com,+1-646-416-7178,,1964-02-09,Nashville,TN,US,2024-09-01,free,True,14639.38,2024,
+C-000421,Fiona,Sanchez,fiona_sanchez159@hey.com,+1-316-885-2430,M,,Dallas,TX,US,2022-12-17,free,True,12663.63,49365,referral
+C-000422,Yara,Ramirez,yararamirez4727@outlook.com,,NB,1989-04-05,Orlando,FL,US,2022-11-12,enterprise,True,14483.93,32757,
+C-000423,Pete,Perez,peteperez1506@icloud.com,+1-330-996-6440,NB,,Phoenix,AZ,US,2024-02-07,free,True,14516.48,10760,partner
+C-000424,Ivy,Garcia,ivy.garcia4166@hey.com,+1-535-382-1834,NB,1974-07-16,Seattle,WA,US,2023-11-30,basic,True,7614.9,40489,organic
+C-000425,Caleb,Davis,caleb.davis4596@yahoo.com,+1-355-497-3875,F,,Los Angeles,CA,US,2024-06-30,enterprise,True,469.66,20491,
+C-000426,Marco,Flores,marco_flores5130@gmail.com,,,,Miami,FL,US,2024-06-03,basic,False,4160.19,21337,organic
+C-000427,Uma,Gonzalez,umagonzalez3398@gmail.com,,M,1980-08-24,Chicago,IL,US,2024-02-23,pro,True,4314.76,22556,paid_ad
+C-000428,Ivy,Torres,ivytorres364@icloud.com,+1-844-971-6255,NB,,Miami,FL,US,2022-08-21,enterprise,True,2488.39,33473,
+C-000429,Gavin,Johnson,gavinjohnson6562@protonmail.com,+1-803-327-6477,NB,1993-12-02,San Antonio,TX,US,2023-08-17,free,False,5106.51,8950,
+C-000430,Ethan,Williams,ethan.williams3379@yahoo.com,+1-519-310-7037,M,1998-08-06,Orlando,FL,US,2022-02-23,basic,True,2513.98,39409,partner
+C-000431,Nora,Wilson,nora_wilson9165@outlook.com,+1-629-410-6253,F,1961-05-24,Orlando,FL,US,2024-06-23,free,True,3541.36,42687,partner
+C-000432,Xander,White,xanderwhite2949@gmail.com,+1-702-823-2426,NB,1969-12-21,Miami,FL,US,2023-03-03,pro,True,14761.87,11207,partner
+C-000433,Olivia,Scott,oliviascott8088@yahoo.com,+1-590-375-7723,,,Seattle,WA,US,2023-09-08,pro,True,11604.76,40991,partner
+C-000434,Caleb,Jones,caleb.jones4639@outlook.com,+1-556-973-5478,M,,Seattle,WA,US,2023-03-26,free,True,10138.8,15031,social
+C-000435,Nora,Sanchez,nora_sanchez2392@hey.com,+1-868-721-1973,F,1963-08-24,Orlando,FL,US,2023-12-20,basic,True,12728.83,25624,social
+C-000436,Fiona,Harris,fiona_harris9506@icloud.com,+1-625-155-1147,NB,1986-07-23,Los Angeles,CA,US,2023-06-10,basic,True,7498.31,30398,partner
+C-000437,Marco,Anderson,marco_anderson7302@outlook.com,+1-298-677-7495,F,1961-05-02,Denver,CO,US,2022-09-23,free,True,1436.63,12719,social
+C-000438,Harper,King,harperking1979@icloud.com,+1-325-494-3392,M,,Minneapolis,MN,US,2022-09-07,enterprise,True,2225.56,26015,partner
+C-000439,Ivy,Anderson,ivyanderson1748@gmail.com,+1-600-256-6194,M,2001-01-03,Charlotte,NC,US,2023-10-08,enterprise,True,4003.77,33247,
+C-000440,Wendy,White,wendywhite2828@yahoo.com,+1-286-118-7943,NB,,Detroit,MI,US,2024-04-16,free,True,5267.28,16178,referral
+C-000441,Eve,Torres,eve.torres8515@hey.com,+1-974-451-8813,M,1987-03-07,Orlando,FL,US,2024-03-11,free,False,14106.92,37087,paid_ad
+C-000442,Alice,Flores,aliceflores1446@yahoo.com,+1-929-889-2422,M,1981-01-24,San Antonio,TX,US,2024-01-06,free,True,12112.34,36193,paid_ad
+C-000443,Frank,Walker,frank_walker8910@outlook.com,+1-281-147-1849,,1999-09-28,Portland,OR,US,2023-04-20,enterprise,True,10362.13,46004,social
+C-000444,Ethan,Gonzalez,ethangonzalez4398@protonmail.com,+1-282-820-9766,,1967-09-22,Atlanta,GA,US,2024-06-08,enterprise,True,14437.3,29396,organic
+C-000445,Frank,White,frankwhite5857@outlook.com,+1-964-347-4948,F,1990-08-17,Los Angeles,CA,US,2023-07-21,free,True,14707.2,46273,paid_ad
+C-000446,Tina,Martin,tina.martin3640@outlook.com,+1-329-498-4147,F,1983-02-12,Nashville,TN,US,2024-03-06,pro,False,6829.74,756,organic
+C-000447,Tina,Wright,tina_wright1647@yahoo.com,+1-259-184-6414,M,,Dallas,TX,US,2023-01-12,basic,True,12908.43,45902,organic
+C-000448,Karen,Hernandez,karen.hernandez9932@protonmail.com,+1-271-938-5833,M,,San Antonio,TX,US,2024-02-09,enterprise,True,4454.92,45765,
+C-000449,Olivia,Perez,olivia.perez4957@outlook.com,+1-778-496-4338,F,1969-11-04,Minneapolis,MN,US,2023-08-19,pro,True,1578.35,33432,partner
+C-000450,Eve,Anderson,eve.anderson6264@icloud.com,+1-494-682-7914,NB,,Minneapolis,MN,US,2024-07-30,pro,False,6235.05,35816,referral
+C-000451,Julia,Sanchez,julia.sanchez8371@outlook.com,+1-492-227-9390,NB,1990-04-24,Orlando,FL,US,2024-10-15,pro,True,7050.19,10718,social
+C-000452,Sam,Perez,sam.perez7926@hey.com,+1-764-437-3228,NB,,Phoenix,AZ,US,2024-08-08,pro,True,8970.66,19040,paid_ad
+C-000453,Yara,Clark,yara_clark6011@yahoo.com,+1-343-342-4496,NB,2002-03-30,Chicago,IL,US,2023-09-04,free,True,7421.64,8682,
+C-000454,Sam,Allen,samallen3638@icloud.com,,NB,1963-04-10,Charlotte,NC,US,2024-06-23,pro,True,12090.99,28522,social
+C-000455,Leo,Thomas,leothomas8069@protonmail.com,,NB,1986-02-13,Denver,CO,US,2022-09-25,enterprise,True,9663.1,871,
+C-000456,Leo,Allen,leo.allen3513@outlook.com,+1-604-183-7126,NB,1971-04-18,Chicago,IL,US,2023-07-27,enterprise,True,9968.01,6349,partner
+C-000457,Aiden,Williams,aidenwilliams545@gmail.com,+1-582-445-5227,NB,,Boston,MA,US,2023-05-08,enterprise,True,9677.22,48865,social
+C-000458,Grace,Hill,gracehill1250@protonmail.com,,NB,1973-01-17,Los Angeles,CA,US,2022-04-01,pro,True,6705.6,22985,referral
+C-000459,Hank,Ramirez,hank_ramirez9985@icloud.com,+1-970-300-6340,M,2001-11-28,Miami,FL,US,2023-04-20,enterprise,True,6317.9,17066,referral
+C-000460,Grace,Hernandez,grace_hernandez873@hey.com,,,,Denver,CO,US,2023-09-20,free,True,2384.52,31541,social
+C-000461,Hank,Williams,hankwilliams140@outlook.com,+1-336-658-4133,F,1991-07-11,Minneapolis,MN,US,2023-02-28,enterprise,True,3059.53,20035,organic
+C-000462,Noah,Flores,noah_flores4281@icloud.com,+1-363-410-8378,M,1963-06-11,Seattle,WA,US,2023-06-16,free,True,10620.6,48695,paid_ad
+C-000463,Tina,Davis,tina.davis7695@yahoo.com,+1-388-408-1159,,,Miami,FL,US,2024-09-10,free,True,5159.03,41199,organic
+C-000464,Vince,Davis,vince_davis9326@gmail.com,,M,1971-03-06,San Antonio,TX,US,2023-02-04,enterprise,True,8473.15,13955,referral
+C-000465,Frank,Hill,frank.hill634@protonmail.com,+1-535-172-2214,F,2005-09-05,San Diego,CA,US,2024-09-27,basic,True,4105.01,42530,organic
+C-000466,Olivia,Ramirez,oliviaramirez6094@outlook.com,+1-661-609-6812,M,,Austin,TX,US,2022-11-22,basic,True,10444.08,22720,paid_ad
+C-000467,Vince,Smith,vince.smith8710@hey.com,,F,1991-12-14,Austin,TX,US,2023-10-26,enterprise,True,14154.28,500,referral
+C-000468,Nora,Taylor,norataylor6360@outlook.com,,,1969-09-15,Orlando,FL,US,2022-12-07,pro,True,8242.47,6497,paid_ad
+C-000469,Carol,Taylor,caroltaylor8796@outlook.com,+1-402-674-5027,M,,Detroit,MI,US,2022-04-24,enterprise,False,9749.68,26729,
+C-000470,Noah,Taylor,noah.taylor5992@protonmail.com,+1-647-217-2628,F,1976-12-24,Denver,CO,US,2022-10-16,basic,True,2808.06,39735,partner
+C-000471,Zane,Brown,zanebrown6418@gmail.com,+1-846-407-9923,F,1975-10-01,New York,NY,US,2022-06-05,free,True,13319.9,7534,paid_ad
+C-000472,Carol,Wright,carolwright6486@outlook.com,,NB,1973-09-12,Orlando,FL,US,2024-05-19,enterprise,False,14605.07,19867,partner
+C-000473,Karen,Robinson,karen_robinson5371@yahoo.com,+1-945-618-7834,M,1967-05-01,Minneapolis,MN,US,2024-05-25,pro,True,2044.54,26996,partner
+C-000474,Jack,Hernandez,jack.hernandez5590@outlook.com,+1-958-408-5144,M,1980-01-04,Houston,TX,US,2023-02-01,basic,True,5701.42,40703,organic
+C-000475,Eve,Allen,eveallen5181@outlook.com,+1-604-414-6026,M,1965-07-22,Phoenix,AZ,US,2022-06-20,basic,True,1034.37,38175,
+C-000476,Marco,Martin,marcomartin6351@protonmail.com,+1-701-886-7178,F,,Houston,TX,US,2024-01-31,basic,True,2250.46,37441,social
+C-000477,Zane,Hernandez,zanehernandez190@icloud.com,+1-513-237-4580,M,1975-08-01,Houston,TX,US,2023-11-08,pro,False,5486.7,14591,organic
+C-000478,Wendy,Jones,wendy.jones3328@icloud.com,+1-720-559-6891,F,,Miami,FL,US,2023-06-10,basic,True,12709.71,16566,social
+C-000479,Eve,Hill,eve_hill5874@gmail.com,+1-283-487-5685,F,1993-05-16,Los Angeles,CA,US,2023-12-07,pro,False,5045.09,12726,
+C-000480,Xander,Wright,xander_wright8225@icloud.com,+1-468-398-4792,NB,1992-01-16,Portland,OR,US,2023-04-01,pro,True,13000.89,28250,referral
+C-000481,David,Brown,david_brown6929@outlook.com,+1-221-752-2567,M,1999-12-14,Charlotte,NC,US,2023-10-17,free,True,11763.54,36357,referral
+C-000482,Hank,Jackson,hankjackson8749@hey.com,+1-854-297-3311,F,1963-05-25,Nashville,TN,US,2023-12-30,free,True,13677.68,16499,paid_ad
+C-000483,Caleb,Hill,caleb_hill2268@hey.com,,M,1984-12-30,New York,NY,US,2024-11-26,basic,True,465.83,43845,social
+C-000484,Alice,Brown,alice_brown1813@protonmail.com,+1-410-182-9260,NB,1974-06-03,Orlando,FL,US,2023-07-08,free,True,11149.86,6530,organic
+C-000485,Kyle,Ramirez,kyleramirez4381@outlook.com,+1-745-462-6737,,,Austin,TX,US,2024-05-29,enterprise,True,10669.32,46550,
+C-000486,Jack,Martin,jack.martin3592@icloud.com,+1-602-123-9890,,,Denver,CO,US,2024-06-29,free,True,13825.56,26603,social
+C-000487,Harper,Sanchez,harper.sanchez4961@hey.com,+1-655-694-2247,NB,,Nashville,TN,US,2023-06-11,free,True,9866.63,13219,partner
+C-000488,Grace,Walker,grace.walker1534@icloud.com,+1-405-267-9388,,,Seattle,WA,US,2023-03-24,pro,True,14252.45,47963,referral
+C-000489,Frank,Gonzalez,frankgonzalez8003@gmail.com,+1-284-682-2870,M,,Orlando,FL,US,2024-08-16,enterprise,False,10879.43,37001,organic
+C-000490,Eve,Harris,eveharris894@yahoo.com,,NB,,Chicago,IL,US,2022-08-12,basic,False,10070.57,2948,organic
+C-000491,Quinn,Thomas,quinnthomas2611@hey.com,+1-710-638-5703,NB,1994-02-16,Orlando,FL,US,2024-07-01,free,True,4308.0,49914,partner
+C-000492,Jack,Torres,jack_torres9349@protonmail.com,+1-669-824-8142,NB,1996-02-16,Phoenix,AZ,US,2022-03-20,enterprise,True,6681.18,37819,social
+C-000493,Julia,Anderson,julia_anderson8420@gmail.com,+1-432-577-9572,,1968-08-31,Minneapolis,MN,US,2024-02-20,pro,True,2615.71,1508,paid_ad
+C-000494,Bob,Jones,bob_jones8073@hey.com,,F,1985-07-25,Portland,OR,US,2023-10-28,free,True,6731.31,11488,referral
+C-000495,Zane,Thompson,zanethompson9693@icloud.com,+1-963-166-3149,M,1971-09-22,Minneapolis,MN,US,2024-09-18,enterprise,False,10513.97,30256,social
+C-000496,Diana,Jackson,diana.jackson1479@yahoo.com,+1-332-480-7699,M,,Dallas,TX,US,2023-02-18,pro,True,14980.48,39467,social
+C-000497,Alice,Garcia,alicegarcia5641@protonmail.com,+1-459-511-4538,,,Austin,TX,US,2022-06-15,free,True,11925.16,37164,paid_ad
+C-000498,Gavin,Davis,gavin.davis4466@yahoo.com,+1-275-783-3180,F,1970-04-23,New York,NY,US,2024-01-28,basic,True,90.7,47216,organic
+C-000499,Grace,Lopez,gracelopez9026@yahoo.com,+1-880-385-6535,F,,Boston,MA,US,2022-06-09,basic,True,10570.78,43723,organic
+C-000500,Harper,Flores,harperflores3001@protonmail.com,+1-459-572-5761,M,1979-11-18,Detroit,MI,US,2024-07-11,enterprise,False,11442.01,6876,partner
+C-000501,Zane,Torres,zane.torres1748@icloud.com,,F,1991-08-22,Boston,MA,US,2022-12-15,free,False,1993.33,15950,referral
+C-000502,Carol,Lopez,carol.lopez9476@protonmail.com,+1-245-303-1020,NB,,Boston,MA,US,2024-02-22,basic,True,2204.33,33235,organic
+C-000503,Wendy,Rodriguez,wendy.rodriguez6070@outlook.com,,M,1976-06-12,Houston,TX,US,2024-12-14,free,True,10382.29,22741,organic
+C-000504,Harper,Jackson,harperjackson5375@hey.com,+1-573-266-8410,,,Minneapolis,MN,US,2024-01-27,free,True,49.43,3947,organic
+C-000505,Eve,Moore,eve.moore5749@hey.com,+1-763-506-4404,NB,1975-11-25,Boston,MA,US,2024-03-10,enterprise,True,11125.39,4649,paid_ad
+C-000506,Nora,Brown,norabrown6506@protonmail.com,,NB,1975-07-10,San Antonio,TX,US,2022-07-02,basic,True,5066.95,42016,
+C-000507,Quinn,Walker,quinn.walker9243@outlook.com,+1-419-330-5741,,,Dallas,TX,US,2024-11-26,enterprise,True,3131.19,24152,social
+C-000508,Noah,Lewis,noah_lewis8438@icloud.com,+1-395-942-8819,NB,2002-06-14,Detroit,MI,US,2023-08-15,basic,True,10697.73,42008,referral
+C-000509,Noah,Martinez,noah_martinez4910@outlook.com,+1-590-636-6371,,1977-12-23,Boston,MA,US,2022-06-22,basic,True,2841.76,46664,referral
+C-000510,Kyle,Anderson,kyle_anderson9832@protonmail.com,+1-779-208-2690,F,1965-10-31,San Antonio,TX,US,2023-01-31,pro,True,5365.65,23190,partner
+C-000511,Vince,Walker,vince.walker8374@icloud.com,+1-257-560-3025,,1984-12-20,Orlando,FL,US,2022-02-08,free,True,195.82,14231,paid_ad
+C-000512,Ivy,Taylor,ivy_taylor3098@icloud.com,,M,2005-05-12,Austin,TX,US,2024-08-05,basic,True,6892.0,46865,partner
+C-000513,Frank,Wright,frank.wright9980@hey.com,+1-202-402-5922,M,,Boston,MA,US,2022-12-25,free,True,1955.02,17839,social
+C-000514,Ivy,Wright,ivywright9937@hey.com,+1-418-479-2338,NB,,Austin,TX,US,2024-12-26,pro,False,525.16,20927,social
+C-000515,Julia,Garcia,juliagarcia3133@protonmail.com,+1-943-958-8819,,1970-12-20,San Diego,CA,US,2024-11-14,pro,True,10988.75,24496,referral
+C-000516,Ethan,King,ethanking7915@protonmail.com,+1-276-360-2911,F,1989-05-18,Nashville,TN,US,2024-11-14,basic,True,8168.49,42763,partner
+C-000517,Kyle,Torres,kyletorres9770@outlook.com,+1-846-764-1899,F,1991-11-03,Phoenix,AZ,US,2024-01-03,pro,True,3546.73,15923,
+C-000518,Eve,Rodriguez,eve_rodriguez6179@protonmail.com,+1-311-373-7456,,1971-01-28,New York,NY,US,2023-11-19,basic,False,9426.26,38492,
+C-000519,Hank,Moore,hank.moore440@hey.com,+1-845-920-6910,F,1968-08-22,Atlanta,GA,US,2022-01-02,free,True,6795.01,10526,referral
+C-000520,Jack,Wright,jackwright8892@gmail.com,,,1991-02-05,Austin,TX,US,2024-02-01,pro,False,5284.07,35780,social
+C-000521,Sam,White,sam_white5957@yahoo.com,+1-935-915-6462,F,1996-04-14,Charlotte,NC,US,2022-09-14,free,False,10196.4,38115,organic
+C-000522,Leo,White,leowhite9015@protonmail.com,,,,Denver,CO,US,2022-08-08,enterprise,True,10855.5,30148,paid_ad
+C-000523,Hank,Thomas,hankthomas4943@gmail.com,+1-483-597-1079,F,2004-08-12,Detroit,MI,US,2023-03-11,free,True,2593.44,23785,organic
+C-000524,Aiden,Taylor,aidentaylor1261@protonmail.com,+1-633-578-3470,NB,,Houston,TX,US,2023-09-06,pro,False,6094.69,12679,organic
+C-000525,Eve,Wright,eve_wright2780@protonmail.com,+1-549-861-1914,,,Miami,FL,US,2022-07-12,enterprise,True,14715.62,12743,
+C-000526,Alice,Harris,alice.harris5865@hey.com,+1-683-150-8783,M,,Portland,OR,US,2024-03-20,enterprise,False,8078.71,1637,referral
+C-000527,Sam,Lopez,sam_lopez2254@gmail.com,+1-763-902-3770,M,1998-06-06,Houston,TX,US,2022-08-28,pro,True,4285.72,48532,social
+C-000528,Sam,Flores,sam_flores4553@outlook.com,+1-580-847-2177,M,,Detroit,MI,US,2023-09-05,pro,True,6638.94,22867,
+C-000529,David,Ramirez,david.ramirez4415@hey.com,+1-572-447-5941,F,1976-05-15,Orlando,FL,US,2022-09-24,basic,True,14612.26,692,partner
+C-000530,Jack,Nguyen,jack_nguyen2225@protonmail.com,+1-904-938-8805,,2004-09-10,Boston,MA,US,2023-12-14,free,True,9676.82,39418,
+C-000531,Ivy,Miller,ivy.miller8575@icloud.com,,NB,1991-01-19,Charlotte,NC,US,2023-02-25,pro,True,6811.08,32479,
+C-000532,Ian,Hill,ianhill3473@protonmail.com,,M,,Dallas,TX,US,2022-11-22,pro,True,14710.7,46846,paid_ad
+C-000533,Olivia,Garcia,olivia.garcia7417@protonmail.com,+1-228-800-8182,NB,,San Diego,CA,US,2024-10-18,pro,True,14731.17,1963,partner
+C-000534,Frank,Nguyen,franknguyen1765@protonmail.com,,NB,1961-09-26,Boston,MA,US,2022-04-06,pro,True,12835.88,11855,paid_ad
+C-000535,Kyle,Walker,kylewalker3544@yahoo.com,+1-900-943-6448,F,2003-07-01,Detroit,MI,US,2024-06-10,pro,True,5569.32,14101,paid_ad
+C-000536,Yara,Martinez,yara.martinez7594@hey.com,+1-954-155-7412,,2004-05-02,Detroit,MI,US,2022-03-03,pro,True,10326.79,10891,organic
+C-000537,Hank,Hill,hank.hill3896@hey.com,+1-793-499-6251,,,Boston,MA,US,2023-08-23,pro,True,3815.09,5424,paid_ad
+C-000538,Hank,Harris,hank.harris5079@hey.com,+1-276-601-4148,,,Minneapolis,MN,US,2024-01-01,pro,True,11558.01,31490,social
+C-000539,Xander,Ramirez,xander.ramirez6174@gmail.com,,NB,2001-06-11,Orlando,FL,US,2022-05-08,pro,True,2046.39,2022,organic
+C-000540,Sam,Jones,samjones272@gmail.com,+1-943-222-7684,NB,2003-11-24,Austin,TX,US,2022-05-13,pro,True,5336.43,2186,
+C-000541,Rita,Williams,rita.williams4987@protonmail.com,,,1996-03-02,Phoenix,AZ,US,2023-03-24,enterprise,False,14248.75,16687,partner
+C-000542,Nora,Anderson,nora.anderson4775@protonmail.com,+1-570-637-5804,NB,,Phoenix,AZ,US,2024-06-23,basic,True,1286.34,35735,paid_ad
+C-000543,Frank,Torres,frank_torres8422@icloud.com,+1-219-817-1986,NB,1960-10-20,Austin,TX,US,2024-06-01,free,True,13394.88,43507,organic
+C-000544,Vince,Jackson,vince.jackson3097@outlook.com,+1-217-363-6964,NB,,Denver,CO,US,2024-05-10,pro,True,12007.14,12048,organic
+C-000545,Kyle,Martinez,kylemartinez7846@gmail.com,+1-562-357-6422,NB,,Nashville,TN,US,2022-09-29,pro,True,4975.44,46268,
+C-000546,Frank,Brown,frank_brown8158@gmail.com,+1-778-791-2816,M,1996-07-06,Charlotte,NC,US,2023-03-18,pro,True,2480.18,43021,
+C-000547,Zane,Allen,zane_allen8246@hey.com,+1-303-935-3261,NB,,Miami,FL,US,2023-12-30,enterprise,False,7856.27,20499,
+C-000548,Vince,Hill,vince_hill1697@gmail.com,+1-306-415-5334,F,1989-01-24,Chicago,IL,US,2022-06-25,pro,True,6141.3,15391,partner
+C-000549,Caleb,Lewis,caleb_lewis2436@hey.com,,F,1995-12-21,Denver,CO,US,2023-12-22,enterprise,True,10586.2,32037,paid_ad
+C-000550,Harper,Lopez,harper_lopez4065@hey.com,+1-804-394-3593,,1996-11-02,Denver,CO,US,2023-05-09,pro,True,13973.23,873,partner
+C-000551,Wendy,Martin,wendymartin6315@gmail.com,+1-792-337-6434,M,1961-02-22,San Antonio,TX,US,2023-01-19,basic,True,11078.64,46987,
+C-000552,Nora,Ramirez,nora_ramirez1811@hey.com,+1-870-291-5215,,2002-05-17,Phoenix,AZ,US,2024-09-08,pro,False,5065.23,11434,
+C-000553,Quinn,Hill,quinn.hill2896@yahoo.com,+1-356-168-4997,NB,,Portland,OR,US,2023-05-30,enterprise,False,7249.92,31511,
+C-000554,Nora,Rodriguez,nora.rodriguez326@gmail.com,+1-951-346-3191,F,,Denver,CO,US,2022-03-10,enterprise,True,8211.25,28511,paid_ad
+C-000555,Hank,Moore,hankmoore4635@protonmail.com,+1-256-898-7281,F,1972-02-15,Detroit,MI,US,2024-05-08,free,True,2650.71,26074,paid_ad
+C-000556,Julia,Walker,juliawalker6244@outlook.com,+1-525-141-2698,F,1965-12-19,Orlando,FL,US,2022-01-16,pro,True,13336.31,13543,
+C-000557,Sam,White,samwhite2453@yahoo.com,+1-886-331-2054,F,1988-04-12,Seattle,WA,US,2024-11-16,enterprise,True,5401.54,19546,referral
+C-000558,Bob,Hill,bob.hill8033@hey.com,+1-205-172-9182,F,,Houston,TX,US,2023-03-24,basic,True,475.34,42898,referral
+C-000559,Sam,Scott,samscott95@gmail.com,+1-358-330-7362,,1969-04-25,Orlando,FL,US,2024-10-23,pro,True,1926.96,43249,
+C-000560,Zane,Taylor,zane.taylor8363@outlook.com,+1-693-944-2130,F,1979-02-17,Nashville,TN,US,2024-02-16,basic,True,9555.08,38217,referral
+C-000561,Sam,Jackson,sam.jackson9032@gmail.com,+1-673-632-9391,F,1999-11-09,San Antonio,TX,US,2022-10-12,basic,False,11987.76,13521,referral
+C-000562,Zane,Lee,zane_lee9637@protonmail.com,+1-402-698-6125,M,1995-04-18,New York,NY,US,2023-07-10,basic,False,5422.36,3932,partner
+C-000563,Grace,Allen,graceallen5101@protonmail.com,+1-891-378-3581,NB,1989-01-31,Dallas,TX,US,2023-03-13,enterprise,True,494.4,5498,referral
+C-000564,Wendy,Allen,wendyallen1080@protonmail.com,,M,1960-07-18,Portland,OR,US,2024-04-29,basic,True,7455.36,13124,
+C-000565,Ethan,Anderson,ethan_anderson857@hey.com,+1-705-240-3268,F,1982-03-21,Dallas,TX,US,2024-05-02,pro,True,13211.43,49985,paid_ad
+C-000566,David,Hill,david.hill8774@protonmail.com,+1-800-950-9040,F,1997-05-09,Miami,FL,US,2022-11-14,pro,True,12501.08,9157,organic
+C-000567,Luna,Williams,luna.williams8244@outlook.com,+1-415-722-5566,NB,,Portland,OR,US,2024-11-10,pro,False,9701.4,24038,
+C-000568,Xander,Harris,xander_harris6199@outlook.com,+1-671-465-8370,F,1989-03-12,Atlanta,GA,US,2024-05-27,pro,True,6330.2,7232,referral
+C-000569,Frank,Hill,frankhill6597@icloud.com,+1-417-104-1956,F,1974-03-21,Dallas,TX,US,2024-06-26,pro,True,12.15,538,partner
+C-000570,Quinn,Flores,quinnflores3695@protonmail.com,+1-951-878-3039,F,1978-03-11,Atlanta,GA,US,2024-08-16,basic,True,6765.0,10528,referral
+C-000571,Alice,Perez,alice.perez6189@hey.com,+1-449-185-5214,NB,1977-03-13,San Antonio,TX,US,2023-05-29,basic,False,543.42,33721,
+C-000572,Uma,Walker,umawalker6863@hey.com,+1-202-512-5823,,,Boston,MA,US,2022-11-06,pro,True,1024.8,41058,social
+C-000573,Rita,Rodriguez,ritarodriguez3530@hey.com,+1-330-665-2856,,,Chicago,IL,US,2024-01-11,enterprise,True,3661.86,41616,
+C-000574,Tina,Scott,tina_scott7168@hey.com,+1-738-822-8864,,1977-11-17,Austin,TX,US,2023-10-16,basic,False,7140.2,40854,
+C-000575,Bella,Clark,bella_clark2506@icloud.com,+1-716-651-6490,F,1961-12-03,Denver,CO,US,2024-04-23,free,True,6728.62,26228,organic
+C-000576,Diana,Taylor,diana_taylor9587@icloud.com,+1-806-452-6862,,,Minneapolis,MN,US,2023-08-17,pro,False,4091.97,7537,partner
+C-000577,Yara,Martinez,yara_martinez4942@yahoo.com,+1-724-226-7096,,1997-08-23,Miami,FL,US,2023-02-02,basic,False,12649.4,29171,organic
+C-000578,Pete,Sanchez,pete_sanchez9219@icloud.com,+1-529-970-4570,,1976-08-16,Chicago,IL,US,2023-08-08,free,True,10816.26,45733,referral
+C-000579,Fiona,Anderson,fiona_anderson1182@outlook.com,,F,,Atlanta,GA,US,2022-09-09,free,True,1410.85,20629,partner
+C-000580,Uma,King,uma_king9724@hey.com,+1-440-940-9925,F,,Chicago,IL,US,2022-06-22,free,True,13096.71,37692,organic
+C-000581,Ian,Hernandez,ian_hernandez5093@gmail.com,+1-981-782-8437,F,1963-08-15,Charlotte,NC,US,2024-03-01,free,False,3211.99,15726,referral
+C-000582,Harper,Ramirez,harper_ramirez6866@icloud.com,,NB,1985-06-27,Portland,OR,US,2024-07-08,pro,True,993.58,26298,
+C-000583,David,Martin,davidmartin5528@protonmail.com,+1-895-297-1616,F,2005-12-21,Seattle,WA,US,2022-10-22,pro,False,12215.95,26360,
+C-000584,Tina,Perez,tina_perez1096@gmail.com,+1-258-253-7206,NB,1995-11-07,San Diego,CA,US,2023-07-21,basic,True,872.58,8003,partner
+C-000585,Bob,Young,bob_young2817@icloud.com,+1-335-523-8194,NB,2005-04-06,Orlando,FL,US,2023-01-14,basic,True,8127.72,34676,paid_ad
+C-000586,Gavin,Williams,gavinwilliams9551@outlook.com,+1-334-481-4774,NB,,Phoenix,AZ,US,2022-07-08,basic,True,8213.29,29852,social
+C-000587,Sam,Sanchez,sam_sanchez9492@protonmail.com,+1-262-752-7112,F,1973-11-11,San Antonio,TX,US,2024-05-16,basic,True,13774.22,9725,organic
+C-000588,Diana,Lewis,dianalewis2064@icloud.com,+1-625-688-6799,F,,Detroit,MI,US,2023-07-04,basic,True,13229.98,30314,referral
+C-000589,Karen,Rodriguez,karen.rodriguez4398@outlook.com,+1-969-273-6118,NB,,Dallas,TX,US,2022-12-01,enterprise,True,4052.09,20939,paid_ad
+C-000590,Alice,Moore,alice.moore5581@outlook.com,+1-458-304-7524,NB,,Charlotte,NC,US,2023-05-23,enterprise,True,10132.92,15725,paid_ad
+C-000591,Leo,Lewis,leo.lewis499@hey.com,+1-646-600-6558,F,1980-12-02,Boston,MA,US,2023-09-21,free,True,3360.52,4843,
+C-000592,Yara,Johnson,yara_johnson3877@icloud.com,+1-524-824-2881,NB,,Portland,OR,US,2022-01-13,free,True,8884.46,18723,organic
+C-000593,Ian,Martinez,ianmartinez2851@yahoo.com,+1-288-740-8843,,1963-10-09,Miami,FL,US,2022-02-26,basic,True,491.88,44115,organic
+C-000594,Grace,Hill,grace_hill2920@yahoo.com,+1-349-454-1608,NB,1974-09-28,Minneapolis,MN,US,2022-10-04,pro,True,7097.39,36605,organic
+C-000595,Zane,Scott,zane_scott2808@gmail.com,+1-530-172-7883,M,1989-10-15,Orlando,FL,US,2024-04-06,enterprise,True,13199.04,38211,
+C-000596,Nora,Robinson,nora_robinson2560@protonmail.com,+1-919-941-9473,M,2001-02-05,Dallas,TX,US,2023-08-14,basic,True,6939.77,19088,
+C-000597,Olivia,Wilson,olivia_wilson2647@icloud.com,+1-382-222-4915,M,2000-12-30,Denver,CO,US,2022-03-15,pro,True,9562.81,20070,organic
+C-000598,Diana,Williams,dianawilliams8812@protonmail.com,+1-351-104-6464,NB,1999-07-01,Portland,OR,US,2024-03-14,basic,True,14590.68,19928,referral
+C-000599,Julia,Johnson,julia_johnson6939@gmail.com,,M,,San Diego,CA,US,2024-02-03,enterprise,True,3777.33,1197,paid_ad
+C-000600,Xander,Lee,xander.lee3103@protonmail.com,+1-737-171-3789,,1976-09-11,Orlando,FL,US,2023-06-11,basic,True,13654.78,17966,referral
+C-000601,Bob,Thompson,bob_thompson904@protonmail.com,,NB,1974-09-12,Detroit,MI,US,2022-11-19,enterprise,True,4518.93,3340,social
+C-000602,Eve,Garcia,eve.garcia2275@icloud.com,+1-595-779-7825,F,1987-03-14,Boston,MA,US,2022-03-13,basic,False,13900.26,15698,referral
+C-000603,Ivy,Flores,ivyflores2597@gmail.com,+1-341-811-6303,M,1984-01-01,Phoenix,AZ,US,2024-06-28,basic,False,6200.56,18091,partner
+C-000604,Bob,Walker,bobwalker4935@outlook.com,+1-807-368-1565,F,,Portland,OR,US,2023-05-16,enterprise,True,5140.58,16180,organic
+C-000605,Rita,King,rita.king4113@protonmail.com,+1-458-140-6370,F,1960-10-24,Detroit,MI,US,2022-04-04,enterprise,True,8851.96,10886,paid_ad
+C-000606,Jack,Jackson,jackjackson6504@protonmail.com,+1-686-335-8399,F,1972-11-01,San Diego,CA,US,2024-03-18,pro,True,658.13,10389,organic
+C-000607,Tina,King,tina_king6023@icloud.com,+1-322-551-7507,,1987-05-08,Seattle,WA,US,2022-01-03,pro,True,7291.21,39238,organic
+C-000608,Eve,Jackson,eve.jackson589@outlook.com,+1-534-313-8097,,,Charlotte,NC,US,2023-01-22,pro,False,3179.71,33143,referral
+C-000609,Fiona,Miller,fionamiller2510@icloud.com,+1-631-846-1918,F,,Minneapolis,MN,US,2022-06-11,free,True,9727.8,46917,
+C-000610,Ivy,Rodriguez,ivy_rodriguez3274@yahoo.com,+1-374-156-7000,,1993-11-15,Houston,TX,US,2022-12-27,free,True,6974.89,17114,
+C-000611,Yara,Lopez,yaralopez1350@gmail.com,,F,2005-06-30,San Diego,CA,US,2024-04-12,pro,True,14823.26,31638,
+C-000612,Pete,Jackson,pete.jackson2540@yahoo.com,,M,1998-11-26,San Diego,CA,US,2022-01-28,enterprise,False,2648.72,46394,referral
+C-000613,Gavin,Robinson,gavin.robinson7954@gmail.com,,F,1996-03-30,Boston,MA,US,2023-06-13,pro,True,1406.23,28953,referral
+C-000614,Bob,Ramirez,bob_ramirez4934@outlook.com,+1-618-784-6378,F,2000-01-29,Denver,CO,US,2022-08-13,basic,False,13588.26,48387,partner
+C-000615,Grace,Ramirez,grace.ramirez8119@yahoo.com,+1-714-978-4448,M,1983-05-28,Nashville,TN,US,2022-04-21,basic,True,12568.73,29157,partner
+C-000616,Tina,Taylor,tinataylor3228@protonmail.com,+1-654-254-6962,,1993-07-25,Dallas,TX,US,2024-06-04,free,True,6100.15,10843,
+C-000617,Fiona,Smith,fiona_smith7368@icloud.com,,,1980-12-24,Dallas,TX,US,2024-05-30,basic,True,994.78,1941,organic
+C-000618,David,Brown,david.brown4825@gmail.com,+1-449-275-6733,M,1990-04-26,Houston,TX,US,2023-01-17,enterprise,True,14413.42,31872,partner
+C-000619,Frank,Gonzalez,frank.gonzalez5099@protonmail.com,+1-321-578-2265,M,,Charlotte,NC,US,2022-07-23,pro,True,6843.42,37636,partner
+C-000620,Ian,Davis,iandavis8471@icloud.com,+1-574-144-4175,NB,1965-02-04,Dallas,TX,US,2022-04-17,basic,True,8327.8,26562,social
+C-000621,Harper,Taylor,harper.taylor1840@gmail.com,+1-728-353-9606,NB,1968-04-28,Austin,TX,US,2023-12-26,enterprise,True,4487.44,650,
+C-000622,Frank,Robinson,frank.robinson822@yahoo.com,+1-478-905-4069,F,,Houston,TX,US,2023-12-20,enterprise,True,3599.47,27413,referral
+C-000623,Tina,Garcia,tina_garcia5303@gmail.com,+1-361-233-2084,NB,,San Antonio,TX,US,2023-11-16,enterprise,True,7360.47,21707,referral
+C-000624,Ethan,Thomas,ethanthomas568@icloud.com,+1-606-730-4118,M,1995-02-27,San Antonio,TX,US,2022-11-11,basic,True,4940.08,8785,organic
+C-000625,Marco,Miller,marco.miller2749@outlook.com,+1-354-604-8191,M,1971-04-19,New York,NY,US,2022-02-13,enterprise,True,14574.15,14791,paid_ad
+C-000626,Rita,Robinson,ritarobinson4980@icloud.com,+1-387-641-8572,F,,Seattle,WA,US,2023-01-02,free,True,14359.83,18535,organic
+C-000627,Tina,Nguyen,tina_nguyen494@hey.com,+1-290-963-5842,NB,,Dallas,TX,US,2024-02-05,basic,True,11913.32,9590,organic
+C-000628,Caleb,Jackson,calebjackson5145@hey.com,+1-733-163-4113,M,1982-10-14,Austin,TX,US,2023-08-24,pro,True,14068.47,46018,paid_ad
+C-000629,Ian,Scott,ian.scott2718@icloud.com,+1-795-499-2163,M,1989-09-13,Atlanta,GA,US,2022-03-06,pro,True,6348.86,45228,referral
+C-000630,Alice,Anderson,alice.anderson289@hey.com,+1-397-128-6898,,1994-12-04,San Diego,CA,US,2022-07-30,pro,False,13631.53,1279,paid_ad
+C-000631,Caleb,Rodriguez,caleb.rodriguez8092@hey.com,,M,,Orlando,FL,US,2024-05-08,basic,True,8472.74,35689,referral
+C-000632,Ethan,Harris,ethan_harris3025@protonmail.com,+1-297-396-2297,F,1963-02-12,San Antonio,TX,US,2023-11-27,pro,True,10582.2,35502,referral
+C-000633,Sam,Taylor,samtaylor5514@protonmail.com,,,,Minneapolis,MN,US,2023-07-06,pro,True,12261.95,49371,social
+C-000634,Mia,Clark,mia.clark4298@yahoo.com,+1-886-506-9442,,1963-01-12,Boston,MA,US,2023-12-22,free,True,13274.06,22200,paid_ad
+C-000635,Wendy,Young,wendy.young6355@hey.com,+1-593-418-8526,NB,,Dallas,TX,US,2022-05-19,enterprise,True,12453.12,27107,organic
+C-000636,Jack,Hernandez,jack_hernandez5455@gmail.com,+1-222-828-6398,NB,,San Diego,CA,US,2022-05-21,pro,True,14556.91,12468,referral
+C-000637,Bella,Lopez,bellalopez5290@yahoo.com,+1-230-196-7495,,1998-03-07,Los Angeles,CA,US,2023-03-25,pro,True,5021.9,32364,partner
+C-000638,Zane,Thompson,zane_thompson8305@hey.com,+1-673-644-8559,,2003-09-04,New York,NY,US,2024-12-12,pro,True,206.45,46528,organic
+C-000639,Grace,Hernandez,grace_hernandez2305@hey.com,+1-567-807-5224,,1993-05-11,Dallas,TX,US,2024-07-05,enterprise,True,9751.51,46965,social
+C-000640,Zane,Lewis,zane_lewis5117@protonmail.com,+1-724-694-5787,M,1991-06-25,San Diego,CA,US,2022-10-06,pro,True,3681.35,12395,social
+C-000641,Carol,Miller,carolmiller862@gmail.com,+1-304-315-9549,NB,1978-10-15,Detroit,MI,US,2022-11-22,pro,True,6581.31,43355,organic
+C-000642,Ian,Torres,iantorres5770@hey.com,,,1977-09-07,Detroit,MI,US,2022-08-27,enterprise,False,6153.21,5946,partner
+C-000643,Kyle,Hill,kylehill8601@yahoo.com,+1-203-830-9490,NB,1960-09-22,Atlanta,GA,US,2024-09-22,basic,True,1240.85,6389,social
+C-000644,Olivia,Martin,olivia_martin1275@hey.com,,,1967-10-06,Seattle,WA,US,2024-01-26,pro,False,1658.18,25549,organic
+C-000645,Eve,Lopez,evelopez8857@icloud.com,,NB,1973-02-20,Denver,CO,US,2022-07-31,basic,True,14426.38,40139,partner
+C-000646,Uma,Brown,umabrown7602@icloud.com,,NB,1966-11-09,Portland,OR,US,2022-03-16,basic,True,9921.14,732,
+C-000647,Wendy,Wright,wendy_wright3297@gmail.com,+1-418-104-7202,NB,2001-12-20,Houston,TX,US,2024-11-28,basic,True,1465.55,47144,
+C-000648,Leo,Wilson,leowilson7252@gmail.com,+1-698-858-9044,F,1986-06-16,New York,NY,US,2024-10-29,enterprise,True,217.79,42489,partner
+C-000649,Jack,Taylor,jack.taylor8329@icloud.com,+1-307-912-6669,M,1993-04-27,New York,NY,US,2023-10-14,basic,True,9331.83,31351,partner
+C-000650,David,Hill,davidhill8448@hey.com,,F,1968-01-26,Denver,CO,US,2022-01-10,enterprise,True,4479.63,25390,organic
+C-000651,Bob,Perez,bob_perez9044@protonmail.com,,,1976-09-14,Detroit,MI,US,2024-08-25,free,True,657.32,19418,social
+C-000652,Eve,Robinson,eve.robinson6462@outlook.com,+1-863-309-7085,NB,1961-08-24,Houston,TX,US,2022-12-02,basic,True,1546.95,6220,partner
+C-000653,Alice,Williams,alicewilliams3173@icloud.com,+1-314-349-9961,F,1962-09-27,Detroit,MI,US,2024-02-10,enterprise,True,6313.9,24237,organic
+C-000654,Wendy,Johnson,wendy_johnson8872@yahoo.com,+1-965-466-5950,M,,Seattle,WA,US,2022-08-03,pro,False,5975.47,47085,partner
+C-000655,Yara,Jones,yara_jones4049@icloud.com,+1-250-322-1200,,2001-02-25,Nashville,TN,US,2023-11-26,enterprise,True,7899.83,32158,paid_ad
+C-000656,Eve,Perez,eve_perez5470@yahoo.com,+1-752-198-9249,F,1977-10-09,Nashville,TN,US,2023-12-31,basic,True,14759.7,30059,referral
+C-000657,Grace,Lopez,grace.lopez2450@hey.com,+1-581-616-6921,M,1974-09-20,Boston,MA,US,2024-08-23,free,True,5961.18,160,referral
+C-000658,Uma,Thompson,uma_thompson9173@icloud.com,,,1973-04-02,Portland,OR,US,2024-07-12,pro,True,4838.54,34093,referral
+C-000659,Aiden,Smith,aiden.smith7812@protonmail.com,+1-372-898-2007,M,1968-04-18,Detroit,MI,US,2022-12-23,free,True,3091.97,45949,partner
+C-000660,Hank,Thompson,hank.thompson9447@icloud.com,+1-216-477-3015,F,1965-05-22,Detroit,MI,US,2024-08-11,free,False,12471.39,15111,paid_ad
+C-000661,Olivia,Miller,olivia_miller70@hey.com,+1-917-649-8594,F,1992-07-04,Austin,TX,US,2024-01-24,free,True,9088.17,20119,paid_ad
+C-000662,Tina,Lopez,tina.lopez9605@protonmail.com,+1-520-407-5146,M,1976-01-18,Miami,FL,US,2024-03-04,pro,True,13908.66,24507,social
+C-000663,Julia,Lewis,julialewis2614@yahoo.com,+1-391-774-7621,F,1961-12-25,Boston,MA,US,2023-06-26,free,False,14488.16,29367,social
+C-000664,Alice,Nguyen,alice.nguyen6530@outlook.com,+1-560-525-2538,NB,1992-01-06,New York,NY,US,2022-12-30,pro,False,10047.32,22364,organic
+C-000665,Leo,Moore,leo_moore8345@yahoo.com,+1-867-969-4781,M,2004-04-08,Boston,MA,US,2023-03-25,pro,True,14386.65,46696,social
+C-000666,Bella,Ramirez,bella.ramirez850@yahoo.com,+1-560-226-8143,F,2003-05-24,Atlanta,GA,US,2022-03-10,basic,True,13075.91,45289,paid_ad
+C-000667,Ian,White,ianwhite2604@gmail.com,+1-683-763-8966,NB,1964-04-23,Phoenix,AZ,US,2023-06-04,basic,True,9786.17,39264,partner
+C-000668,Marco,Moore,marcomoore4489@outlook.com,+1-762-612-5902,M,,Phoenix,AZ,US,2022-12-21,pro,True,11126.67,483,organic
+C-000669,Pete,Scott,petescott9459@hey.com,+1-731-230-7345,F,1964-03-18,Nashville,TN,US,2024-03-16,basic,True,1738.47,22109,social
+C-000670,Mia,Davis,miadavis4326@gmail.com,+1-684-665-8588,F,2002-05-11,Minneapolis,MN,US,2023-02-21,pro,True,11177.62,11693,paid_ad
+C-000671,Kyle,Thompson,kylethompson8176@outlook.com,+1-591-790-8468,,,New York,NY,US,2023-09-03,pro,True,4165.24,1291,social
+C-000672,Noah,Miller,noahmiller7297@protonmail.com,+1-900-197-7067,F,1982-02-08,Chicago,IL,US,2022-01-21,pro,True,9281.82,25237,partner
+C-000673,Frank,Harris,frankharris6830@icloud.com,+1-234-287-2155,F,2005-06-18,Houston,TX,US,2023-12-02,free,True,9325.04,33776,paid_ad
+C-000674,Harper,Jackson,harperjackson8696@gmail.com,+1-831-172-4989,NB,1969-02-12,Atlanta,GA,US,2022-12-24,enterprise,True,4693.31,37729,paid_ad
+C-000675,Carol,Garcia,carol.garcia8724@outlook.com,+1-393-351-5727,,1981-03-27,Denver,CO,US,2024-01-09,free,True,5282.0,28341,
+C-000676,Pete,Walker,pete.walker6078@icloud.com,,F,2000-12-26,Seattle,WA,US,2022-04-20,enterprise,True,5160.97,23570,partner
+C-000677,Noah,Williams,noah.williams6437@protonmail.com,+1-251-461-1195,M,1977-09-29,Minneapolis,MN,US,2022-10-30,pro,True,7962.76,26858,organic
+C-000678,Hank,Perez,hank.perez5661@icloud.com,,M,1994-09-19,Denver,CO,US,2024-09-12,basic,True,10173.63,41719,social
+C-000679,Aiden,Moore,aidenmoore1802@icloud.com,+1-742-479-8350,F,1992-04-16,Chicago,IL,US,2023-12-08,enterprise,True,12601.83,42232,
+C-000680,Luna,Moore,luna.moore9224@icloud.com,,NB,1970-02-28,Orlando,FL,US,2024-03-07,basic,True,10208.48,46431,partner
+C-000681,Luna,Gonzalez,lunagonzalez4573@outlook.com,+1-812-752-6721,M,1993-11-27,Atlanta,GA,US,2023-09-17,basic,False,1125.59,49539,organic
+C-000682,Rita,Hill,rita_hill1457@gmail.com,+1-353-300-7921,,2004-10-11,Portland,OR,US,2022-06-29,pro,True,1510.83,31314,partner
+C-000683,Jack,Smith,jack_smith5835@outlook.com,+1-933-823-2013,F,1982-05-31,Detroit,MI,US,2022-07-08,pro,True,11625.58,32658,partner
+C-000684,Marco,Flores,marcoflores1510@outlook.com,+1-419-676-2532,,1978-11-09,Nashville,TN,US,2023-10-25,pro,True,2510.53,48890,partner
+C-000685,Quinn,Williams,quinn.williams2455@icloud.com,,NB,1985-08-01,Dallas,TX,US,2023-09-14,enterprise,True,11537.29,1688,partner
+C-000686,Aiden,Allen,aiden.allen6009@icloud.com,+1-655-412-2209,NB,1995-10-31,Orlando,FL,US,2022-02-21,enterprise,True,4753.82,46393,referral
+C-000687,Carol,Hill,carol_hill6750@yahoo.com,,NB,1990-04-29,Houston,TX,US,2024-01-25,pro,True,12423.29,45957,social
+C-000688,Karen,Wright,karen_wright5593@gmail.com,+1-476-470-7695,M,,New York,NY,US,2022-12-26,enterprise,False,1927.13,11086,
+C-000689,Alice,Smith,alicesmith8086@yahoo.com,,F,1967-12-21,Chicago,IL,US,2024-12-01,enterprise,True,2790.13,11491,organic
+C-000690,Marco,Lee,marco_lee1255@yahoo.com,+1-608-635-4554,F,1974-01-29,Portland,OR,US,2022-12-16,pro,False,6924.22,33450,
+C-000691,Quinn,Anderson,quinnanderson4408@gmail.com,+1-509-160-6495,NB,1989-08-11,Los Angeles,CA,US,2023-12-19,basic,False,13783.1,10476,partner
+C-000692,Diana,Harris,diana.harris7701@outlook.com,+1-795-467-8156,,1969-09-03,Dallas,TX,US,2023-07-10,free,False,12106.82,14113,
+C-000693,Luna,Lopez,luna_lopez5300@outlook.com,+1-266-618-8875,NB,1980-12-31,San Antonio,TX,US,2024-09-18,enterprise,True,1390.1,38933,organic
+C-000694,David,Moore,david_moore5724@gmail.com,+1-309-165-9109,M,1968-08-14,San Antonio,TX,US,2024-03-26,pro,True,5908.49,42589,partner
+C-000695,Bob,Hernandez,bob.hernandez8645@protonmail.com,+1-740-649-1206,NB,1970-09-04,Minneapolis,MN,US,2022-11-20,free,True,14817.73,22274,social
+C-000696,Gavin,Young,gavin_young8675@protonmail.com,,F,1988-04-21,Detroit,MI,US,2022-09-04,basic,False,12455.52,33919,
+C-000697,Diana,Williams,diana_williams9752@hey.com,,F,1976-10-08,Detroit,MI,US,2023-10-05,basic,True,115.04,27339,referral
+C-000698,Nora,Perez,nora.perez4105@gmail.com,+1-614-877-2597,F,1972-06-02,Denver,CO,US,2022-05-27,free,True,10373.65,42122,paid_ad
+C-000699,Jack,Young,jackyoung2621@outlook.com,+1-945-552-9108,M,,Phoenix,AZ,US,2024-04-08,free,True,11852.95,36057,social
+C-000700,Gavin,Johnson,gavin.johnson6438@hey.com,+1-595-583-4479,F,1983-01-09,San Antonio,TX,US,2023-05-05,free,True,3484.7,49889,
+C-000701,Frank,Wilson,frank.wilson4931@icloud.com,+1-482-885-5070,NB,,Houston,TX,US,2023-12-07,enterprise,True,12459.17,12782,organic
+C-000702,Wendy,Williams,wendywilliams9866@icloud.com,+1-889-757-6049,F,,New York,NY,US,2022-07-14,basic,True,13484.02,39756,
+C-000703,Vince,Ramirez,vinceramirez9715@outlook.com,+1-928-687-1084,M,1994-11-17,San Diego,CA,US,2024-02-24,enterprise,True,9808.42,12654,
+C-000704,Harper,Anderson,harperanderson6892@gmail.com,+1-966-256-5713,,1988-06-28,Atlanta,GA,US,2024-01-09,enterprise,True,13545.97,37461,organic
+C-000705,Karen,Moore,karenmoore7485@outlook.com,,F,1980-02-01,Detroit,MI,US,2022-09-14,free,True,13918.95,33374,social
+C-000706,Ian,Scott,ian.scott7711@protonmail.com,+1-515-133-5679,NB,1970-09-09,San Diego,CA,US,2023-08-02,free,True,11779.03,49870,partner
+C-000707,Uma,Thompson,uma.thompson6109@yahoo.com,+1-609-991-4806,,1987-08-28,Houston,TX,US,2022-01-24,enterprise,True,14594.51,35956,referral
+C-000708,Marco,Jackson,marco_jackson8100@protonmail.com,,M,1994-08-01,Denver,CO,US,2022-05-24,free,True,6627.02,17564,
+C-000709,David,White,david_white7458@gmail.com,+1-934-731-5905,M,1995-10-10,Austin,TX,US,2024-05-22,free,True,8524.84,29005,referral
+C-000710,Rita,Sanchez,rita_sanchez3001@yahoo.com,+1-543-511-4520,,,Miami,FL,US,2023-01-17,enterprise,True,6772.59,29127,paid_ad
+C-000711,Kyle,Sanchez,kyle.sanchez2680@hey.com,+1-490-703-1214,F,2001-04-27,Los Angeles,CA,US,2023-11-24,basic,True,3662.04,47219,referral
+C-000712,Quinn,Allen,quinn.allen7090@icloud.com,+1-548-519-9205,,2003-12-19,Portland,OR,US,2022-08-15,basic,False,7835.47,45011,social
+C-000713,Noah,Wright,noah_wright8695@protonmail.com,+1-399-830-3428,M,2001-11-06,Portland,OR,US,2024-01-27,basic,True,5897.76,48159,paid_ad
+C-000714,Ivy,Martinez,ivy_martinez6350@gmail.com,+1-207-847-8971,F,,Detroit,MI,US,2024-05-16,free,False,4996.14,47469,
+C-000715,Grace,Thomas,grace.thomas7212@outlook.com,+1-660-411-8343,M,1983-07-04,Seattle,WA,US,2024-02-25,pro,True,10040.52,43958,referral
+C-000716,Caleb,Martin,caleb.martin9302@icloud.com,+1-594-184-5231,NB,,Los Angeles,CA,US,2023-03-21,pro,True,9960.22,23983,referral
+C-000717,Yara,Flores,yara.flores3225@yahoo.com,+1-550-181-7200,M,1984-11-22,Nashville,TN,US,2022-05-28,basic,True,4682.0,30645,social
+C-000718,Alice,Nguyen,alicenguyen9231@icloud.com,+1-974-837-5028,M,1967-12-20,Charlotte,NC,US,2022-12-27,enterprise,True,1789.17,41660,social
+C-000719,Harper,Gonzalez,harper.gonzalez8975@yahoo.com,+1-643-788-6023,NB,,Orlando,FL,US,2024-05-29,pro,True,4806.61,47187,organic
+C-000720,Diana,Thomas,dianathomas8277@outlook.com,+1-810-363-2844,M,1963-09-01,San Antonio,TX,US,2022-08-12,enterprise,True,5653.41,43414,social
+C-000721,Pete,Thompson,petethompson3816@hey.com,,F,1991-05-10,Orlando,FL,US,2022-09-25,enterprise,True,6851.21,17310,social
+C-000722,Xander,Johnson,xander.johnson1154@hey.com,+1-954-110-5729,NB,1961-11-01,Phoenix,AZ,US,2022-12-25,pro,True,7132.37,45866,social
+C-000723,Ian,Perez,ianperez2119@protonmail.com,+1-958-266-5643,F,,Atlanta,GA,US,2023-09-22,basic,False,4923.91,30041,partner
+C-000724,Sam,Brown,sambrown2576@gmail.com,+1-311-982-6328,M,1968-12-18,Charlotte,NC,US,2022-05-13,free,True,14159.63,6195,social
+C-000725,Noah,Gonzalez,noah_gonzalez3652@outlook.com,+1-544-976-4349,,1967-08-28,Austin,TX,US,2022-07-11,free,True,11508.54,30202,organic
+C-000726,Karen,Wilson,karenwilson2305@hey.com,+1-201-592-3471,,1979-04-06,Denver,CO,US,2022-09-19,enterprise,True,12203.36,5789,organic
+C-000727,Alice,Hill,alice_hill9215@icloud.com,+1-303-736-5207,,1972-04-03,Seattle,WA,US,2023-06-29,pro,False,6567.03,29146,paid_ad
+C-000728,Noah,Ramirez,noahramirez8477@hey.com,+1-974-224-5625,M,1990-06-09,Seattle,WA,US,2024-08-31,pro,True,11934.32,2508,partner
+C-000729,Olivia,Anderson,olivia.anderson3764@protonmail.com,+1-791-755-6451,,,Phoenix,AZ,US,2023-12-01,free,False,5032.84,8557,paid_ad
+C-000730,Frank,White,frankwhite1746@protonmail.com,+1-329-265-5601,NB,1972-10-01,Detroit,MI,US,2024-02-25,enterprise,False,2846.97,2415,paid_ad
+C-000731,Ian,Clark,ian.clark2099@protonmail.com,+1-354-640-1666,NB,,Denver,CO,US,2022-11-21,free,False,2194.04,16914,
+C-000732,Bella,Gonzalez,bella.gonzalez2485@outlook.com,+1-286-182-3921,M,1984-10-20,Miami,FL,US,2023-08-10,pro,True,11873.39,19886,
+C-000733,Xander,Wright,xander_wright2175@outlook.com,+1-993-212-1985,F,1997-07-29,Nashville,TN,US,2023-05-16,enterprise,True,10109.53,28755,social
+C-000734,Kyle,Wilson,kyle_wilson4914@protonmail.com,+1-361-149-9155,,1972-06-18,Boston,MA,US,2022-01-04,enterprise,False,10295.41,48961,
+C-000735,Olivia,Gonzalez,olivia_gonzalez3122@yahoo.com,+1-428-638-3910,F,2005-09-16,Atlanta,GA,US,2024-06-04,free,False,14039.6,49558,
+C-000736,Uma,Lee,uma_lee4513@icloud.com,+1-973-539-1015,,1960-10-02,Los Angeles,CA,US,2023-12-05,enterprise,True,9531.39,25157,organic
+C-000737,Hank,Hernandez,hank.hernandez3951@protonmail.com,+1-869-956-8186,,,Denver,CO,US,2022-08-12,pro,True,1864.74,36796,social
+C-000738,Marco,Rodriguez,marco_rodriguez8881@protonmail.com,+1-900-504-4840,M,,Seattle,WA,US,2022-10-06,basic,False,8896.44,30261,
+C-000739,Uma,Wilson,umawilson6861@gmail.com,+1-205-679-1644,M,1967-08-17,Los Angeles,CA,US,2022-12-28,pro,False,12554.32,40158,paid_ad
+C-000740,Ian,Perez,ian.perez6080@hey.com,+1-694-349-9550,NB,,Los Angeles,CA,US,2023-01-21,basic,True,2876.49,32665,
+C-000741,Noah,Clark,noahclark2944@hey.com,+1-539-942-1208,M,1989-12-26,Miami,FL,US,2024-11-25,enterprise,False,12092.95,22041,referral
+C-000742,Yara,Rodriguez,yara_rodriguez1948@gmail.com,+1-976-608-1949,M,,San Antonio,TX,US,2024-09-20,free,True,11294.44,28832,partner
+C-000743,Caleb,Brown,caleb_brown7430@hey.com,+1-830-212-1777,NB,,Charlotte,NC,US,2024-05-21,enterprise,True,6100.95,33478,paid_ad
+C-000744,Aiden,Anderson,aiden.anderson1889@yahoo.com,+1-488-409-1142,,,New York,NY,US,2024-03-26,free,True,14041.48,10927,paid_ad
+C-000745,Jack,Torres,jack.torres9021@icloud.com,,,2001-12-24,San Antonio,TX,US,2024-10-29,basic,True,8810.33,33804,organic
+C-000746,Marco,Rodriguez,marco.rodriguez7572@icloud.com,+1-766-621-7918,M,1977-02-28,Nashville,TN,US,2023-06-03,basic,True,4344.53,16965,referral
+C-000747,Mia,Nguyen,mia_nguyen9259@hey.com,+1-632-306-7056,NB,,Boston,MA,US,2022-10-16,enterprise,False,14985.94,11659,partner
+C-000748,Leo,Martinez,leomartinez8554@hey.com,+1-740-830-9530,NB,1960-09-26,Chicago,IL,US,2023-03-09,basic,True,11568.13,5408,paid_ad
+C-000749,Julia,Miller,juliamiller3240@icloud.com,+1-476-196-5858,,1995-05-05,Detroit,MI,US,2022-03-25,pro,True,3517.81,11292,
+C-000750,Quinn,Rodriguez,quinnrodriguez3293@yahoo.com,+1-386-338-7905,,,Houston,TX,US,2022-09-04,free,True,231.36,32119,partner
+C-000751,Bob,Nguyen,bob.nguyen2963@gmail.com,+1-395-194-2697,NB,2004-05-22,New York,NY,US,2022-06-23,pro,True,14199.38,31461,referral
+C-000752,Zane,White,zane_white5908@hey.com,,,,Seattle,WA,US,2024-01-28,enterprise,True,2488.8,34175,referral
+C-000753,Tina,Lewis,tina_lewis9235@gmail.com,+1-378-450-1065,M,2003-05-26,Miami,FL,US,2024-05-23,pro,False,5570.76,19847,organic
+C-000754,Ivy,Nguyen,ivynguyen2065@yahoo.com,,NB,1966-10-31,Orlando,FL,US,2024-06-08,basic,True,4326.2,9576,social
+C-000755,Julia,Sanchez,julia.sanchez6220@gmail.com,,M,1998-12-29,Chicago,IL,US,2022-12-03,basic,True,11493.66,37853,referral
+C-000756,Fiona,Jones,fiona_jones9403@icloud.com,+1-859-542-7599,M,1997-07-11,Houston,TX,US,2022-02-03,enterprise,True,10580.16,5519,social
+C-000757,Quinn,King,quinnking9534@yahoo.com,+1-847-610-2153,M,,Seattle,WA,US,2023-10-25,pro,True,5530.7,2018,referral
+C-000758,Luna,Hill,lunahill1490@outlook.com,+1-404-174-9797,F,,New York,NY,US,2024-12-11,enterprise,True,2817.06,5208,
+C-000759,Pete,Flores,pete.flores5655@outlook.com,,NB,1964-01-15,Minneapolis,MN,US,2024-08-31,pro,True,10229.43,6640,organic
+C-000760,Tina,Lee,tina_lee9006@yahoo.com,+1-896-953-6228,F,2005-12-06,Boston,MA,US,2022-12-21,basic,True,12269.62,48638,partner
+C-000761,Caleb,Allen,caleb.allen9681@gmail.com,+1-789-782-4551,F,1970-03-24,Orlando,FL,US,2023-10-23,enterprise,True,6520.23,21975,referral
+C-000762,Grace,Williams,grace.williams8177@hey.com,,,,San Diego,CA,US,2022-02-22,basic,True,13524.81,42288,social
+C-000763,David,Jackson,david.jackson4242@protonmail.com,,,,Orlando,FL,US,2023-09-13,free,False,8880.74,7264,referral
+C-000764,Leo,Sanchez,leo_sanchez7020@outlook.com,+1-795-214-8200,,,Dallas,TX,US,2024-09-26,pro,True,3377.36,34061,organic
+C-000765,Zane,Thomas,zane.thomas9676@yahoo.com,+1-908-358-9063,,1962-08-13,Charlotte,NC,US,2023-09-02,free,True,1669.04,36581,referral
+C-000766,Pete,Smith,pete.smith563@yahoo.com,+1-376-827-7421,F,,Seattle,WA,US,2023-11-27,pro,True,10724.21,45114,organic
+C-000767,Pete,Ramirez,peteramirez2372@protonmail.com,+1-695-606-4489,F,,Los Angeles,CA,US,2022-05-23,pro,True,12153.42,17842,organic
+C-000768,Grace,Lee,grace_lee6863@icloud.com,+1-487-877-9246,M,1982-01-20,Minneapolis,MN,US,2022-08-10,enterprise,True,10891.5,36771,paid_ad
+C-000769,Noah,Lewis,noah_lewis8123@outlook.com,+1-983-788-4823,NB,1973-01-03,Nashville,TN,US,2023-05-11,basic,True,3777.73,18626,referral
+C-000770,Bella,Perez,bella.perez687@gmail.com,+1-545-613-6628,F,1971-11-07,Houston,TX,US,2024-09-30,pro,True,6828.5,21329,referral
+C-000771,Kyle,Hernandez,kyle_hernandez4387@icloud.com,+1-225-455-3464,NB,,Austin,TX,US,2023-09-07,pro,False,13219.98,9659,organic
+C-000772,Fiona,Taylor,fiona_taylor6924@gmail.com,+1-628-991-9655,NB,,Austin,TX,US,2024-02-27,pro,True,11763.65,27574,paid_ad
+C-000773,Hank,Torres,hanktorres3901@icloud.com,+1-335-121-2387,NB,1985-11-21,Dallas,TX,US,2023-07-29,enterprise,True,1278.31,49138,paid_ad
+C-000774,Bob,Jones,bob_jones8498@yahoo.com,,,2005-10-13,Orlando,FL,US,2023-12-10,free,True,1414.16,502,referral
+C-000775,Ivy,Torres,ivy_torres3742@outlook.com,+1-485-482-1850,,,Houston,TX,US,2022-06-24,pro,False,2919.63,36242,paid_ad
+C-000776,Mia,Smith,mia.smith1621@yahoo.com,+1-393-488-4633,NB,,Portland,OR,US,2022-01-14,free,True,6839.27,11395,referral
+C-000777,Ian,Anderson,ian_anderson6845@hey.com,+1-565-251-3879,,2004-11-01,Dallas,TX,US,2024-12-20,free,True,14782.82,16146,social
+C-000778,Eve,Harris,eve_harris4160@yahoo.com,+1-703-879-8704,,1962-08-01,Dallas,TX,US,2023-06-17,free,True,8608.72,33319,paid_ad
+C-000779,Pete,Sanchez,pete.sanchez7224@hey.com,,,,Orlando,FL,US,2023-12-25,basic,False,2175.03,46669,partner
+C-000780,Bob,Taylor,bobtaylor1087@protonmail.com,+1-638-187-8730,,1962-12-16,Minneapolis,MN,US,2023-09-13,enterprise,True,9055.35,24354,paid_ad
+C-000781,Kyle,Nguyen,kylenguyen6865@hey.com,,M,1965-10-06,Atlanta,GA,US,2024-02-11,basic,False,11670.28,38756,paid_ad
+C-000782,Hank,Gonzalez,hank_gonzalez467@yahoo.com,+1-786-129-5834,F,1964-02-20,Nashville,TN,US,2022-05-25,enterprise,True,11003.15,39582,organic
+C-000783,Vince,King,vince_king5590@outlook.com,+1-713-592-2474,F,,Nashville,TN,US,2022-04-09,basic,True,6711.38,40421,organic
+C-000784,Pete,Martinez,petemartinez3067@outlook.com,+1-597-966-5715,F,1999-10-16,Charlotte,NC,US,2022-01-07,basic,True,8808.09,17291,social
+C-000785,Noah,Lee,noah_lee8507@icloud.com,,,1982-08-07,Nashville,TN,US,2023-10-26,basic,True,5591.24,33757,
+C-000786,Tina,Flores,tinaflores8585@yahoo.com,+1-381-418-3346,NB,1969-04-15,New York,NY,US,2024-04-13,free,True,7082.43,33112,organic
+C-000787,Xander,Flores,xanderflores1676@protonmail.com,+1-275-589-6331,F,,Dallas,TX,US,2022-10-06,pro,True,12329.34,19096,referral
+C-000788,Olivia,Perez,olivia_perez577@hey.com,,NB,1972-01-26,Los Angeles,CA,US,2022-07-01,enterprise,True,2185.98,39287,organic
+C-000789,Tina,Scott,tina_scott3640@yahoo.com,+1-672-433-5670,,,Atlanta,GA,US,2023-03-28,enterprise,True,816.13,17087,organic
+C-000790,Jack,Gonzalez,jackgonzalez3959@yahoo.com,+1-289-445-9074,M,,Seattle,WA,US,2024-06-18,enterprise,True,3682.1,31247,social
+C-000791,Karen,Harris,karen.harris3398@gmail.com,+1-895-974-4678,F,,Charlotte,NC,US,2024-05-02,basic,True,1773.26,39986,paid_ad
+C-000792,Uma,Walker,uma_walker7944@protonmail.com,,,1988-06-07,Atlanta,GA,US,2024-11-21,free,True,12893.76,38412,paid_ad
+C-000793,Vince,Harris,vinceharris9665@hey.com,+1-356-630-3763,NB,1979-04-23,Seattle,WA,US,2022-12-19,pro,True,13793.83,30621,referral
+C-000794,Marco,Nguyen,marco.nguyen5702@yahoo.com,,M,1979-06-02,Houston,TX,US,2023-05-01,enterprise,True,13344.2,16564,organic
+C-000795,Ian,Johnson,ian.johnson6361@hey.com,+1-781-414-7160,,,Chicago,IL,US,2024-06-10,free,True,10927.17,33505,social
+C-000796,Julia,Sanchez,julia_sanchez5518@icloud.com,+1-850-969-2985,M,1994-01-09,San Antonio,TX,US,2024-07-18,pro,True,9420.69,6766,social
+C-000797,Quinn,Wilson,quinn_wilson5616@icloud.com,,M,,Miami,FL,US,2023-02-22,free,True,10527.51,32330,social
+C-000798,David,Clark,davidclark6593@protonmail.com,+1-427-813-3443,,2005-11-21,San Diego,CA,US,2022-02-25,free,True,14286.5,38945,
+C-000799,Uma,Flores,uma.flores4993@hey.com,+1-702-278-6511,,1960-05-29,Austin,TX,US,2022-11-18,pro,True,13759.07,11893,referral
+C-000800,Diana,Jackson,diana.jackson5518@icloud.com,,,,Denver,CO,US,2023-10-23,basic,True,12220.17,43431,social
+C-000801,Pete,Young,peteyoung7402@outlook.com,,F,1983-06-03,Orlando,FL,US,2023-08-11,free,True,10679.63,26513,partner
+C-000802,Jack,Hill,jack_hill1617@yahoo.com,+1-751-877-6864,,1976-11-23,New York,NY,US,2024-05-11,basic,True,9705.58,14426,paid_ad
+C-000803,Wendy,Johnson,wendy.johnson738@protonmail.com,,F,1970-05-18,Chicago,IL,US,2022-07-24,free,True,1287.83,5845,referral
+C-000804,Leo,Thompson,leo.thompson6678@outlook.com,+1-752-558-4203,F,1974-02-23,Minneapolis,MN,US,2023-01-02,basic,True,7642.25,21132,social
+C-000805,Ian,Lewis,ian_lewis7057@outlook.com,+1-484-796-8394,,1989-06-09,Nashville,TN,US,2022-12-13,basic,True,12412.32,38361,organic
+C-000806,Carol,Hill,carol.hill1018@yahoo.com,+1-749-173-5236,NB,,Seattle,WA,US,2024-06-12,pro,True,3499.08,23461,referral
+C-000807,Vince,Smith,vince_smith9276@icloud.com,+1-786-629-2096,NB,1960-08-16,San Antonio,TX,US,2023-09-07,enterprise,True,836.97,20807,paid_ad
+C-000808,Wendy,Flores,wendy.flores2834@icloud.com,+1-425-834-3235,,,Dallas,TX,US,2024-12-27,basic,False,9599.18,1810,partner
+C-000809,Mia,Brown,miabrown2222@protonmail.com,+1-657-902-3265,M,1999-01-29,San Antonio,TX,US,2023-01-08,free,False,13573.21,2066,paid_ad
+C-000810,Quinn,Martin,quinnmartin765@protonmail.com,+1-807-294-9039,F,,Minneapolis,MN,US,2023-11-01,pro,True,824.28,7553,organic
+C-000811,Gavin,Sanchez,gavin_sanchez3505@hey.com,+1-601-820-9804,NB,1996-04-27,Dallas,TX,US,2022-03-06,free,False,12794.41,18179,organic
+C-000812,Eve,Brown,eve_brown4418@outlook.com,+1-889-915-1165,NB,1964-02-07,Atlanta,GA,US,2023-03-18,basic,True,14469.27,2812,social
+C-000813,Olivia,Sanchez,olivia_sanchez9762@outlook.com,+1-844-974-5342,,1987-04-23,Orlando,FL,US,2023-08-13,pro,True,1279.66,5028,partner
+C-000814,Pete,Martin,pete_martin9206@icloud.com,+1-656-615-7065,F,1985-07-02,Chicago,IL,US,2024-05-05,pro,True,13335.41,31095,social
+C-000815,Yara,Clark,yaraclark6243@icloud.com,,M,1992-04-18,Miami,FL,US,2024-08-05,free,True,5478.19,35772,paid_ad
+C-000816,Ethan,White,ethan_white3563@gmail.com,+1-657-492-8809,F,1971-02-22,Miami,FL,US,2022-02-09,free,True,10316.13,36384,referral
+C-000817,Vince,Rodriguez,vincerodriguez5149@outlook.com,+1-859-255-4669,F,1962-03-17,Miami,FL,US,2023-05-12,enterprise,True,10112.75,7,referral
+C-000818,Luna,Thomas,luna.thomas4964@outlook.com,+1-384-236-4787,F,1966-07-02,Seattle,WA,US,2024-07-08,free,True,13403.57,16782,social
+C-000819,Grace,Gonzalez,grace.gonzalez3402@yahoo.com,+1-640-668-4519,,1969-12-22,Portland,OR,US,2022-06-21,enterprise,True,11009.53,32615,social
+C-000820,Nora,Wright,nora.wright8572@protonmail.com,,NB,2000-01-16,Denver,CO,US,2022-09-29,free,True,5266.45,19293,partner
+C-000821,Olivia,Hernandez,olivia.hernandez3410@yahoo.com,+1-410-757-7785,NB,2002-07-20,Boston,MA,US,2022-11-09,enterprise,False,14363.35,28645,referral
+C-000822,Aiden,Hill,aidenhill5822@gmail.com,+1-354-221-6014,F,1981-10-29,Detroit,MI,US,2024-04-19,free,True,11340.82,30431,
+C-000823,Rita,White,rita_white8723@gmail.com,,,1983-09-02,Phoenix,AZ,US,2022-04-16,enterprise,True,7761.78,17931,paid_ad
+C-000824,Grace,Thompson,grace.thompson1733@yahoo.com,+1-772-318-6838,NB,,San Antonio,TX,US,2022-05-30,pro,True,10600.37,15658,paid_ad
+C-000825,Gavin,Martinez,gavin.martinez5387@yahoo.com,+1-688-936-2893,M,1972-03-09,Denver,CO,US,2024-08-13,pro,False,3477.29,628,paid_ad
+C-000826,Grace,Allen,graceallen4323@hey.com,,M,1961-07-30,Seattle,WA,US,2023-04-26,basic,False,11180.48,20839,
+C-000827,Hank,Martinez,hank.martinez5714@gmail.com,+1-583-395-8541,F,1985-09-05,Phoenix,AZ,US,2024-08-15,basic,True,1262.11,34256,partner
+C-000828,Julia,Clark,julia.clark9334@yahoo.com,+1-630-710-8876,M,1989-02-16,Boston,MA,US,2022-11-29,pro,True,14663.43,46056,
+C-000829,Eve,Walker,eve.walker2244@yahoo.com,+1-244-812-3481,M,,Detroit,MI,US,2023-11-25,pro,True,5507.53,155,organic
+C-000830,Hank,Scott,hank_scott97@outlook.com,+1-451-121-6242,NB,,Dallas,TX,US,2022-12-20,free,True,14803.86,20774,paid_ad
+C-000831,Eve,Williams,eve.williams2221@outlook.com,+1-548-114-5806,F,,San Diego,CA,US,2023-12-02,free,True,6618.92,39272,
+C-000832,Hank,Robinson,hank_robinson7963@hey.com,,F,1991-04-13,Dallas,TX,US,2022-05-24,enterprise,True,1929.62,24146,paid_ad
+C-000833,Caleb,Lopez,caleb_lopez6809@protonmail.com,+1-676-403-5215,NB,1977-10-06,Portland,OR,US,2023-06-10,basic,True,4682.9,26283,referral
+C-000834,David,Martinez,david.martinez8928@protonmail.com,+1-287-378-3855,,1970-03-10,Orlando,FL,US,2023-08-31,pro,False,14536.18,45780,referral
+C-000835,Yara,Davis,yara.davis4720@gmail.com,+1-596-193-1481,M,1963-08-08,Seattle,WA,US,2024-10-29,free,True,13177.97,7682,social
+C-000836,Rita,Jones,ritajones3924@icloud.com,+1-716-864-1437,M,1986-08-12,New York,NY,US,2024-08-27,basic,True,4821.31,37691,
+C-000837,Leo,Perez,leoperez6906@protonmail.com,+1-285-797-5129,F,1977-04-15,Austin,TX,US,2024-08-25,pro,True,5972.61,43,organic
+C-000838,Uma,Walker,uma.walker6053@hey.com,+1-822-783-1320,F,,Seattle,WA,US,2023-11-26,enterprise,True,6370.31,42918,paid_ad
+C-000839,Rita,Martinez,ritamartinez9892@hey.com,+1-827-521-6760,M,1962-08-27,Dallas,TX,US,2023-01-13,basic,True,2369.79,31664,partner
+C-000840,Ivy,Anderson,ivy.anderson5225@yahoo.com,,,1972-10-30,Portland,OR,US,2022-01-05,pro,True,9442.74,5243,partner
+C-000841,Frank,Hill,frank_hill4404@outlook.com,+1-696-243-1996,,,New York,NY,US,2024-12-02,pro,True,1231.09,12455,paid_ad
+C-000842,Jack,Martinez,jack_martinez1807@gmail.com,,F,,Phoenix,AZ,US,2023-04-07,enterprise,False,5537.77,35011,paid_ad
+C-000843,Yara,Hernandez,yara_hernandez9476@outlook.com,+1-898-944-3997,,2004-04-20,Miami,FL,US,2024-10-10,free,True,5498.63,48035,referral
+C-000844,Bella,Brown,bellabrown6919@protonmail.com,+1-868-224-6606,F,1998-07-14,Los Angeles,CA,US,2022-11-20,free,False,8414.38,38149,referral
+C-000845,Frank,Walker,frank.walker2240@protonmail.com,,M,1966-07-11,Austin,TX,US,2023-04-16,pro,True,3703.25,7650,referral
+C-000846,Bella,Thomas,bella_thomas3066@icloud.com,,NB,,Chicago,IL,US,2022-08-21,basic,False,11677.78,18016,partner
+C-000847,Kyle,Martin,kyle.martin7093@yahoo.com,+1-484-933-1347,M,,Detroit,MI,US,2023-07-03,free,True,6173.51,30005,organic
+C-000848,Xander,Young,xander_young7518@yahoo.com,+1-989-749-5353,NB,1992-03-12,Houston,TX,US,2024-06-18,pro,True,12743.47,22195,partner
+C-000849,Harper,Robinson,harper.robinson2363@yahoo.com,+1-426-148-2858,F,,San Diego,CA,US,2024-03-31,enterprise,True,10055.61,12055,partner
+C-000850,Pete,Nguyen,petenguyen6067@icloud.com,+1-489-494-8477,,1987-03-02,Boston,MA,US,2023-07-23,free,True,9486.53,12704,
+C-000851,Leo,Wilson,leo.wilson1648@icloud.com,+1-495-203-6002,NB,,Phoenix,AZ,US,2022-11-26,pro,True,1968.35,24859,referral
+C-000852,Yara,Gonzalez,yaragonzalez203@hey.com,,F,1987-05-12,Denver,CO,US,2023-12-17,basic,True,2594.91,13012,referral
+C-000853,Marco,Wilson,marco.wilson7574@hey.com,+1-892-586-6456,M,1997-12-01,Dallas,TX,US,2023-02-28,pro,True,11612.3,45986,social
+C-000854,Aiden,Thomas,aiden_thomas9559@hey.com,+1-369-667-3811,NB,1963-03-15,Los Angeles,CA,US,2023-05-13,enterprise,True,13630.19,1351,social
+C-000855,Sam,Miller,sam_miller9506@yahoo.com,+1-315-733-5226,M,1969-11-15,San Diego,CA,US,2023-11-20,enterprise,True,13842.53,49830,organic
+C-000856,Olivia,Harris,oliviaharris7196@gmail.com,+1-923-163-3062,NB,,Denver,CO,US,2022-04-25,basic,True,4657.13,8841,
+C-000857,Jack,Thompson,jackthompson7512@icloud.com,+1-614-803-4084,M,1979-07-26,Orlando,FL,US,2023-08-05,basic,True,9935.48,38391,social
+C-000858,Ethan,Smith,ethansmith4796@outlook.com,+1-559-327-3005,F,1980-03-23,Phoenix,AZ,US,2023-07-15,basic,False,87.82,37186,organic
+C-000859,Karen,Scott,karenscott119@hey.com,+1-748-294-3948,,,Denver,CO,US,2023-06-22,free,True,11269.59,45318,social
+C-000860,Caleb,Miller,caleb_miller5883@yahoo.com,+1-644-129-4409,M,1979-03-26,Miami,FL,US,2023-02-20,pro,True,3723.88,47251,referral
+C-000861,Ivy,Scott,ivy_scott780@yahoo.com,+1-874-244-5143,,1976-07-23,Chicago,IL,US,2024-08-05,pro,True,3245.39,32226,
+C-000862,Vince,Davis,vince.davis1178@protonmail.com,,NB,,Chicago,IL,US,2024-12-07,basic,False,12373.11,12629,
+C-000863,Caleb,Torres,caleb.torres1363@protonmail.com,,F,1965-11-30,San Diego,CA,US,2023-11-24,enterprise,True,1833.83,38616,paid_ad
+C-000864,Noah,White,noahwhite7375@icloud.com,+1-694-884-8084,F,,New York,NY,US,2022-05-19,basic,False,883.33,10809,referral
+C-000865,Leo,Thomas,leo.thomas763@icloud.com,+1-331-184-4131,F,,Orlando,FL,US,2024-04-01,basic,True,3856.93,40378,referral
+C-000866,Ivy,Jackson,ivy_jackson4251@hey.com,+1-848-953-6492,F,1983-07-12,Detroit,MI,US,2023-03-27,pro,True,14429.86,45137,referral
+C-000867,Kyle,Davis,kyledavis4194@protonmail.com,+1-989-446-9202,M,1970-03-14,Denver,CO,US,2022-05-11,pro,False,7335.21,18158,organic
+C-000868,Grace,Clark,grace_clark2295@protonmail.com,+1-748-692-7415,F,1961-02-04,Atlanta,GA,US,2022-11-16,pro,True,9484.94,4739,social
+C-000869,Eve,Thomas,eve.thomas4584@hey.com,+1-610-219-4056,,1976-05-18,Dallas,TX,US,2023-09-14,basic,True,5033.89,32071,organic
+C-000870,Hank,White,hank_white6790@yahoo.com,+1-369-940-5343,M,,Charlotte,NC,US,2023-10-10,enterprise,True,1949.62,25240,organic
+C-000871,Nora,Lee,noralee7165@protonmail.com,+1-906-218-7138,F,1966-08-11,Charlotte,NC,US,2022-11-03,basic,False,12550.13,9067,social
+C-000872,Caleb,Martin,caleb_martin7313@gmail.com,+1-298-136-9078,NB,,Los Angeles,CA,US,2023-07-18,basic,True,10160.85,14881,referral
+C-000873,Bob,Thompson,bob.thompson8527@protonmail.com,+1-843-778-6793,F,,Dallas,TX,US,2024-02-25,basic,False,5005.37,47688,
+C-000874,David,Brown,david.brown3656@gmail.com,+1-338-410-1283,,,San Diego,CA,US,2023-03-14,pro,False,1159.01,39010,
+C-000875,Bob,Anderson,bob_anderson5320@gmail.com,+1-349-304-7839,F,,Minneapolis,MN,US,2024-04-03,basic,True,7797.4,48518,partner
+C-000876,Vince,Anderson,vince.anderson2069@protonmail.com,+1-976-436-4677,NB,1999-02-07,Los Angeles,CA,US,2023-05-03,enterprise,True,13679.73,1813,organic
+C-000877,Ethan,Thomas,ethan.thomas3859@icloud.com,+1-836-109-9373,,1979-06-11,Boston,MA,US,2024-07-05,pro,True,10230.59,4602,organic
+C-000878,Wendy,Flores,wendy.flores6689@icloud.com,+1-679-520-7744,M,,Boston,MA,US,2024-08-18,enterprise,True,1866.39,28797,partner
+C-000879,Aiden,Perez,aiden.perez9137@icloud.com,,NB,1962-10-16,Denver,CO,US,2022-09-09,basic,True,13465.75,36439,social
+C-000880,Harper,Gonzalez,harper.gonzalez2797@yahoo.com,+1-666-614-8285,NB,1993-08-11,New York,NY,US,2022-10-22,free,True,10907.33,20909,social
+C-000881,Fiona,White,fionawhite390@yahoo.com,+1-255-257-9303,F,1984-12-11,San Antonio,TX,US,2023-10-20,enterprise,True,8476.09,16790,social
+C-000882,Quinn,Anderson,quinn_anderson7587@icloud.com,+1-956-459-6879,M,,San Diego,CA,US,2022-08-01,pro,False,4184.21,4282,partner
+C-000883,Leo,Garcia,leo.garcia9079@icloud.com,+1-512-652-3784,NB,1998-12-18,San Diego,CA,US,2022-01-06,basic,False,8971.04,39252,paid_ad
+C-000884,Ivy,Williams,ivywilliams7454@outlook.com,+1-455-467-2675,NB,1963-09-26,Detroit,MI,US,2024-01-13,pro,True,9834.59,18149,social
+C-000885,Noah,Lewis,noah_lewis8186@gmail.com,+1-656-394-7593,,2004-02-08,Minneapolis,MN,US,2024-04-01,enterprise,False,11284.06,1963,social
+C-000886,Caleb,Perez,caleb_perez5256@gmail.com,+1-604-991-8130,M,1988-06-06,San Antonio,TX,US,2022-05-10,enterprise,True,13190.63,10963,referral
+C-000887,Harper,Smith,harper_smith4591@outlook.com,+1-731-693-9560,F,1985-07-26,Charlotte,NC,US,2023-01-31,enterprise,True,5791.23,34104,paid_ad
+C-000888,Tina,Robinson,tina_robinson651@hey.com,+1-693-151-8283,NB,1991-01-09,Charlotte,NC,US,2023-07-29,enterprise,True,6478.89,22588,paid_ad
+C-000889,Harper,Miller,harpermiller2655@icloud.com,+1-436-531-2147,M,1979-12-18,Portland,OR,US,2023-11-13,enterprise,True,5865.67,28126,
+C-000890,Kyle,Martinez,kyle_martinez2878@outlook.com,+1-935-789-4262,M,1962-05-01,San Antonio,TX,US,2022-02-21,pro,True,11074.23,40570,
+C-000891,Uma,Torres,uma_torres9126@icloud.com,+1-321-240-6938,M,,Dallas,TX,US,2024-10-02,enterprise,True,10968.24,3203,
+C-000892,David,Sanchez,david_sanchez1383@icloud.com,+1-504-596-6654,NB,1977-02-19,Austin,TX,US,2022-09-27,free,False,2471.58,25714,referral
+C-000893,Vince,Rodriguez,vincerodriguez9492@protonmail.com,+1-310-398-6243,F,,Minneapolis,MN,US,2022-01-30,enterprise,True,2420.1,39888,partner
+C-000894,Fiona,White,fionawhite6273@protonmail.com,,,,Detroit,MI,US,2024-10-30,free,True,13275.35,21474,organic
+C-000895,Ian,Ramirez,ian.ramirez5377@icloud.com,+1-776-288-5216,NB,1971-05-18,Orlando,FL,US,2023-12-23,enterprise,True,11115.06,14959,referral
+C-000896,Nora,Sanchez,nora.sanchez2983@yahoo.com,+1-441-148-8267,NB,1964-11-11,Miami,FL,US,2022-04-09,free,True,2992.66,6016,social
+C-000897,Olivia,Clark,oliviaclark7727@gmail.com,+1-668-988-5112,M,1989-07-01,Austin,TX,US,2022-02-02,pro,True,4076.68,28840,partner
+C-000898,Grace,Scott,grace_scott915@gmail.com,,NB,1977-04-14,Portland,OR,US,2022-03-22,basic,True,2505.62,37495,referral
+C-000899,Karen,Harris,karen_harris6757@gmail.com,,F,1987-03-31,Boston,MA,US,2022-11-11,free,True,6402.46,4512,paid_ad
+C-000900,Bella,Wright,bella.wright5492@hey.com,,NB,1988-08-31,Minneapolis,MN,US,2024-06-04,free,True,1151.27,12803,partner
+C-000901,Bella,Sanchez,bella_sanchez153@protonmail.com,+1-278-841-1128,,,Denver,CO,US,2024-02-21,enterprise,True,2784.11,46581,referral
+C-000902,Jack,Lopez,jack.lopez7585@icloud.com,+1-341-230-4658,NB,1970-04-04,Portland,OR,US,2023-04-04,free,True,13142.53,43275,social
+C-000903,Uma,King,umaking8352@yahoo.com,+1-534-633-5970,F,,Nashville,TN,US,2022-09-03,free,False,8465.8,36879,organic
+C-000904,Aiden,Torres,aiden.torres3468@yahoo.com,,M,,Detroit,MI,US,2022-11-05,pro,True,6446.07,49197,paid_ad
+C-000905,Carol,Lee,carol.lee7317@outlook.com,+1-515-918-2874,F,1967-10-03,Boston,MA,US,2022-05-29,basic,False,3735.49,19259,social
+C-000906,Marco,Smith,marco.smith7948@hey.com,+1-639-852-1640,NB,1996-07-16,Nashville,TN,US,2024-05-13,free,False,9402.1,29922,paid_ad
+C-000907,Frank,Garcia,frank_garcia5243@outlook.com,+1-388-983-7027,,1965-12-05,Atlanta,GA,US,2024-03-16,pro,True,8722.97,15305,organic
+C-000908,Carol,Miller,carol_miller1554@icloud.com,+1-373-506-4072,M,,Los Angeles,CA,US,2024-11-09,pro,True,8072.36,17998,organic
+C-000909,Yara,Lee,yaralee6273@hey.com,+1-730-375-1640,F,1992-06-21,Miami,FL,US,2022-01-06,free,True,7063.71,8921,referral
+C-000910,David,Smith,davidsmith4703@gmail.com,,NB,1999-01-28,Atlanta,GA,US,2024-01-26,free,True,2349.48,38384,organic
+C-000911,Quinn,Davis,quinndavis6135@hey.com,+1-504-434-5821,M,1978-11-18,Charlotte,NC,US,2024-07-13,basic,False,14855.75,17737,social
+C-000912,Sam,Rodriguez,samrodriguez663@gmail.com,+1-373-853-3857,,1980-09-07,New York,NY,US,2022-11-07,enterprise,False,5037.58,5694,
+C-000913,Frank,Thompson,frank.thompson3861@icloud.com,,F,1974-03-24,San Antonio,TX,US,2023-06-13,enterprise,False,10734.45,20199,social
+C-000914,Caleb,Garcia,caleb_garcia35@gmail.com,+1-514-741-2744,,1986-03-11,Orlando,FL,US,2022-03-25,enterprise,True,8255.71,13642,
+C-000915,Nora,Harris,nora_harris8810@gmail.com,+1-295-866-6739,,1997-09-07,Atlanta,GA,US,2023-07-06,basic,False,725.84,45193,organic
+C-000916,Julia,Thompson,julia.thompson8864@yahoo.com,+1-461-298-5188,M,1980-03-13,New York,NY,US,2024-04-26,enterprise,True,6701.73,46439,paid_ad
+C-000917,Harper,Anderson,harper.anderson4151@outlook.com,+1-298-576-7700,F,1976-02-24,Phoenix,AZ,US,2024-04-25,basic,True,10720.97,12614,social
+C-000918,Quinn,Martinez,quinn_martinez909@yahoo.com,+1-322-898-5354,M,,Seattle,WA,US,2024-01-05,basic,True,3698.31,44511,partner
+C-000919,Grace,Clark,grace_clark651@protonmail.com,+1-454-618-6208,NB,,Houston,TX,US,2023-03-09,free,False,11360.42,28502,social
+C-000920,Vince,Lee,vince.lee6011@icloud.com,,F,1966-01-05,San Diego,CA,US,2023-07-25,free,True,1055.42,42220,
+C-000921,Noah,Scott,noah_scott7192@protonmail.com,,NB,1991-07-26,New York,NY,US,2023-02-04,free,False,11222.89,26362,social
+C-000922,Fiona,Moore,fiona_moore4243@protonmail.com,+1-993-584-7716,NB,,Portland,OR,US,2022-11-25,enterprise,True,14488.31,15242,paid_ad
+C-000923,Nora,Anderson,noraanderson8205@icloud.com,+1-576-401-7620,NB,1981-04-23,Seattle,WA,US,2022-12-30,basic,True,4676.91,48387,
+C-000924,Julia,Johnson,julia.johnson2528@gmail.com,+1-431-717-5787,NB,1990-11-29,Boston,MA,US,2022-09-13,basic,True,14816.12,33574,social
+C-000925,Carol,Gonzalez,carol_gonzalez729@outlook.com,+1-716-605-4116,F,2004-07-13,Atlanta,GA,US,2024-09-07,basic,True,12403.65,42583,
+C-000926,Olivia,Hernandez,olivia_hernandez2783@icloud.com,,,,Los Angeles,CA,US,2022-01-02,free,True,399.08,41162,paid_ad
+C-000927,Ethan,Young,ethan.young8345@hey.com,,,1963-12-15,San Antonio,TX,US,2024-12-12,enterprise,True,12892.41,43585,referral
+C-000928,Nora,Harris,noraharris8884@hey.com,,F,1993-03-19,Orlando,FL,US,2023-10-11,enterprise,True,14329.39,5647,
+C-000929,Bella,Lee,bella_lee3718@outlook.com,+1-492-783-4917,M,2002-01-10,San Diego,CA,US,2024-10-04,basic,True,4371.84,235,
+C-000930,Eve,Johnson,evejohnson8024@outlook.com,+1-250-555-2475,,,Dallas,TX,US,2024-04-13,basic,True,923.4,8706,partner
+C-000931,Zane,Taylor,zane.taylor6772@icloud.com,+1-570-722-9168,F,1989-04-19,Atlanta,GA,US,2023-04-04,pro,True,13601.2,34202,
+C-000932,Zane,Sanchez,zane_sanchez3601@yahoo.com,+1-930-737-3290,NB,1973-04-05,San Diego,CA,US,2024-03-09,pro,False,4012.62,10047,organic
+C-000933,Jack,Hill,jack.hill5825@outlook.com,+1-931-242-7900,NB,,Chicago,IL,US,2022-05-06,free,True,2778.9,5838,paid_ad
+C-000934,Quinn,King,quinnking7801@hey.com,,M,1965-08-17,San Antonio,TX,US,2023-06-06,free,True,8838.01,950,social
+C-000935,Harper,Anderson,harper_anderson9027@protonmail.com,+1-604-159-3665,,,Austin,TX,US,2024-03-31,basic,True,3617.07,29994,social
+C-000936,Ivy,Rodriguez,ivy_rodriguez7470@outlook.com,+1-240-230-7931,NB,,Minneapolis,MN,US,2022-07-13,basic,False,14741.1,33618,paid_ad
+C-000937,David,Williams,david_williams4026@hey.com,+1-756-450-8238,,,Denver,CO,US,2024-07-07,free,False,2294.5,48299,referral
+C-000938,Nora,Young,nora_young1025@hey.com,+1-812-857-9926,,1993-10-07,Phoenix,AZ,US,2024-05-17,enterprise,True,4312.34,26100,referral
+C-000939,Leo,Martin,leo.martin1948@outlook.com,+1-977-459-2167,NB,1998-10-15,San Diego,CA,US,2024-06-15,free,False,9227.29,18748,paid_ad
+C-000940,Rita,Garcia,rita_garcia8222@gmail.com,+1-477-924-5697,NB,,Boston,MA,US,2022-01-31,free,True,10333.63,1638,paid_ad
+C-000941,Aiden,Nguyen,aiden.nguyen2805@protonmail.com,+1-726-572-5284,M,1985-06-27,Houston,TX,US,2022-02-17,pro,True,9582.85,17205,referral
+C-000942,Tina,Lopez,tina_lopez5154@outlook.com,+1-533-576-7830,,,Boston,MA,US,2023-12-21,pro,True,11580.27,2044,
+C-000943,Karen,Allen,karen_allen5281@icloud.com,+1-666-242-3547,F,1967-06-06,Denver,CO,US,2023-01-11,pro,True,2860.6,33880,social
+C-000944,Karen,Sanchez,karen_sanchez848@hey.com,,F,1988-03-15,Miami,FL,US,2023-01-01,free,True,7469.22,44265,paid_ad
+C-000945,Yara,Torres,yara.torres5414@outlook.com,+1-984-858-9064,,1969-04-10,Nashville,TN,US,2022-08-04,enterprise,True,14068.18,27865,paid_ad
+C-000946,Tina,Sanchez,tina_sanchez9122@yahoo.com,+1-848-522-8927,,,Nashville,TN,US,2024-08-07,pro,False,4425.88,5729,
+C-000947,Frank,Martinez,frank.martinez6080@outlook.com,,M,1971-03-25,San Diego,CA,US,2023-03-05,basic,False,4237.94,48877,social
+C-000948,David,Lewis,davidlewis9050@gmail.com,,,1991-05-22,Miami,FL,US,2022-10-18,basic,True,3466.03,6535,partner
+C-000949,David,Martinez,david_martinez4464@protonmail.com,+1-981-171-9089,M,,Nashville,TN,US,2022-09-20,pro,False,14257.35,19918,referral
+C-000950,Luna,Taylor,luna.taylor1724@gmail.com,+1-202-343-5289,NB,,Boston,MA,US,2023-03-03,pro,True,1073.39,28146,organic
+C-000951,Tina,Garcia,tina_garcia507@protonmail.com,+1-343-536-1532,NB,1986-07-03,Dallas,TX,US,2024-08-20,enterprise,True,12906.59,3556,social
+C-000952,Harper,Moore,harper_moore6228@gmail.com,+1-543-565-6246,M,1979-02-04,Minneapolis,MN,US,2023-10-11,enterprise,True,7207.19,10828,social
+C-000953,David,Flores,david.flores6832@protonmail.com,+1-688-230-7259,M,1984-05-13,Austin,TX,US,2022-09-25,basic,True,7272.7,7460,referral
+C-000954,Quinn,Thompson,quinn.thompson624@icloud.com,,M,1965-07-20,Miami,FL,US,2024-12-19,basic,True,13593.2,31023,paid_ad
+C-000955,Vince,King,vince.king6816@yahoo.com,+1-724-872-7988,NB,2003-11-19,Boston,MA,US,2022-03-01,enterprise,True,3348.96,7070,partner
+C-000956,Harper,Hill,harperhill9513@hey.com,+1-546-610-7267,M,1981-08-29,San Diego,CA,US,2022-10-21,pro,True,3395.97,31709,
+C-000957,Julia,Smith,julia.smith4372@hey.com,+1-954-744-7487,NB,1981-03-16,Denver,CO,US,2024-03-24,enterprise,True,368.54,33075,referral
+C-000958,Karen,Clark,karen_clark4567@yahoo.com,+1-735-332-2234,F,2002-02-17,Phoenix,AZ,US,2024-04-24,pro,True,6963.18,35714,social
+C-000959,Yara,Lopez,yaralopez802@outlook.com,+1-663-769-3588,NB,1964-08-01,Austin,TX,US,2024-11-15,free,False,966.63,34990,paid_ad
+C-000960,Yara,Brown,yara_brown460@icloud.com,+1-800-920-1102,,,Phoenix,AZ,US,2024-06-20,free,True,6310.9,31640,partner
+C-000961,Leo,Garcia,leo_garcia5495@hey.com,+1-938-635-2028,NB,1985-07-12,Chicago,IL,US,2024-06-12,basic,True,10107.81,5018,organic
+C-000962,Pete,Brown,petebrown6033@yahoo.com,,NB,1961-10-27,Seattle,WA,US,2022-08-03,enterprise,True,12357.48,39249,partner
+C-000963,Tina,Walker,tina_walker247@yahoo.com,+1-861-393-6127,,2005-09-28,Nashville,TN,US,2024-08-19,free,True,2367.73,135,social
+C-000964,Diana,Smith,diana.smith329@outlook.com,+1-997-880-8792,F,,Denver,CO,US,2022-02-11,basic,True,675.53,40533,partner
+C-000965,Luna,Rodriguez,luna.rodriguez8019@gmail.com,+1-874-383-6597,,1963-11-28,Dallas,TX,US,2024-12-23,basic,True,10367.86,23375,social
+C-000966,Bella,Sanchez,bellasanchez586@icloud.com,+1-709-869-1052,,1998-12-25,Phoenix,AZ,US,2023-04-20,pro,True,11909.44,13662,organic
+C-000967,Xander,Jones,xander.jones4886@hey.com,+1-927-519-5843,,1981-03-20,Houston,TX,US,2024-11-24,basic,True,14162.98,14874,organic
+C-000968,Leo,Taylor,leo_taylor8636@outlook.com,+1-379-336-2766,F,1977-07-18,Detroit,MI,US,2022-02-16,pro,True,12891.33,11674,referral
+C-000969,Diana,Walker,dianawalker3657@icloud.com,+1-758-359-8099,,2001-10-11,Los Angeles,CA,US,2023-06-20,free,True,10671.64,2238,paid_ad
+C-000970,Grace,King,grace.king2107@icloud.com,+1-508-695-5922,F,1990-12-15,Dallas,TX,US,2022-05-03,basic,False,7838.07,4127,paid_ad
+C-000971,Aiden,Smith,aidensmith6640@protonmail.com,,NB,2005-07-23,Los Angeles,CA,US,2024-02-24,free,True,6872.57,46448,organic
+C-000972,Karen,Martinez,karenmartinez9145@yahoo.com,+1-522-341-2371,M,,San Diego,CA,US,2023-05-18,enterprise,True,2357.06,45913,partner
+C-000973,Alice,White,alice.white2886@yahoo.com,,,2003-04-16,Atlanta,GA,US,2024-06-30,basic,True,1902.44,48500,paid_ad
+C-000974,Fiona,Torres,fiona_torres6362@hey.com,+1-780-714-1509,F,1971-08-30,Los Angeles,CA,US,2023-08-31,enterprise,True,9184.21,8740,social
+C-000975,Kyle,Jackson,kyle.jackson4319@yahoo.com,+1-993-417-8305,,,San Antonio,TX,US,2024-12-06,enterprise,True,11515.61,46999,partner
+C-000976,Grace,Allen,graceallen3962@outlook.com,+1-916-972-4781,F,1980-04-20,Atlanta,GA,US,2024-07-04,basic,False,10191.71,14341,organic
+C-000977,Uma,Nguyen,uma.nguyen8774@icloud.com,,,1993-10-10,Seattle,WA,US,2022-02-07,free,True,1862.63,26466,organic
+C-000978,Pete,Miller,pete_miller3850@protonmail.com,+1-782-617-9950,M,1994-02-21,Chicago,IL,US,2023-06-28,free,False,10773.49,6053,referral
+C-000979,Tina,Walker,tina_walker936@hey.com,,F,1986-06-06,San Diego,CA,US,2023-10-27,pro,True,2365.61,39029,
+C-000980,Hank,Wilson,hank_wilson2159@icloud.com,+1-848-699-7638,F,,Seattle,WA,US,2024-09-30,free,True,770.04,24898,organic
+C-000981,Jack,Gonzalez,jack_gonzalez2148@protonmail.com,+1-729-286-3392,F,1976-07-20,Portland,OR,US,2022-05-21,enterprise,True,14955.81,47060,partner
+C-000982,Bob,Jackson,bobjackson7209@gmail.com,+1-798-885-3880,F,,Minneapolis,MN,US,2024-08-24,free,False,6390.83,46017,
+C-000983,Hank,Hill,hankhill440@hey.com,,M,1995-12-19,Los Angeles,CA,US,2024-10-17,pro,True,14125.55,45685,referral
+C-000984,Kyle,King,kyle_king2328@protonmail.com,,F,,Phoenix,AZ,US,2023-08-19,basic,True,14164.1,14225,referral
+C-000985,Zane,Lewis,zane.lewis8914@icloud.com,+1-205-208-1892,,1963-08-31,Detroit,MI,US,2023-10-10,basic,True,4206.69,1870,referral
+C-000986,Harper,Wilson,harperwilson9148@icloud.com,+1-653-318-1232,M,,Portland,OR,US,2022-10-10,pro,True,13426.52,19925,referral
+C-000987,David,Scott,david_scott7683@protonmail.com,+1-256-664-4346,M,2005-06-19,Orlando,FL,US,2023-07-15,pro,True,8006.1,22485,social
+C-000988,Uma,Allen,umaallen6643@icloud.com,+1-705-703-8877,F,1998-01-20,Los Angeles,CA,US,2024-01-24,free,True,1028.35,19343,paid_ad
+C-000989,Carol,Thomas,carolthomas2312@hey.com,+1-892-253-1189,,1981-10-15,Minneapolis,MN,US,2022-05-17,basic,True,6574.89,35729,
+C-000990,Olivia,Hill,olivia.hill9708@yahoo.com,+1-853-264-5096,F,1994-01-18,Austin,TX,US,2023-01-21,pro,False,9874.94,24236,
+C-000991,Ian,Sanchez,ian.sanchez3860@gmail.com,+1-955-610-1410,NB,,Minneapolis,MN,US,2023-05-21,pro,True,9041.19,15191,paid_ad
+C-000992,Julia,Davis,juliadavis7897@gmail.com,+1-206-149-2077,M,1970-01-24,Seattle,WA,US,2024-01-28,free,True,3555.35,33315,referral
+C-000993,Tina,Martin,tina.martin8820@icloud.com,,F,1982-08-20,San Antonio,TX,US,2022-01-09,basic,False,4844.81,29373,social
+C-000994,Julia,Clark,julia.clark8834@protonmail.com,+1-804-315-2701,,1973-08-18,Phoenix,AZ,US,2023-02-26,free,True,11238.95,27710,organic
+C-000995,Luna,Moore,lunamoore4006@gmail.com,+1-672-381-8439,M,1990-04-11,Orlando,FL,US,2022-07-27,free,True,672.59,28094,referral
+C-000996,Tina,Sanchez,tinasanchez2171@hey.com,+1-697-901-1328,,1995-03-17,San Antonio,TX,US,2022-03-31,basic,False,7277.28,33997,partner
+C-000997,Carol,White,carolwhite3409@outlook.com,+1-430-321-9695,NB,1986-06-09,Denver,CO,US,2022-04-20,basic,True,7804.88,28378,partner
+C-000998,Leo,Flores,leoflores3499@hey.com,+1-882-409-6686,NB,2002-10-26,Portland,OR,US,2024-03-18,basic,True,3206.75,937,paid_ad
+C-000999,Zane,Thomas,zanethomas9742@outlook.com,+1-894-420-5523,,1997-12-02,Portland,OR,US,2024-02-23,basic,False,3747.99,30053,paid_ad
+C-001000,Alice,Johnson,alice_johnson6072@gmail.com,,,,San Antonio,TX,US,2023-01-29,pro,True,9823.2,45119,partner
+C-001001,Harper,Clark,harperclark5709@icloud.com,+1-240-496-2019,M,,Nashville,TN,US,2023-06-04,enterprise,True,11455.16,2019,social
+C-001002,Frank,Young,frank_young173@icloud.com,,,2004-07-21,New York,NY,US,2024-08-15,free,True,12092.1,34999,referral
+C-001003,Harper,Martinez,harper_martinez9967@gmail.com,+1-593-903-3532,,2002-08-13,Atlanta,GA,US,2023-07-18,free,True,10845.33,42055,paid_ad
+C-001004,Ethan,Sanchez,ethan.sanchez186@gmail.com,+1-998-195-9634,M,1992-09-12,Phoenix,AZ,US,2022-04-27,free,True,11591.07,28884,partner
+C-001005,Caleb,Torres,calebtorres7526@icloud.com,+1-811-327-4176,NB,,Seattle,WA,US,2022-06-04,free,False,4424.95,47360,organic
+C-001006,Alice,Lopez,alice.lopez9966@icloud.com,+1-382-312-2930,M,1975-01-15,San Antonio,TX,US,2022-01-25,enterprise,True,12255.86,12762,partner
+C-001007,Caleb,Williams,caleb.williams1963@icloud.com,,F,1977-06-30,Atlanta,GA,US,2024-02-03,enterprise,True,5107.19,10581,referral
+C-001008,Nora,Hernandez,nora_hernandez8501@hey.com,,F,1981-03-01,Boston,MA,US,2024-11-21,basic,False,12865.15,29860,referral
+C-001009,Noah,Ramirez,noahramirez698@hey.com,+1-633-784-1863,NB,1969-02-19,Los Angeles,CA,US,2022-07-12,basic,True,10124.13,31793,paid_ad
+C-001010,Leo,Walker,leowalker6023@yahoo.com,+1-203-179-7459,NB,1964-05-07,Boston,MA,US,2024-09-02,free,True,7501.12,30658,
+C-001011,Quinn,Garcia,quinngarcia4173@yahoo.com,,F,1984-06-19,New York,NY,US,2024-09-22,enterprise,True,643.65,28672,
+C-001012,Rita,Martinez,rita.martinez8160@outlook.com,+1-518-891-7514,F,1996-10-04,Minneapolis,MN,US,2022-04-21,free,True,6438.29,34404,paid_ad
+C-001013,Fiona,Davis,fionadavis8532@outlook.com,+1-398-982-7872,,1990-03-18,Charlotte,NC,US,2023-03-06,pro,True,12082.34,27296,referral
+C-001014,Quinn,Harris,quinn.harris3371@hey.com,,F,1997-05-05,San Antonio,TX,US,2023-09-06,pro,True,11915.55,23724,
+C-001015,Harper,Lewis,harper_lewis833@outlook.com,,F,1985-05-23,Phoenix,AZ,US,2023-09-07,basic,True,12127.88,1398,social
+C-001016,Wendy,Wright,wendywright4820@gmail.com,+1-828-815-3651,,1974-06-29,Denver,CO,US,2023-03-25,pro,True,11121.02,12359,social
+C-001017,Yara,Lewis,yara_lewis6076@yahoo.com,+1-682-100-9663,M,,Portland,OR,US,2022-06-15,basic,False,12823.34,24372,partner
+C-001018,Xander,Williams,xander.williams3730@icloud.com,+1-930-781-3188,NB,1966-06-02,Los Angeles,CA,US,2022-11-09,enterprise,True,6238.53,18942,paid_ad
+C-001019,Julia,Jackson,juliajackson9428@yahoo.com,+1-930-192-6216,,1974-07-06,Orlando,FL,US,2024-04-01,free,True,5330.88,42904,
+C-001020,Pete,Wright,petewright5533@outlook.com,+1-408-898-5923,,,Boston,MA,US,2023-05-22,enterprise,True,7521.36,24445,
+C-001021,Pete,Hernandez,pete.hernandez837@icloud.com,+1-526-245-4297,NB,1993-12-28,Minneapolis,MN,US,2024-11-26,pro,True,4928.42,44722,partner
+C-001022,Sam,Thompson,sam_thompson6150@hey.com,+1-951-744-1737,,,Minneapolis,MN,US,2024-05-30,basic,False,2676.9,3356,paid_ad
+C-001023,Olivia,Williams,olivia_williams9945@yahoo.com,+1-988-728-4384,M,1980-11-06,Denver,CO,US,2023-05-11,enterprise,False,8540.12,25537,partner
+C-001024,Uma,Clark,uma_clark7649@yahoo.com,+1-676-162-9294,F,1970-10-27,Detroit,MI,US,2022-07-31,pro,True,6026.92,6620,organic
+C-001025,Grace,Wilson,grace_wilson89@hey.com,+1-819-478-1398,M,,Nashville,TN,US,2024-09-16,basic,False,10091.8,1288,social
+C-001026,Luna,Wright,lunawright2454@yahoo.com,+1-441-489-4229,NB,1974-03-30,Portland,OR,US,2024-11-13,pro,True,519.22,32942,partner
+C-001027,Eve,Young,eveyoung8095@icloud.com,+1-479-614-3824,NB,1973-11-17,Miami,FL,US,2024-05-31,free,True,2677.45,29718,social
+C-001028,Ian,Lee,ian_lee685@hey.com,+1-204-956-1086,F,2003-03-01,Miami,FL,US,2024-11-01,enterprise,True,2641.51,34281,social
+C-001029,Kyle,Davis,kyledavis2188@protonmail.com,+1-437-473-8197,,1972-05-23,Seattle,WA,US,2022-06-19,pro,False,11884.95,12833,partner
+C-001030,Fiona,Williams,fiona_williams4831@yahoo.com,+1-411-748-6007,F,1981-10-12,Nashville,TN,US,2024-02-14,enterprise,True,6659.92,8197,paid_ad
+C-001031,Pete,Hernandez,pete.hernandez5987@icloud.com,+1-927-389-1607,F,1987-11-01,New York,NY,US,2023-07-20,pro,True,8868.83,900,organic
+C-001032,Xander,Smith,xander_smith6990@icloud.com,,M,1991-02-10,Charlotte,NC,US,2023-10-14,pro,True,5782.6,41791,referral
+C-001033,Zane,Flores,zaneflores1341@gmail.com,,F,,Los Angeles,CA,US,2022-06-07,pro,True,3270.07,48265,social
+C-001034,Jack,Harris,jack_harris3254@outlook.com,+1-618-511-9700,F,,Miami,FL,US,2024-03-05,enterprise,True,916.54,4254,referral
+C-001035,Caleb,Wilson,caleb.wilson4151@yahoo.com,+1-775-557-5194,,1970-06-14,Orlando,FL,US,2022-05-28,enterprise,False,14681.08,47474,paid_ad
+C-001036,Mia,Robinson,mia.robinson2733@protonmail.com,,NB,1982-07-03,New York,NY,US,2024-03-13,free,False,3978.83,597,partner
+C-001037,Grace,Perez,graceperez2374@yahoo.com,,F,1990-06-22,Phoenix,AZ,US,2022-07-14,pro,True,2841.96,48118,
+C-001038,Grace,Perez,grace.perez3268@protonmail.com,+1-400-154-8452,F,2004-08-08,Seattle,WA,US,2024-04-20,pro,True,12825.76,20280,social
+C-001039,Kyle,Martin,kyle_martin496@yahoo.com,,,2002-09-01,Houston,TX,US,2024-02-10,enterprise,True,13935.68,30613,
+C-001040,Yara,Hernandez,yara.hernandez7976@outlook.com,,M,1999-12-25,Charlotte,NC,US,2024-08-09,basic,True,3571.62,28116,referral
+C-001041,Julia,Harris,julia_harris7776@yahoo.com,+1-831-653-1469,,1993-04-26,Chicago,IL,US,2023-05-06,free,True,2857.94,6318,social
+C-001042,Ivy,Gonzalez,ivygonzalez5665@yahoo.com,+1-696-107-1195,NB,1966-04-12,San Antonio,TX,US,2024-10-24,free,True,14344.53,33384,organic
+C-001043,Ivy,Lee,ivy_lee1381@outlook.com,+1-949-911-2349,F,,Nashville,TN,US,2024-02-05,basic,True,8664.83,36425,organic
+C-001044,Nora,Harris,nora_harris3796@outlook.com,+1-292-396-4515,M,1983-12-13,Miami,FL,US,2022-05-06,free,True,6963.25,13742,social
+C-001045,Zane,Garcia,zane.garcia3542@gmail.com,+1-220-781-7040,M,1968-07-26,Boston,MA,US,2023-03-11,enterprise,True,1642.46,43806,
+C-001046,Ethan,Young,ethan.young5293@gmail.com,+1-495-523-4330,F,1969-04-29,San Antonio,TX,US,2024-01-31,pro,False,3028.52,7854,social
+C-001047,Leo,Brown,leobrown3624@gmail.com,+1-710-542-4511,,1993-11-06,Boston,MA,US,2022-07-08,enterprise,False,14618.29,8224,paid_ad
+C-001048,Vince,Lee,vince_lee9456@hey.com,+1-256-198-1252,,,Chicago,IL,US,2024-11-03,basic,True,6360.49,23835,paid_ad
+C-001049,Harper,Walker,harper_walker7467@hey.com,+1-618-685-4824,NB,1969-02-27,San Antonio,TX,US,2023-07-26,enterprise,True,11591.29,17955,social
+C-001050,Kyle,Davis,kyledavis632@yahoo.com,+1-995-857-2023,F,1973-08-16,Austin,TX,US,2023-03-10,enterprise,True,6271.95,37428,
+C-001051,Wendy,Taylor,wendy.taylor7329@gmail.com,+1-242-754-2367,M,,Chicago,IL,US,2023-03-05,free,True,2706.76,27334,
+C-001052,Carol,Williams,carol.williams1549@yahoo.com,+1-852-672-7414,F,1983-10-07,Boston,MA,US,2023-08-08,basic,True,14968.11,481,paid_ad
+C-001053,Ivy,Anderson,ivy_anderson9887@yahoo.com,,F,,Boston,MA,US,2023-12-10,free,True,638.26,22808,
+C-001054,Olivia,Scott,olivia.scott427@hey.com,,F,1984-04-01,Seattle,WA,US,2022-04-16,free,True,14316.02,584,paid_ad
+C-001055,Kyle,Jones,kyle_jones5986@yahoo.com,+1-251-331-5416,M,1966-02-07,Nashville,TN,US,2023-03-15,pro,True,6578.16,28841,social
+C-001056,Harper,Clark,harper.clark5640@icloud.com,+1-955-410-9595,NB,1963-02-04,Portland,OR,US,2022-10-09,basic,True,6332.9,5875,social
+C-001057,Pete,Moore,pete.moore4192@yahoo.com,+1-899-736-7146,F,,Miami,FL,US,2023-09-11,pro,True,14728.64,17498,paid_ad
+C-001058,Hank,Brown,hankbrown389@gmail.com,+1-564-684-3620,M,1964-06-10,Houston,TX,US,2022-11-05,basic,True,13358.62,28448,social
+C-001059,Kyle,Taylor,kyle.taylor603@hey.com,+1-541-477-6317,,1999-08-13,Orlando,FL,US,2022-12-09,pro,False,4199.8,17281,social
+C-001060,David,Taylor,davidtaylor5465@hey.com,,F,1978-02-11,Houston,TX,US,2023-08-25,basic,True,13788.95,25268,paid_ad
+C-001061,Rita,Young,rita.young4604@icloud.com,+1-507-270-9545,M,1975-11-14,Dallas,TX,US,2023-09-23,basic,True,5083.61,2393,referral
+C-001062,Eve,Martin,evemartin2608@yahoo.com,,NB,,Orlando,FL,US,2022-07-23,basic,True,7824.3,26853,
+C-001063,Alice,Davis,alice_davis1945@icloud.com,+1-822-648-2330,,1995-06-01,San Antonio,TX,US,2024-03-27,free,True,13311.34,30524,social
+C-001064,Grace,Lee,grace.lee9080@outlook.com,+1-525-167-4032,NB,2000-09-05,Seattle,WA,US,2023-11-21,free,False,3033.45,43811,social
+C-001065,Fiona,Johnson,fiona.johnson8680@yahoo.com,+1-297-401-3772,,2002-05-05,San Antonio,TX,US,2023-06-13,enterprise,False,13371.78,31252,referral
+C-001066,Bob,Lee,boblee7340@gmail.com,+1-529-510-3170,,1979-09-08,Denver,CO,US,2024-11-10,pro,True,4332.52,4636,social
+C-001067,Kyle,Torres,kyle.torres2534@protonmail.com,,M,1967-02-09,Los Angeles,CA,US,2023-07-18,free,True,5007.35,30201,organic
+C-001068,Luna,Perez,luna.perez9388@icloud.com,+1-669-459-2432,F,1989-05-04,San Diego,CA,US,2023-02-22,basic,True,4127.34,16195,
+C-001069,Noah,Jackson,noah.jackson5982@gmail.com,+1-532-808-5966,M,,Los Angeles,CA,US,2023-03-31,pro,False,14277.92,5500,organic
+C-001070,Yara,Robinson,yararobinson9608@gmail.com,+1-209-695-4615,,1996-09-15,Charlotte,NC,US,2022-01-28,free,False,4307.28,31560,
+C-001071,Leo,Wright,leowright8467@icloud.com,+1-627-180-8795,NB,1964-02-27,Charlotte,NC,US,2024-01-22,enterprise,True,7126.62,12122,organic
+C-001072,Ethan,Robinson,ethanrobinson699@icloud.com,+1-668-984-3438,M,,San Diego,CA,US,2024-08-23,free,True,12572.88,23090,social
+C-001073,Frank,Torres,franktorres4166@yahoo.com,+1-306-675-2633,NB,1962-09-10,Denver,CO,US,2023-09-09,pro,True,13150.16,7492,paid_ad
+C-001074,Jack,Thomas,jack.thomas525@gmail.com,+1-832-944-4913,NB,,Houston,TX,US,2024-11-16,free,True,10812.8,21520,social
+C-001075,Carol,Flores,carolflores1000@gmail.com,+1-885-535-5029,NB,2000-09-29,Phoenix,AZ,US,2023-10-26,pro,False,699.14,35226,referral
+C-001076,Luna,Johnson,luna_johnson8023@gmail.com,,NB,,Houston,TX,US,2022-10-27,pro,True,6577.3,30932,partner
+C-001077,Ian,Miller,ian.miller3281@yahoo.com,,M,1994-07-22,Seattle,WA,US,2023-06-24,enterprise,True,10583.13,15223,social
+C-001078,Alice,Rodriguez,alice_rodriguez8918@gmail.com,+1-878-612-2799,NB,1989-04-04,Boston,MA,US,2022-10-31,basic,True,5042.91,36335,organic
+C-001079,Bella,Perez,bellaperez2817@outlook.com,+1-550-708-7321,NB,,Seattle,WA,US,2022-07-03,pro,True,11336.07,14680,social
+C-001080,Jack,Flores,jackflores1866@protonmail.com,+1-865-659-8837,M,1984-11-04,Miami,FL,US,2023-08-17,pro,False,8976.29,32957,organic
+C-001081,Yara,Gonzalez,yara.gonzalez5575@gmail.com,,F,1966-07-05,Los Angeles,CA,US,2022-08-01,free,True,6287.41,12249,organic
+C-001082,Bella,Torres,bella.torres6701@yahoo.com,+1-237-371-9966,F,1984-08-31,Los Angeles,CA,US,2022-03-10,basic,True,1677.95,12918,paid_ad
+C-001083,Julia,Gonzalez,juliagonzalez6516@protonmail.com,+1-362-991-1358,NB,1961-09-25,Houston,TX,US,2022-02-01,enterprise,True,4078.99,14575,
+C-001084,Vince,Harris,vince_harris9637@yahoo.com,+1-923-324-7078,,,Denver,CO,US,2023-05-21,basic,True,10368.65,37111,
+C-001085,Ivy,Walker,ivy.walker6405@gmail.com,+1-918-287-8888,F,1975-12-03,Detroit,MI,US,2022-12-01,free,False,2817.85,39949,referral
+C-001086,Mia,Lopez,mialopez9099@outlook.com,+1-333-908-9700,,1973-09-29,Phoenix,AZ,US,2023-08-04,pro,True,14097.49,3902,referral
+C-001087,Olivia,Martin,olivia_martin1375@outlook.com,+1-478-785-5649,,1970-01-10,Nashville,TN,US,2024-01-16,pro,False,3011.01,13633,partner
+C-001088,Bella,Young,bella.young975@protonmail.com,+1-551-638-5830,,,Houston,TX,US,2023-02-09,free,True,11453.63,13793,
+C-001089,Olivia,Wilson,olivia_wilson1773@protonmail.com,+1-230-731-6643,NB,1975-11-16,Chicago,IL,US,2023-03-09,basic,True,2873.52,40803,partner
+C-001090,Wendy,Jones,wendy.jones7285@yahoo.com,+1-647-897-4980,M,,Chicago,IL,US,2024-07-03,free,True,12228.9,49782,partner
+C-001091,Xander,Flores,xanderflores2685@outlook.com,+1-582-972-5518,M,1975-12-11,Portland,OR,US,2023-08-04,free,True,613.73,25177,referral
+C-001092,Marco,Garcia,marcogarcia4342@icloud.com,+1-808-317-6069,M,2000-11-07,Chicago,IL,US,2023-09-21,enterprise,True,6240.45,5294,referral
+C-001093,Julia,Smith,julia.smith7997@outlook.com,+1-483-476-3614,,,San Antonio,TX,US,2024-10-02,basic,True,8608.61,44574,organic
+C-001094,Carol,Ramirez,carolramirez5213@gmail.com,+1-991-327-4073,,1976-11-30,Austin,TX,US,2022-02-15,free,True,7106.93,9713,paid_ad
+C-001095,Tina,Johnson,tina.johnson3549@protonmail.com,+1-637-336-1752,,1960-05-09,Detroit,MI,US,2022-01-09,free,False,7370.69,33404,referral
+C-001096,Bella,Sanchez,bella.sanchez3344@gmail.com,+1-295-584-4581,NB,1964-11-29,Los Angeles,CA,US,2024-06-14,enterprise,False,13358.75,21417,
+C-001097,Wendy,Torres,wendy_torres7135@icloud.com,,,2000-01-02,New York,NY,US,2024-06-26,free,True,1964.71,16529,organic
+C-001098,Harper,Martin,harper.martin26@protonmail.com,+1-829-829-2640,M,1974-11-20,Boston,MA,US,2023-09-24,pro,False,4711.6,13817,paid_ad
+C-001099,Marco,Lewis,marcolewis4256@hey.com,+1-961-938-3134,M,,New York,NY,US,2022-02-17,basic,True,432.81,17171,social
+C-001100,Yara,Nguyen,yara.nguyen2410@icloud.com,,,2002-06-14,Phoenix,AZ,US,2023-10-10,enterprise,True,14331.24,7964,
+C-001101,Harper,White,harper.white5469@hey.com,+1-640-670-9285,NB,,Orlando,FL,US,2024-09-28,free,True,10488.33,34711,partner
+C-001102,Marco,Miller,marcomiller6460@outlook.com,+1-465-755-9077,F,,Minneapolis,MN,US,2022-06-09,basic,True,9678.91,17064,social
+C-001103,Nora,White,nora_white8704@outlook.com,+1-402-721-7956,,1971-04-09,Denver,CO,US,2024-11-30,free,True,196.29,39890,
+C-001104,Diana,Perez,diana_perez5279@gmail.com,+1-776-765-8100,,,Atlanta,GA,US,2022-10-11,free,True,5774.54,18367,referral
+C-001105,Marco,Moore,marcomoore2636@outlook.com,+1-617-202-1963,NB,,Austin,TX,US,2023-04-05,free,True,13659.52,48086,paid_ad
+C-001106,David,Brown,davidbrown4797@yahoo.com,+1-914-173-9132,,,Charlotte,NC,US,2024-08-31,free,True,12643.42,15403,partner
+C-001107,Carol,Thompson,carolthompson6975@protonmail.com,+1-790-731-5313,F,,Austin,TX,US,2024-03-25,basic,True,1362.63,32639,referral
+C-001108,Jack,Martinez,jackmartinez4459@gmail.com,+1-529-838-3240,NB,1969-12-15,Seattle,WA,US,2023-06-16,free,True,7053.86,32319,paid_ad
+C-001109,Bella,Scott,bellascott8227@protonmail.com,+1-890-127-5772,,1987-08-25,New York,NY,US,2023-04-18,enterprise,False,10955.16,14846,social
+C-001110,Luna,Perez,lunaperez9915@hey.com,,NB,1964-03-13,Charlotte,NC,US,2023-08-14,free,True,2083.46,33627,
+C-001111,Uma,Rodriguez,umarodriguez3256@hey.com,+1-786-866-3906,F,,Minneapolis,MN,US,2023-09-29,free,True,9280.11,48228,social
+C-001112,Julia,Scott,juliascott7020@gmail.com,+1-985-224-8277,NB,1997-09-26,Phoenix,AZ,US,2023-07-06,basic,False,13144.71,30622,paid_ad
+C-001113,Marco,Wright,marcowright4678@outlook.com,+1-635-149-4527,,1999-07-21,Los Angeles,CA,US,2022-09-01,enterprise,True,4617.27,17847,referral
+C-001114,Mia,Jackson,mia_jackson9700@hey.com,+1-781-942-4184,M,,Charlotte,NC,US,2023-08-01,free,False,6764.77,16300,referral
+C-001115,Bella,Taylor,bellataylor5305@icloud.com,+1-264-407-5305,F,1961-04-13,Chicago,IL,US,2024-02-16,basic,False,5645.26,16653,
+C-001116,Rita,Martin,ritamartin7038@outlook.com,+1-653-218-2842,,1974-10-21,Austin,TX,US,2022-05-08,pro,False,12867.96,22221,referral
+C-001117,Jack,King,jack.king6181@gmail.com,+1-867-699-3781,F,2003-06-26,Minneapolis,MN,US,2022-07-12,basic,True,1527.46,31919,paid_ad
+C-001118,David,Thompson,davidthompson8714@icloud.com,,NB,,Portland,OR,US,2022-05-14,enterprise,True,2845.78,3798,paid_ad
+C-001119,Eve,Moore,eve_moore1423@gmail.com,,M,1986-03-08,Boston,MA,US,2023-08-23,free,True,14888.0,33065,referral
+C-001120,Leo,Lee,leolee4787@hey.com,+1-698-685-6567,NB,,Dallas,TX,US,2022-07-09,free,True,10359.59,19692,
+C-001121,Bob,Wilson,bob.wilson7862@gmail.com,,M,1968-02-07,Atlanta,GA,US,2023-12-05,enterprise,True,12267.52,31104,organic
+C-001122,Nora,Harris,nora_harris2521@icloud.com,,NB,1989-01-07,Austin,TX,US,2024-02-21,pro,False,14285.17,25369,
+C-001123,Xander,Sanchez,xander_sanchez9138@gmail.com,+1-711-719-8854,NB,1990-03-28,Miami,FL,US,2024-07-14,basic,True,8978.64,16525,organic
+C-001124,Sam,King,sam_king5305@yahoo.com,+1-454-286-2020,,1973-08-12,Charlotte,NC,US,2024-05-15,free,False,12175.45,7503,partner
+C-001125,Ian,Wilson,ian_wilson5741@gmail.com,+1-985-474-7895,M,1961-09-18,San Antonio,TX,US,2023-12-11,free,False,9874.79,30343,referral
+C-001126,Bella,Sanchez,bella.sanchez3429@yahoo.com,+1-970-674-6177,,1985-04-22,Charlotte,NC,US,2024-04-21,pro,True,5633.74,41694,partner
+C-001127,Julia,Anderson,julia_anderson3381@protonmail.com,,NB,1960-07-14,Los Angeles,CA,US,2022-01-18,pro,True,2150.61,21508,referral
+C-001128,Marco,Harris,marco.harris5234@icloud.com,+1-995-919-9521,NB,,Charlotte,NC,US,2022-07-13,free,True,2882.67,6446,referral
+C-001129,Tina,Jackson,tinajackson8563@hey.com,,M,,Austin,TX,US,2022-09-05,free,True,9575.86,12590,partner
+C-001130,Marco,Jackson,marcojackson2432@hey.com,+1-372-430-8113,M,,Atlanta,GA,US,2022-02-24,basic,True,5626.78,22642,partner
+C-001131,Jack,Young,jack.young5605@yahoo.com,+1-770-866-4769,NB,,Charlotte,NC,US,2023-12-06,enterprise,True,13158.34,38784,
+C-001132,Quinn,Clark,quinnclark2895@hey.com,+1-763-546-3860,F,1965-01-14,Boston,MA,US,2022-07-31,basic,True,9413.8,49515,organic
+C-001133,Tina,Walker,tina_walker1473@outlook.com,+1-233-919-8389,F,2001-12-21,Phoenix,AZ,US,2024-06-29,basic,False,5355.61,37120,organic
+C-001134,David,Harris,david_harris6625@protonmail.com,+1-365-450-1219,,2001-10-30,Miami,FL,US,2022-08-18,pro,True,4259.89,49044,social
+C-001135,Noah,Harris,noah.harris1974@outlook.com,+1-603-957-1115,F,1966-06-09,Los Angeles,CA,US,2023-07-04,pro,True,6767.42,21504,paid_ad
+C-001136,Leo,Brown,leo.brown1215@yahoo.com,,,1993-01-31,Orlando,FL,US,2022-09-08,basic,True,1251.56,46142,partner
+C-001137,Aiden,Jones,aidenjones2934@icloud.com,+1-499-608-6678,NB,1989-12-15,Atlanta,GA,US,2023-06-29,basic,True,14898.72,48239,partner
+C-001138,Gavin,Lopez,gavin.lopez4763@yahoo.com,+1-817-849-7156,F,2002-05-21,Atlanta,GA,US,2022-08-24,free,True,1423.83,6240,organic
+C-001139,Bob,Wilson,bobwilson7530@protonmail.com,+1-699-556-2983,NB,1979-04-19,Denver,CO,US,2024-06-19,basic,True,1480.45,9553,social
+C-001140,Alice,Rodriguez,alice_rodriguez5570@outlook.com,+1-908-359-9710,,1987-02-15,Phoenix,AZ,US,2024-11-11,enterprise,True,14185.44,18679,paid_ad
+C-001141,Carol,Scott,carol_scott1304@outlook.com,+1-819-260-3482,,,New York,NY,US,2024-03-08,enterprise,False,13867.79,46247,referral
+C-001142,Rita,Thompson,rita.thompson7771@gmail.com,+1-953-116-9201,M,,San Diego,CA,US,2024-08-19,free,True,1264.09,4755,referral
+C-001143,Harper,Jones,harper.jones9740@yahoo.com,,,,Seattle,WA,US,2022-11-11,pro,True,14430.4,42824,paid_ad
+C-001144,Wendy,Hill,wendy_hill1353@yahoo.com,+1-555-132-5812,,1991-10-09,Chicago,IL,US,2023-10-06,enterprise,True,3574.38,25816,organic
+C-001145,Xander,Thomas,xander.thomas2816@yahoo.com,+1-878-343-1290,F,1967-12-25,Atlanta,GA,US,2024-05-20,enterprise,True,7702.94,20694,paid_ad
+C-001146,Diana,Gonzalez,diana.gonzalez4888@hey.com,+1-396-685-9227,,,Atlanta,GA,US,2024-04-07,free,True,9826.52,31050,paid_ad
+C-001147,Ethan,Thomas,ethan.thomas3270@gmail.com,+1-812-751-8620,,1998-09-27,San Diego,CA,US,2023-06-23,pro,True,14148.97,4376,social
+C-001148,Eve,Jones,evejones9791@outlook.com,+1-705-327-4039,M,,Los Angeles,CA,US,2024-08-19,free,True,3451.0,561,referral
+C-001149,Xander,Hernandez,xanderhernandez6731@yahoo.com,+1-659-140-6881,NB,1996-08-13,Seattle,WA,US,2024-10-13,basic,True,8373.7,47426,referral
+C-001150,Leo,Martinez,leo.martinez6064@yahoo.com,+1-391-722-8347,NB,1997-12-05,Dallas,TX,US,2024-03-28,free,True,10662.88,18084,
+C-001151,Harper,Allen,harper.allen8874@icloud.com,+1-913-229-8548,M,1996-05-20,San Diego,CA,US,2024-08-30,enterprise,True,11697.11,20104,
+C-001152,Ethan,Smith,ethansmith1978@yahoo.com,,M,,Atlanta,GA,US,2023-09-12,basic,True,3596.17,33640,social
+C-001153,Gavin,Torres,gavintorres4181@protonmail.com,+1-610-754-4589,,1996-08-27,Minneapolis,MN,US,2022-09-25,enterprise,False,8050.03,17478,
+C-001154,Olivia,Jones,olivia_jones7396@icloud.com,+1-493-666-6734,F,,New York,NY,US,2022-08-09,pro,False,13761.01,27892,referral
+C-001155,Kyle,Anderson,kyle_anderson9387@protonmail.com,,M,,San Diego,CA,US,2022-04-27,basic,True,1100.76,19868,paid_ad
+C-001156,Karen,Miller,karen_miller4835@icloud.com,+1-673-419-6489,F,1996-08-05,Atlanta,GA,US,2023-10-13,basic,True,8652.1,48340,paid_ad
+C-001157,Yara,Davis,yara_davis9089@icloud.com,+1-613-615-7107,NB,,Houston,TX,US,2023-05-19,free,True,5912.6,17253,paid_ad
+C-001158,Quinn,Davis,quinn.davis879@gmail.com,+1-342-613-2288,F,1976-04-14,San Antonio,TX,US,2024-07-29,pro,True,8855.11,21106,referral
+C-001159,Zane,Jones,zanejones1442@outlook.com,+1-981-916-7847,M,1981-10-13,Detroit,MI,US,2023-12-12,enterprise,True,11005.57,8537,social
+C-001160,Noah,Brown,noah_brown3927@icloud.com,+1-513-996-4049,F,1962-05-03,Charlotte,NC,US,2023-11-25,enterprise,True,14046.03,43428,
+C-001161,Xander,Taylor,xander.taylor668@hey.com,,F,1984-12-06,Los Angeles,CA,US,2024-05-04,free,True,3233.28,19548,referral
+C-001162,Carol,Wilson,carol.wilson6768@hey.com,+1-311-570-5198,NB,,Denver,CO,US,2022-07-29,enterprise,True,6563.97,41935,referral
+C-001163,Alice,Scott,alicescott7262@protonmail.com,,,1995-10-13,Atlanta,GA,US,2023-06-27,enterprise,True,50.86,23091,social
+C-001164,Caleb,Williams,calebwilliams7595@yahoo.com,+1-407-211-1019,,1994-11-27,Los Angeles,CA,US,2024-06-03,enterprise,True,168.74,35066,partner
+C-001165,Xander,Thomas,xander_thomas4401@outlook.com,+1-745-938-6213,NB,,Denver,CO,US,2023-05-31,enterprise,True,5592.16,30463,partner
+C-001166,Pete,Martinez,pete_martinez6826@hey.com,,M,1973-10-16,Dallas,TX,US,2022-03-14,basic,True,12519.02,37180,referral
+C-001167,Bella,Martinez,bella_martinez3084@outlook.com,+1-290-636-6665,F,,Dallas,TX,US,2023-04-28,free,True,1433.08,39411,paid_ad
+C-001168,Wendy,Anderson,wendy.anderson9476@gmail.com,+1-242-141-8805,M,1983-01-30,Houston,TX,US,2024-03-07,free,True,8317.47,10990,paid_ad
+C-001169,Pete,Sanchez,pete_sanchez5010@icloud.com,+1-422-806-5795,,,Austin,TX,US,2022-09-28,pro,True,9806.3,10675,organic
+C-001170,Luna,Gonzalez,luna.gonzalez2827@icloud.com,+1-891-823-3630,,,Austin,TX,US,2024-09-18,basic,True,11851.33,6367,organic
+C-001171,Bella,Walker,bellawalker1157@hey.com,+1-485-924-5704,,1986-07-21,Boston,MA,US,2024-02-13,pro,False,12237.35,15426,
+C-001172,Rita,Flores,ritaflores2227@icloud.com,+1-468-405-5964,NB,,Dallas,TX,US,2023-06-27,enterprise,True,14039.62,582,referral
+C-001173,Mia,Allen,mia.allen1493@icloud.com,+1-833-169-8903,,1975-07-30,Nashville,TN,US,2024-07-31,enterprise,False,2214.43,2195,organic
+C-001174,Uma,Smith,umasmith9708@gmail.com,+1-251-522-2473,M,1988-09-30,Nashville,TN,US,2022-04-06,pro,True,4206.35,20308,paid_ad
+C-001175,Pete,Hill,pete.hill444@protonmail.com,+1-974-399-9438,F,2004-11-22,Nashville,TN,US,2023-02-04,pro,False,1130.8,32225,organic
+C-001176,Vince,Nguyen,vince_nguyen9410@outlook.com,+1-948-584-5599,F,1999-04-02,Boston,MA,US,2024-10-29,free,True,3754.02,28020,
+C-001177,Caleb,Young,caleb_young7120@hey.com,+1-913-595-9467,,1990-07-08,Detroit,MI,US,2023-11-26,pro,True,4646.68,15910,paid_ad
+C-001178,Aiden,Ramirez,aiden.ramirez5815@yahoo.com,+1-612-846-7811,NB,1994-03-01,Atlanta,GA,US,2023-07-09,free,True,13459.75,359,organic
+C-001179,Ivy,Martinez,ivy.martinez9829@hey.com,+1-486-173-3502,NB,2005-11-28,Seattle,WA,US,2022-01-14,free,False,5839.06,14358,
+C-001180,Karen,Clark,karen_clark9938@hey.com,+1-447-988-1159,,,Atlanta,GA,US,2024-08-22,basic,False,9248.1,17220,
+C-001181,Bella,Gonzalez,bella_gonzalez8642@protonmail.com,+1-209-167-2176,M,1998-05-06,Denver,CO,US,2023-11-22,enterprise,True,8110.02,16685,
+C-001182,Nora,King,noraking5271@outlook.com,+1-938-195-3358,M,1993-06-16,Nashville,TN,US,2023-11-13,free,True,12681.37,13852,organic
+C-001183,Tina,Johnson,tina_johnson3698@outlook.com,,M,,San Diego,CA,US,2022-06-01,free,True,10951.39,12783,organic
+C-001184,Eve,Torres,evetorres1986@icloud.com,+1-507-109-7521,M,1983-07-04,Dallas,TX,US,2022-10-03,basic,True,12704.18,44114,organic
+C-001185,Mia,Thompson,miathompson208@gmail.com,+1-987-196-2366,F,1967-11-14,Minneapolis,MN,US,2022-03-24,basic,True,11700.73,45457,referral
+C-001186,Xander,Robinson,xander_robinson995@hey.com,+1-802-813-1207,,1994-11-19,Austin,TX,US,2024-04-26,basic,True,7430.95,4441,paid_ad
+C-001187,Noah,Allen,noah.allen6051@hey.com,+1-435-760-8112,F,1986-05-11,Miami,FL,US,2022-01-10,basic,False,8554.52,26738,partner
+C-001188,Ethan,Scott,ethanscott3283@outlook.com,+1-931-689-7104,,1963-09-15,Orlando,FL,US,2022-11-24,basic,True,10650.57,12251,paid_ad
+C-001189,Bob,Scott,bob.scott151@outlook.com,+1-758-505-2902,NB,,Detroit,MI,US,2024-01-03,pro,True,10290.09,45086,paid_ad
+C-001190,Uma,Hill,uma_hill2251@gmail.com,+1-286-544-2168,F,,Boston,MA,US,2024-05-12,pro,True,1214.06,6957,organic
+C-001191,Eve,Torres,eve_torres4179@protonmail.com,+1-917-700-4586,M,1993-12-04,Boston,MA,US,2022-01-12,basic,True,2904.68,38277,partner
+C-001192,Xander,Scott,xander_scott6470@yahoo.com,,M,1992-10-28,San Diego,CA,US,2023-07-18,pro,True,679.04,22,social
+C-001193,Nora,King,noraking9906@yahoo.com,+1-706-987-7244,,1970-10-29,Los Angeles,CA,US,2023-11-26,enterprise,True,109.2,27562,
+C-001194,Sam,Taylor,sam.taylor7142@hey.com,,F,1980-10-14,Dallas,TX,US,2024-04-11,basic,True,6729.82,31560,organic
+C-001195,Quinn,Lee,quinnlee9919@protonmail.com,+1-410-953-8174,F,1969-01-06,Austin,TX,US,2022-08-15,basic,False,7823.55,37864,referral
+C-001196,Jack,Clark,jack.clark5009@yahoo.com,,F,,Nashville,TN,US,2023-02-17,enterprise,True,11820.56,44458,social
+C-001197,Fiona,Wilson,fiona_wilson8063@protonmail.com,+1-328-984-8549,,,Phoenix,AZ,US,2023-09-12,enterprise,False,8719.14,44757,partner
+C-001198,Tina,Torres,tina.torres1092@gmail.com,+1-960-293-2450,M,1967-01-18,Phoenix,AZ,US,2023-03-16,pro,True,13502.38,2686,
+C-001199,Luna,Davis,luna.davis9347@protonmail.com,+1-953-422-7876,M,,Miami,FL,US,2022-01-25,free,False,7208.45,45735,organic
+C-001200,Diana,Williams,diana.williams5592@hey.com,+1-992-563-1239,F,,Phoenix,AZ,US,2024-01-27,free,True,8308.01,7685,paid_ad
+C-001201,Xander,Williams,xanderwilliams2224@yahoo.com,+1-380-786-5142,M,1962-10-21,Houston,TX,US,2022-08-21,pro,True,10886.91,21925,social
+C-001202,Frank,Ramirez,frank.ramirez2251@protonmail.com,,,1960-04-01,Nashville,TN,US,2023-04-26,enterprise,True,3513.16,42415,referral
+C-001203,Wendy,Scott,wendy_scott458@hey.com,+1-853-781-4934,,,Houston,TX,US,2024-05-12,enterprise,True,5288.65,49274,social
+C-001204,David,Lewis,davidlewis2134@yahoo.com,+1-867-291-4786,F,1983-08-13,Los Angeles,CA,US,2024-06-26,basic,True,9725.59,32914,partner
+C-001205,Olivia,Martin,oliviamartin9139@icloud.com,+1-699-322-9317,NB,1963-01-19,Seattle,WA,US,2022-09-01,enterprise,True,2972.1,36796,referral
+C-001206,Quinn,Thomas,quinn_thomas7292@hey.com,+1-391-584-7123,,1962-06-02,Seattle,WA,US,2022-01-18,basic,True,7834.19,4593,referral
+C-001207,Harper,Lewis,harperlewis2546@protonmail.com,+1-920-998-1241,F,1996-08-01,San Diego,CA,US,2024-06-18,pro,True,3966.05,39340,
+C-001208,Olivia,Ramirez,oliviaramirez8573@protonmail.com,+1-606-537-5439,F,,Denver,CO,US,2023-05-26,enterprise,True,12996.95,29882,
+C-001209,Gavin,Anderson,gavinanderson6239@yahoo.com,+1-637-359-7111,M,1993-04-07,Nashville,TN,US,2023-06-13,pro,True,8547.69,13342,
+C-001210,Bella,Garcia,bella.garcia9737@hey.com,+1-514-975-1638,M,1980-09-09,Portland,OR,US,2024-07-03,basic,False,14749.35,41664,partner
+C-001211,Yara,Smith,yara_smith7240@yahoo.com,+1-810-105-4495,NB,1967-03-31,Portland,OR,US,2024-09-19,pro,True,10903.83,6737,paid_ad
+C-001212,Luna,Moore,lunamoore792@hey.com,+1-889-109-3009,NB,1977-07-05,Minneapolis,MN,US,2022-01-14,free,True,13773.63,29465,organic
+C-001213,Gavin,Clark,gavin_clark8651@icloud.com,+1-354-460-4576,F,1964-05-09,Portland,OR,US,2022-12-03,pro,False,8821.0,11449,referral
+C-001214,Leo,Anderson,leoanderson6992@yahoo.com,+1-959-756-9522,F,1972-06-14,Houston,TX,US,2023-07-24,pro,False,375.11,30633,referral
+C-001215,Rita,Martinez,ritamartinez5512@hey.com,+1-494-942-5461,M,1989-11-22,San Diego,CA,US,2023-02-27,enterprise,True,5498.6,19660,social
+C-001216,Diana,Perez,diana.perez4454@hey.com,,,,Orlando,FL,US,2024-02-05,basic,True,5281.05,8463,social
+C-001217,Bob,Torres,bob_torres7773@icloud.com,,NB,1971-08-10,Seattle,WA,US,2023-09-11,enterprise,True,8015.22,9195,partner
+C-001218,Marco,Perez,marco.perez6506@yahoo.com,+1-214-597-3431,,,Detroit,MI,US,2022-02-10,free,True,6445.9,40385,social
+C-001219,Luna,Jackson,luna.jackson217@hey.com,,F,,San Diego,CA,US,2022-12-25,basic,True,2903.39,4991,partner
+C-001220,Rita,Lee,rita_lee3856@icloud.com,+1-567-717-9602,,1986-02-06,Dallas,TX,US,2024-01-04,basic,True,57.05,49088,partner
+C-001221,Diana,Jackson,diana.jackson1072@icloud.com,+1-574-442-9611,,,San Diego,CA,US,2024-09-08,enterprise,True,3766.16,15993,organic
+C-001222,Carol,Martin,carolmartin4450@hey.com,,F,2005-05-01,Miami,FL,US,2023-10-23,enterprise,False,4051.98,12945,organic
+C-001223,Pete,Perez,pete_perez8684@outlook.com,+1-809-248-6151,M,1988-07-05,Detroit,MI,US,2022-08-04,enterprise,True,4832.25,30757,organic
+C-001224,Diana,Allen,diana.allen2374@hey.com,,F,,Nashville,TN,US,2022-11-05,basic,True,6193.88,23296,partner
+C-001225,Noah,Flores,noahflores7550@outlook.com,,,,Phoenix,AZ,US,2024-11-23,free,True,4975.74,24748,social
+C-001226,Leo,Taylor,leo.taylor9506@outlook.com,+1-464-850-8299,NB,1984-08-06,Charlotte,NC,US,2024-07-06,free,True,371.63,21342,social
+C-001227,Ethan,Rodriguez,ethan.rodriguez3142@gmail.com,+1-975-446-7722,F,,Chicago,IL,US,2024-01-07,basic,False,2424.53,18076,
+C-001228,Quinn,Scott,quinn.scott5325@icloud.com,+1-615-408-7315,F,,Nashville,TN,US,2024-07-07,pro,True,11146.14,16921,partner
+C-001229,Caleb,Walker,caleb_walker5674@protonmail.com,+1-852-591-8635,,,Minneapolis,MN,US,2024-02-29,free,True,5600.04,6939,
+C-001230,Diana,Wilson,diana.wilson8630@hey.com,+1-862-201-4395,M,,Charlotte,NC,US,2022-08-20,free,True,3420.31,1901,
+C-001231,Quinn,Gonzalez,quinn_gonzalez2936@protonmail.com,+1-435-463-4128,M,1984-07-09,Charlotte,NC,US,2024-04-18,basic,False,13035.25,39641,
+C-001232,Frank,Thompson,frankthompson2729@hey.com,+1-745-833-2898,M,1988-04-10,Boston,MA,US,2022-06-08,basic,True,522.18,26780,referral
+C-001233,Carol,White,carolwhite131@icloud.com,+1-857-937-8855,NB,2005-11-18,Seattle,WA,US,2024-05-03,pro,True,1840.36,25223,social
+C-001234,Olivia,Perez,olivia_perez3809@gmail.com,+1-946-782-9939,,,Los Angeles,CA,US,2023-09-05,enterprise,False,2216.59,35440,social
+C-001235,Xander,Brown,xander.brown8493@protonmail.com,+1-929-693-1362,F,,Houston,TX,US,2023-07-25,enterprise,True,2257.18,40058,organic
+C-001236,Wendy,Harris,wendy_harris134@icloud.com,+1-712-973-2884,,1963-11-30,Atlanta,GA,US,2023-04-01,pro,False,2653.36,3667,organic
+C-001237,Julia,King,julia.king5313@icloud.com,+1-627-172-6951,NB,1991-04-24,Los Angeles,CA,US,2024-08-07,free,True,12001.9,1702,partner
+C-001238,Marco,Garcia,marco_garcia1883@hey.com,+1-224-950-1809,F,1986-07-08,Seattle,WA,US,2024-01-26,enterprise,True,5616.37,21042,organic
+C-001239,Julia,Perez,juliaperez8204@protonmail.com,,,1968-05-15,Portland,OR,US,2023-12-15,enterprise,True,5300.4,22782,partner
+C-001240,Bella,Flores,bella.flores6033@protonmail.com,+1-247-395-1113,NB,1973-08-12,Minneapolis,MN,US,2024-12-11,free,True,12254.46,47321,organic
+C-001241,Grace,Flores,grace_flores3338@outlook.com,+1-209-241-9705,M,1975-11-04,Denver,CO,US,2022-03-08,basic,True,6893.77,12791,partner
+C-001242,Karen,Martin,karenmartin5152@yahoo.com,+1-307-122-2734,F,1964-05-05,Portland,OR,US,2022-09-22,pro,True,5770.97,47289,
+C-001243,Harper,Smith,harper_smith346@yahoo.com,,,1981-05-17,Phoenix,AZ,US,2024-09-11,basic,True,5379.36,16473,organic
+C-001244,Noah,Martinez,noah_martinez3841@outlook.com,+1-460-267-7017,NB,2002-04-19,Dallas,TX,US,2023-01-04,basic,True,12410.66,23762,social
+C-001245,Eve,Flores,eve.flores4738@hey.com,,NB,1972-03-24,Denver,CO,US,2023-12-18,pro,True,13346.78,7771,paid_ad
+C-001246,Julia,Anderson,julia_anderson1153@outlook.com,+1-635-910-9395,NB,2004-04-30,Austin,TX,US,2024-02-17,enterprise,True,3568.43,27712,social
+C-001247,Tina,Walker,tina_walker4532@yahoo.com,+1-625-855-4885,M,,Dallas,TX,US,2022-02-18,basic,True,11977.37,37517,
+C-001248,Mia,Hill,mia.hill3779@hey.com,+1-452-492-3118,,1967-11-10,Austin,TX,US,2023-03-05,pro,True,2422.78,12942,
+C-001249,Uma,Anderson,uma.anderson3903@yahoo.com,,F,,Austin,TX,US,2022-06-11,free,False,11427.47,15044,organic
+C-001250,Bella,Lewis,bellalewis4828@icloud.com,+1-916-118-9611,,,Minneapolis,MN,US,2024-06-05,free,True,3678.89,31851,
+C-001251,Sam,King,sam.king9103@outlook.com,+1-624-259-5545,F,1975-05-07,Miami,FL,US,2022-03-16,enterprise,True,5123.55,25523,paid_ad
+C-001252,Ivy,Scott,ivy.scott9274@outlook.com,+1-217-705-1853,NB,1978-11-26,Minneapolis,MN,US,2023-11-10,basic,True,3561.65,29370,
+C-001253,Karen,Johnson,karen_johnson5758@yahoo.com,,M,1983-06-03,Nashville,TN,US,2023-04-14,pro,True,6768.85,38091,social
+C-001254,David,Thomas,david.thomas5788@hey.com,+1-654-956-8715,F,1988-03-18,Charlotte,NC,US,2022-04-28,pro,False,11075.96,36112,partner
+C-001255,Uma,Thomas,uma.thomas485@hey.com,,M,1994-06-03,Portland,OR,US,2022-08-16,enterprise,True,4436.68,43758,organic
+C-001256,Fiona,Lewis,fiona.lewis8474@hey.com,+1-831-235-4166,NB,1969-08-07,Charlotte,NC,US,2022-04-12,basic,True,5240.84,33829,referral
+C-001257,Marco,Wilson,marco.wilson7315@hey.com,+1-691-776-7164,,2001-08-06,Chicago,IL,US,2023-01-20,pro,True,4428.27,23951,paid_ad
+C-001258,Luna,Moore,lunamoore7077@icloud.com,+1-662-289-6886,NB,1963-03-08,Los Angeles,CA,US,2022-08-19,pro,True,10649.52,24289,referral
+C-001259,Caleb,Young,caleb.young187@gmail.com,+1-319-341-9667,F,,Miami,FL,US,2023-03-07,basic,True,3997.11,33345,social
+C-001260,Noah,Perez,noah.perez9212@hey.com,,NB,1985-06-12,Boston,MA,US,2024-08-03,enterprise,True,815.56,32617,social
+C-001261,Bella,Anderson,bellaanderson788@gmail.com,+1-432-871-5526,M,1974-02-19,Orlando,FL,US,2024-09-10,free,False,2255.21,9532,referral
+C-001262,Ivy,Flores,ivy_flores3903@outlook.com,+1-753-826-7028,M,,Chicago,IL,US,2024-06-14,pro,True,11532.35,49886,referral
+C-001263,Hank,Nguyen,hank_nguyen7513@outlook.com,+1-555-325-5791,NB,,Dallas,TX,US,2022-03-31,pro,True,957.7,27133,referral
+C-001264,Grace,Hill,gracehill413@outlook.com,+1-630-983-6294,,1996-07-09,Los Angeles,CA,US,2024-05-08,free,True,9538.44,44769,
+C-001265,Pete,Thomas,pete.thomas2438@hey.com,+1-506-279-3916,M,1978-04-30,Dallas,TX,US,2022-01-11,free,False,2685.03,41442,
+C-001266,Fiona,Thompson,fionathompson8179@icloud.com,+1-234-700-6954,F,,Los Angeles,CA,US,2022-10-25,pro,True,4672.4,44574,partner
+C-001267,Grace,Martinez,gracemartinez5996@protonmail.com,+1-314-903-9524,NB,1982-08-26,Charlotte,NC,US,2022-09-11,pro,True,10080.26,15483,social
+C-001268,Hank,Lee,hanklee9930@protonmail.com,+1-593-742-7566,,2003-08-19,Austin,TX,US,2022-03-17,basic,True,11319.93,5958,referral
+C-001269,Jack,Davis,jack.davis9244@hey.com,,NB,1974-11-10,Dallas,TX,US,2023-08-07,pro,True,11095.06,47899,referral
+C-001270,Wendy,Gonzalez,wendy.gonzalez7012@hey.com,+1-554-198-2662,,,Miami,FL,US,2024-01-23,basic,False,3234.84,14016,partner
+C-001271,David,White,david_white3363@hey.com,+1-733-927-3656,,,Charlotte,NC,US,2023-07-13,pro,True,2499.17,35960,referral
+C-001272,Bob,Lewis,bob.lewis9473@hey.com,+1-388-543-1277,,1962-07-10,Detroit,MI,US,2024-04-19,basic,False,5819.88,7565,paid_ad
+C-001273,Hank,White,hankwhite5806@icloud.com,,F,1976-05-31,Portland,OR,US,2022-07-23,basic,True,14141.95,18848,referral
+C-001274,Mia,Martinez,mia.martinez713@gmail.com,+1-905-960-2671,NB,,Dallas,TX,US,2024-03-08,pro,True,7872.06,9628,partner
+C-001275,Mia,Lopez,mialopez2792@yahoo.com,,NB,1970-03-28,San Antonio,TX,US,2022-03-14,free,True,10023.54,46538,partner
+C-001276,Olivia,Nguyen,olivia.nguyen2462@yahoo.com,+1-366-993-9750,M,1985-10-31,Charlotte,NC,US,2022-05-06,pro,True,11148.71,6696,paid_ad
+C-001277,Julia,Lopez,julia_lopez2144@outlook.com,,,1978-06-15,Miami,FL,US,2022-05-07,enterprise,True,6944.61,28870,
+C-001278,David,Wright,david_wright6523@gmail.com,+1-550-446-7206,NB,1965-11-30,Houston,TX,US,2024-09-24,basic,False,8445.04,14610,paid_ad
+C-001279,Diana,Wright,dianawright1407@icloud.com,+1-419-487-7294,NB,1981-07-16,Houston,TX,US,2023-11-05,basic,True,8280.16,16261,organic
+C-001280,Diana,Taylor,dianataylor3663@yahoo.com,,,1962-04-15,Austin,TX,US,2024-12-27,enterprise,True,9499.85,30814,partner
+C-001281,Ivy,Johnson,ivyjohnson282@hey.com,+1-670-255-5497,M,,Seattle,WA,US,2022-01-21,enterprise,False,6813.68,20740,
+C-001282,Carol,Ramirez,carol_ramirez1467@protonmail.com,,F,1978-10-03,Phoenix,AZ,US,2024-03-29,enterprise,True,11636.08,8797,
+C-001283,Julia,Scott,julia_scott9547@yahoo.com,+1-444-145-6874,NB,,Chicago,IL,US,2023-09-12,enterprise,False,7255.74,32257,referral
+C-001284,Olivia,Jones,oliviajones798@gmail.com,+1-657-653-5703,F,1983-07-05,Dallas,TX,US,2023-03-04,free,True,11893.65,32083,social
+C-001285,Mia,Lee,mia.lee2628@icloud.com,+1-891-377-4673,F,1991-09-02,Austin,TX,US,2024-02-06,pro,True,12904.81,37851,referral
+C-001286,Karen,Lewis,karen.lewis3341@hey.com,+1-464-250-7847,NB,1968-05-13,New York,NY,US,2022-01-18,basic,True,10070.61,17261,organic
+C-001287,Karen,Gonzalez,karen.gonzalez6970@icloud.com,,NB,1988-02-18,Chicago,IL,US,2022-06-03,enterprise,False,13938.55,26200,partner
+C-001288,Noah,Jackson,noah.jackson7857@protonmail.com,,,1982-05-15,Denver,CO,US,2024-12-11,pro,True,12313.05,19233,
+C-001289,Gavin,Taylor,gavin_taylor3695@hey.com,+1-871-672-6958,F,1989-12-06,Miami,FL,US,2022-08-16,pro,True,8465.56,25683,partner
+C-001290,Frank,Young,frank_young9915@icloud.com,+1-682-423-4794,F,1966-06-14,Charlotte,NC,US,2024-09-12,free,True,13213.4,1827,referral
+C-001291,Tina,Clark,tina.clark8794@yahoo.com,+1-671-254-6854,F,1979-04-24,Miami,FL,US,2022-02-11,enterprise,False,1544.68,16463,
+C-001292,Pete,Brown,pete_brown1450@icloud.com,+1-212-720-4585,F,2000-01-24,Nashville,TN,US,2022-03-08,basic,True,14320.56,40992,paid_ad
+C-001293,Vince,Thomas,vincethomas6651@gmail.com,,M,1999-09-11,Detroit,MI,US,2023-01-19,basic,True,14495.56,25578,social
+C-001294,Karen,Ramirez,karenramirez291@gmail.com,,NB,,Houston,TX,US,2024-11-22,pro,True,547.84,5867,paid_ad
+C-001295,Karen,Lewis,karen_lewis1408@hey.com,+1-838-284-1216,F,,Houston,TX,US,2022-05-29,basic,True,522.56,23867,social
+C-001296,Yara,Smith,yarasmith1949@hey.com,+1-903-842-5468,NB,,Nashville,TN,US,2024-10-29,enterprise,True,4077.63,25023,partner
+C-001297,Gavin,Williams,gavinwilliams7415@protonmail.com,,NB,1972-07-28,Seattle,WA,US,2024-10-13,basic,True,12789.16,15622,referral
+C-001298,Bella,Lewis,bella.lewis6464@icloud.com,+1-210-351-8575,F,,Seattle,WA,US,2022-06-15,free,False,11196.17,30834,referral
+C-001299,Leo,Walker,leowalker5999@protonmail.com,+1-432-928-7987,NB,1973-06-08,San Diego,CA,US,2022-12-30,basic,False,6084.16,42197,partner
+C-001300,Sam,Walker,samwalker1791@gmail.com,+1-605-505-4664,F,1975-03-25,Houston,TX,US,2023-09-24,enterprise,True,4490.73,14512,organic
+C-001301,Gavin,White,gavin_white397@yahoo.com,+1-658-255-4245,NB,1964-09-03,Boston,MA,US,2023-03-13,basic,True,12932.21,42583,
+C-001302,Eve,Robinson,everobinson957@hey.com,+1-480-133-3234,,2004-09-06,New York,NY,US,2023-12-17,free,True,10154.32,13201,organic
+C-001303,Grace,Torres,grace.torres866@outlook.com,+1-947-439-3243,,1961-07-12,Chicago,IL,US,2024-10-31,enterprise,True,12635.18,47890,partner
+C-001304,Luna,Wilson,luna.wilson8310@outlook.com,+1-729-401-9622,NB,1995-06-09,San Antonio,TX,US,2024-12-01,basic,True,10116.99,2940,organic
+C-001305,Leo,Walker,leo_walker2343@protonmail.com,+1-622-689-1320,NB,,Orlando,FL,US,2023-08-23,pro,True,5620.06,17440,organic
+C-001306,Caleb,Hill,calebhill7507@yahoo.com,,M,1991-09-20,Chicago,IL,US,2022-05-19,free,False,2518.68,45164,referral
+C-001307,Mia,Davis,mia.davis9159@icloud.com,+1-455-217-4127,,1982-06-11,San Antonio,TX,US,2022-11-23,enterprise,True,8359.19,25055,social
+C-001308,Rita,Garcia,ritagarcia9999@outlook.com,+1-373-238-9490,F,1975-03-11,Boston,MA,US,2022-08-10,free,False,11078.7,47445,
+C-001309,Marco,Lopez,marco.lopez8433@protonmail.com,+1-421-916-9928,F,,Chicago,IL,US,2022-06-10,pro,True,7386.48,17422,social
+C-001310,Quinn,Brown,quinn.brown1889@outlook.com,+1-490-760-3163,,1964-02-28,Detroit,MI,US,2022-07-21,basic,True,350.98,21656,organic
+C-001311,Kyle,Miller,kyle_miller8419@yahoo.com,+1-207-450-2177,M,,Chicago,IL,US,2024-04-01,pro,True,4308.1,30681,partner
+C-001312,Olivia,Davis,olivia.davis3677@hey.com,,NB,1965-04-28,Houston,TX,US,2024-11-30,pro,True,14530.19,8575,paid_ad
+C-001313,Gavin,Hill,gavin.hill837@protonmail.com,+1-620-632-5214,M,1969-12-31,San Diego,CA,US,2023-05-13,basic,True,14232.55,42950,social
+C-001314,Grace,Smith,gracesmith9133@yahoo.com,+1-766-598-8228,,,Denver,CO,US,2024-11-02,enterprise,False,12291.18,4864,referral
+C-001315,Ian,Thompson,ianthompson1372@outlook.com,+1-963-272-2653,NB,1960-12-26,Houston,TX,US,2024-03-12,basic,False,13690.99,36694,paid_ad
+C-001316,Bob,Taylor,bob.taylor7892@icloud.com,+1-600-996-7334,,,Seattle,WA,US,2024-09-22,enterprise,True,9457.53,46511,partner
+C-001317,Caleb,Lewis,caleb_lewis6477@yahoo.com,,NB,1999-04-27,Minneapolis,MN,US,2023-09-29,enterprise,True,6490.96,38326,paid_ad
+C-001318,Uma,Young,umayoung1864@gmail.com,+1-250-923-6934,F,1978-10-20,Austin,TX,US,2023-11-30,pro,True,9751.56,13781,organic
+C-001319,Xander,Smith,xander.smith9302@yahoo.com,+1-735-675-1874,M,1964-12-26,New York,NY,US,2023-11-09,basic,False,5626.61,33930,paid_ad
+C-001320,Zane,Anderson,zane_anderson5903@protonmail.com,+1-595-996-5989,NB,,Seattle,WA,US,2023-02-13,basic,True,11337.21,23809,social
+C-001321,Hank,Torres,hanktorres813@gmail.com,+1-694-583-4044,NB,1967-02-18,Atlanta,GA,US,2022-02-09,free,True,13336.33,32332,
+C-001322,Quinn,Walker,quinnwalker6972@hey.com,+1-519-782-2660,,1966-02-19,Miami,FL,US,2022-08-08,basic,True,704.91,8613,
+C-001323,Frank,Harris,frank.harris5596@yahoo.com,+1-595-657-7214,NB,,Boston,MA,US,2023-10-27,basic,True,9981.29,15388,referral
+C-001324,Aiden,Moore,aiden.moore8327@protonmail.com,+1-515-123-6737,,1990-03-06,Austin,TX,US,2024-01-30,basic,True,1165.92,11879,referral
+C-001325,Ivy,Allen,ivyallen1964@gmail.com,+1-362-235-3164,F,1969-12-06,Atlanta,GA,US,2024-11-24,pro,True,5878.21,3591,partner
+C-001326,Grace,Gonzalez,grace_gonzalez3530@outlook.com,,,1977-05-22,Houston,TX,US,2022-04-03,enterprise,False,11544.85,11041,social
+C-001327,Fiona,Wilson,fiona_wilson2873@icloud.com,,NB,,Houston,TX,US,2024-01-26,basic,True,898.72,10971,organic
+C-001328,Luna,Taylor,luna_taylor5216@hey.com,+1-268-603-7561,,2001-07-20,Detroit,MI,US,2023-09-30,enterprise,True,184.58,449,organic
+C-001329,Kyle,Jackson,kyle_jackson854@hey.com,+1-962-853-5315,,1988-01-05,Miami,FL,US,2023-11-21,pro,True,2707.51,12979,referral
+C-001330,Noah,Clark,noah_clark5688@outlook.com,+1-379-408-2943,M,,Houston,TX,US,2022-05-10,enterprise,True,12041.78,32791,social
+C-001331,Hank,White,hankwhite4985@outlook.com,+1-502-715-9652,,1989-08-22,San Antonio,TX,US,2024-01-17,free,True,8225.65,18806,partner
+C-001332,Pete,Gonzalez,pete_gonzalez2117@outlook.com,+1-213-510-8837,M,,Denver,CO,US,2024-07-07,enterprise,True,12886.25,37626,paid_ad
+C-001333,Zane,Flores,zane_flores1025@outlook.com,,M,2003-07-15,San Antonio,TX,US,2022-09-15,enterprise,True,7626.92,26359,referral
+C-001334,Grace,Hernandez,grace.hernandez1749@outlook.com,+1-660-371-5673,,,Seattle,WA,US,2023-05-18,enterprise,True,2955.56,29883,referral
+C-001335,Marco,White,marco_white2462@gmail.com,,F,2004-04-09,Portland,OR,US,2024-10-04,free,True,9034.87,7352,organic
+C-001336,Kyle,Young,kyle_young2590@gmail.com,+1-338-971-4812,NB,,Denver,CO,US,2022-02-22,basic,True,2717.26,10757,referral
+C-001337,Frank,Young,frank_young2607@protonmail.com,+1-780-325-1448,,,New York,NY,US,2023-11-22,basic,False,3264.68,45007,paid_ad
+C-001338,Bob,Allen,bob.allen8583@gmail.com,+1-454-925-1769,M,,Dallas,TX,US,2022-08-31,basic,True,13604.36,39660,partner
+C-001339,Bella,Thomas,bella_thomas4860@gmail.com,+1-594-352-8812,,,Boston,MA,US,2023-02-09,free,True,14740.04,139,social
+C-001340,Noah,Lee,noahlee3812@yahoo.com,+1-803-617-9467,NB,1977-09-15,Nashville,TN,US,2022-05-01,enterprise,True,5870.85,6917,paid_ad
+C-001341,Diana,Martin,diana_martin2244@hey.com,+1-668-939-6180,NB,,Boston,MA,US,2022-12-09,basic,True,14302.91,23513,organic
+C-001342,Jack,Scott,jack.scott5541@hey.com,+1-411-647-7600,F,2002-12-10,Boston,MA,US,2024-02-14,pro,True,6272.97,19587,referral
+C-001343,Quinn,Hill,quinnhill211@protonmail.com,+1-790-450-1683,M,2001-07-27,Dallas,TX,US,2024-05-19,free,True,11594.28,42661,organic
+C-001344,Alice,Ramirez,alice.ramirez669@protonmail.com,+1-363-957-4135,M,,Charlotte,NC,US,2022-07-09,enterprise,True,14945.65,44641,organic
+C-001345,Kyle,Flores,kyle.flores3294@icloud.com,+1-899-264-7000,M,1990-03-02,New York,NY,US,2023-12-18,free,True,7053.38,30768,
+C-001346,Julia,King,julia.king5984@outlook.com,+1-284-573-6932,F,1999-01-29,Dallas,TX,US,2024-11-27,enterprise,True,8146.58,21776,partner
+C-001347,Bob,White,bob.white5501@hey.com,,F,1981-02-24,Los Angeles,CA,US,2022-12-08,free,True,11513.34,40029,referral
+C-001348,Julia,Flores,juliaflores2968@icloud.com,+1-378-262-1806,M,,Boston,MA,US,2024-05-15,basic,True,7238.84,42544,referral
+C-001349,Bella,Scott,bella_scott910@gmail.com,+1-541-183-5403,F,1975-01-08,Los Angeles,CA,US,2023-04-28,pro,False,7390.29,29574,referral
+C-001350,Mia,Lewis,mia_lewis325@protonmail.com,,,1982-01-18,Miami,FL,US,2024-05-27,free,True,2261.63,4940,paid_ad
+C-001351,Julia,Martin,julia_martin9971@yahoo.com,+1-550-174-4357,M,1981-05-23,Chicago,IL,US,2024-02-09,enterprise,True,12310.89,47212,
+C-001352,Zane,Moore,zane.moore6467@icloud.com,+1-244-812-8358,F,1963-10-26,Portland,OR,US,2024-04-19,enterprise,True,3297.02,13560,referral
+C-001353,Noah,Johnson,noah.johnson6585@hey.com,,M,1994-07-13,San Antonio,TX,US,2022-06-28,pro,True,788.47,13496,organic
+C-001354,Alice,Clark,alice.clark2894@hey.com,+1-672-631-9717,,,Phoenix,AZ,US,2022-02-21,enterprise,True,12075.33,13080,social
+C-001355,Vince,Hill,vince.hill21@icloud.com,+1-681-741-1331,NB,1994-10-12,Denver,CO,US,2023-02-13,enterprise,True,11678.92,45899,social
+C-001356,Diana,Johnson,diana.johnson8039@protonmail.com,+1-965-319-6524,M,,Portland,OR,US,2023-08-26,enterprise,False,5087.31,20600,paid_ad
+C-001357,Alice,Torres,alice.torres8462@protonmail.com,+1-438-895-3810,F,1999-10-20,Denver,CO,US,2024-04-20,pro,True,1924.16,18463,paid_ad
+C-001358,Eve,Flores,eve.flores1374@protonmail.com,+1-846-482-4946,NB,1971-10-14,Phoenix,AZ,US,2024-02-18,enterprise,False,10746.21,4509,organic
+C-001359,Alice,Jackson,alice.jackson8201@outlook.com,+1-988-498-6497,,1997-03-11,San Diego,CA,US,2024-06-09,enterprise,True,9009.15,40316,partner
+C-001360,Luna,Hernandez,lunahernandez7291@protonmail.com,+1-643-850-3576,M,1976-01-03,Miami,FL,US,2024-01-06,free,True,7476.58,47914,referral
+C-001361,Carol,Garcia,carol_garcia3443@icloud.com,+1-742-377-4750,F,,San Antonio,TX,US,2022-12-15,enterprise,False,4002.94,43731,
+C-001362,Yara,Gonzalez,yara.gonzalez2009@yahoo.com,,F,2005-06-15,Austin,TX,US,2024-09-04,enterprise,True,12533.39,32602,social
+C-001363,Carol,Lewis,carol_lewis685@icloud.com,+1-445-436-8678,F,,Detroit,MI,US,2022-01-04,free,True,6614.75,11232,
+C-001364,Carol,Davis,carol.davis8611@gmail.com,,NB,1997-05-03,Seattle,WA,US,2022-12-24,pro,True,6007.79,25712,organic
+C-001365,Wendy,Scott,wendy.scott5666@yahoo.com,+1-624-240-6376,,1982-05-19,Austin,TX,US,2023-03-24,pro,True,2399.66,12640,referral
+C-001366,Marco,Martin,marco_martin7454@gmail.com,+1-509-443-9657,M,1976-07-09,San Diego,CA,US,2024-04-23,basic,True,1266.2,18075,social
+C-001367,Jack,Wright,jackwright4934@outlook.com,+1-429-132-3408,F,1987-02-18,Houston,TX,US,2024-05-04,pro,True,11555.3,19424,partner
+C-001368,Bella,Williams,bellawilliams526@protonmail.com,+1-702-797-3475,,,Boston,MA,US,2024-08-23,enterprise,True,4214.52,26571,partner
+C-001369,Rita,Smith,ritasmith1723@icloud.com,+1-734-146-2359,NB,1978-10-11,Orlando,FL,US,2024-02-08,enterprise,True,5213.5,41476,paid_ad
+C-001370,Fiona,Gonzalez,fiona.gonzalez4751@yahoo.com,,,1982-09-29,Los Angeles,CA,US,2022-07-06,pro,False,11224.34,41974,partner
+C-001371,Karen,Jones,karen_jones7644@yahoo.com,+1-243-133-5901,F,,Phoenix,AZ,US,2024-04-12,basic,True,6232.95,33173,paid_ad
+C-001372,Eve,Flores,eve_flores6308@gmail.com,+1-353-311-9856,M,1967-02-03,Nashville,TN,US,2022-09-26,pro,True,1770.78,47721,referral
+C-001373,Harper,Flores,harper_flores2563@protonmail.com,,,1998-09-06,Seattle,WA,US,2022-12-16,free,True,7430.71,9347,paid_ad
+C-001374,Rita,Garcia,ritagarcia4241@gmail.com,+1-838-558-9231,NB,1977-07-03,Los Angeles,CA,US,2022-08-29,enterprise,True,9314.58,29238,partner
+C-001375,Diana,Smith,diana_smith6747@outlook.com,+1-517-182-4118,NB,2002-11-22,Denver,CO,US,2023-03-29,basic,True,11400.86,12158,social
+C-001376,Hank,Harris,hank_harris7640@icloud.com,,M,1989-07-31,Orlando,FL,US,2024-07-17,free,True,4141.35,14853,organic
+C-001377,Zane,Smith,zane.smith6312@protonmail.com,+1-812-208-4665,F,1999-04-27,Seattle,WA,US,2022-04-21,enterprise,True,9641.96,31565,partner
+C-001378,Zane,Taylor,zane.taylor851@protonmail.com,+1-743-924-8962,NB,,New York,NY,US,2022-12-17,free,True,10978.04,2789,partner
+C-001379,Zane,Lopez,zane_lopez7536@gmail.com,+1-620-740-3672,F,,Denver,CO,US,2024-10-11,pro,True,14726.74,49193,paid_ad
+C-001380,Sam,Johnson,sam.johnson6703@protonmail.com,+1-507-116-7150,F,1986-07-18,Portland,OR,US,2024-04-19,basic,True,5363.09,40825,paid_ad
+C-001381,Eve,Wilson,eve.wilson2919@gmail.com,+1-996-109-5367,F,2002-02-15,Seattle,WA,US,2024-03-30,enterprise,True,555.43,40150,social
+C-001382,Tina,Williams,tina_williams446@yahoo.com,+1-241-935-5182,F,2002-01-19,Orlando,FL,US,2022-02-04,pro,True,2297.86,42034,paid_ad
+C-001383,Mia,Williams,miawilliams4313@hey.com,,NB,,Austin,TX,US,2023-03-12,pro,True,6241.87,26992,organic
+C-001384,Wendy,White,wendywhite7388@hey.com,+1-487-407-5226,M,,Houston,TX,US,2022-10-07,free,True,13874.86,1733,social
+C-001385,Pete,Davis,petedavis3683@yahoo.com,+1-668-830-6572,,,Portland,OR,US,2022-03-14,basic,True,8282.02,24925,social
+C-001386,Grace,Flores,graceflores852@gmail.com,,,1976-08-05,Chicago,IL,US,2024-01-27,pro,True,3192.03,23999,social
+C-001387,Yara,Gonzalez,yara_gonzalez1220@gmail.com,+1-360-787-5648,,1995-04-02,Portland,OR,US,2022-11-22,pro,True,12283.92,23097,organic
+C-001388,Frank,Lewis,frank.lewis2683@hey.com,+1-916-411-1081,,1980-08-15,Miami,FL,US,2022-12-13,pro,True,8844.71,43823,social
+C-001389,Jack,Wright,jackwright2680@icloud.com,,,1993-01-13,Detroit,MI,US,2023-09-09,pro,True,3688.12,16313,paid_ad
+C-001390,Ivy,Martinez,ivy.martinez7772@icloud.com,,M,1974-02-04,Minneapolis,MN,US,2024-12-14,free,True,12027.68,14375,social
+C-001391,Noah,Johnson,noah_johnson3744@protonmail.com,+1-600-235-1142,,1964-10-15,Charlotte,NC,US,2022-04-25,enterprise,True,5923.13,49003,partner
+C-001392,Aiden,Smith,aiden.smith9479@hey.com,+1-559-553-7652,,1978-04-19,Atlanta,GA,US,2023-05-03,enterprise,True,3806.48,48917,organic
+C-001393,Ian,Harris,ianharris9289@hey.com,+1-873-140-8624,,1977-09-13,Minneapolis,MN,US,2022-01-16,basic,True,12500.38,5850,paid_ad
+C-001394,Zane,Young,zane.young9732@gmail.com,+1-943-438-2670,NB,,Portland,OR,US,2022-03-27,basic,True,7423.73,19475,social
+C-001395,Ethan,Wright,ethanwright3749@gmail.com,+1-550-559-1933,NB,1982-05-12,Orlando,FL,US,2023-08-28,free,True,8125.28,25973,
+C-001396,Ethan,Hill,ethan_hill1407@yahoo.com,+1-439-897-6610,M,1988-04-28,Minneapolis,MN,US,2024-11-01,free,True,1137.0,30474,referral
+C-001397,Zane,Lopez,zanelopez6278@protonmail.com,+1-607-454-6672,,,Phoenix,AZ,US,2022-07-18,enterprise,True,10617.09,13088,organic
+C-001398,Ian,Davis,iandavis5091@protonmail.com,+1-660-684-3219,,1991-01-03,Austin,TX,US,2023-08-08,pro,False,3331.96,6870,referral
+C-001399,Jack,Flores,jack_flores6882@protonmail.com,+1-994-262-8865,NB,,San Diego,CA,US,2023-03-04,enterprise,True,12631.65,2965,paid_ad
+C-001400,Caleb,Smith,caleb.smith7354@outlook.com,+1-513-595-9504,,1962-09-16,Austin,TX,US,2022-10-25,enterprise,True,8303.33,11951,
+C-001401,Luna,Jackson,luna_jackson9843@yahoo.com,,,1968-01-23,Los Angeles,CA,US,2022-05-29,free,True,7921.13,26938,partner
+C-001402,Aiden,Jones,aidenjones4913@protonmail.com,,F,1979-05-28,Charlotte,NC,US,2022-08-17,enterprise,True,770.76,23955,social
+C-001403,Xander,Johnson,xander.johnson6177@protonmail.com,,,2003-02-12,Phoenix,AZ,US,2023-06-03,free,True,11570.79,36760,
+C-001404,Luna,Allen,luna.allen6074@gmail.com,+1-614-797-6931,M,1998-12-08,Detroit,MI,US,2022-01-25,basic,True,6402.59,14889,
+C-001405,Wendy,White,wendy.white3039@hey.com,,NB,,Miami,FL,US,2024-02-09,pro,True,10308.65,31575,
+C-001406,Ivy,Anderson,ivy.anderson4444@gmail.com,,M,2004-11-01,Los Angeles,CA,US,2022-08-28,basic,True,7631.4,6785,social
+C-001407,Olivia,Thomas,oliviathomas2811@protonmail.com,+1-625-324-6133,,1960-11-02,San Diego,CA,US,2022-04-03,pro,True,6396.75,11760,partner
+C-001408,Caleb,Perez,caleb_perez7545@outlook.com,+1-275-516-7387,M,,Los Angeles,CA,US,2022-06-06,basic,True,5914.95,7493,organic
+C-001409,Vince,Miller,vince.miller6200@gmail.com,+1-416-987-8223,F,1976-03-04,Chicago,IL,US,2022-05-01,basic,True,4183.96,38218,organic
+C-001410,David,Jones,david_jones752@hey.com,+1-876-775-9000,M,1979-01-09,Minneapolis,MN,US,2023-07-12,basic,True,7009.45,42275,organic
+C-001411,Quinn,Moore,quinnmoore2231@protonmail.com,+1-568-263-9952,M,1986-10-28,Nashville,TN,US,2023-08-21,free,True,9332.93,8997,partner
+C-001412,Bob,Wilson,bobwilson9933@gmail.com,+1-690-695-9795,M,1974-05-02,Dallas,TX,US,2022-09-03,basic,True,9208.3,24069,social
+C-001413,Hank,Hill,hank_hill863@protonmail.com,+1-818-590-1768,NB,1994-09-30,Dallas,TX,US,2024-09-27,enterprise,True,10102.45,31620,referral
+C-001414,Ethan,Wilson,ethan.wilson1002@hey.com,+1-745-654-7565,F,1976-12-24,Charlotte,NC,US,2023-05-30,basic,True,1300.5,27698,
+C-001415,Bob,King,bob_king3605@gmail.com,+1-478-956-9155,F,1979-07-16,Seattle,WA,US,2024-11-29,enterprise,True,6111.25,16889,referral
+C-001416,Xander,Hill,xander.hill9962@hey.com,+1-336-291-8529,NB,1989-06-19,Charlotte,NC,US,2024-07-04,enterprise,True,8932.12,17208,social
+C-001417,Uma,Rodriguez,uma_rodriguez7741@outlook.com,+1-681-687-9055,,,Minneapolis,MN,US,2022-01-08,free,True,13437.75,11953,
+C-001418,Vince,Flores,vinceflores4532@outlook.com,+1-755-934-4412,M,1994-09-01,Dallas,TX,US,2024-03-23,pro,True,2966.64,11661,
+C-001419,Olivia,Perez,oliviaperez9919@hey.com,,M,1965-01-01,Orlando,FL,US,2022-11-18,basic,False,2652.22,20122,paid_ad
+C-001420,Tina,Williams,tinawilliams4336@gmail.com,+1-797-104-5706,,2004-10-25,Miami,FL,US,2022-06-27,enterprise,True,2234.55,37121,organic
+C-001421,Yara,Rodriguez,yararodriguez1953@yahoo.com,+1-729-950-9416,M,,Nashville,TN,US,2023-11-23,free,True,7739.95,38012,social
+C-001422,Harper,Walker,harper.walker8076@yahoo.com,,F,1984-02-18,San Antonio,TX,US,2022-11-29,basic,True,519.36,12461,partner
+C-001423,Nora,Hill,nora_hill4724@outlook.com,+1-929-892-7597,M,1997-06-24,Seattle,WA,US,2024-05-19,free,True,10959.15,39535,organic
+C-001424,Rita,Lewis,rita.lewis2822@icloud.com,+1-330-722-3919,F,1966-10-02,San Antonio,TX,US,2022-08-16,basic,False,3026.2,22190,partner
+C-001425,Noah,Thomas,noahthomas7842@outlook.com,+1-367-204-3034,F,,Chicago,IL,US,2022-10-07,free,True,190.39,26082,organic
+C-001426,Ethan,Taylor,ethan.taylor2092@gmail.com,+1-441-677-8640,M,1991-05-10,Los Angeles,CA,US,2024-05-23,free,True,3606.64,30216,partner
+C-001427,Caleb,Lopez,caleb_lopez847@protonmail.com,+1-618-903-8640,,2000-07-07,Charlotte,NC,US,2024-07-26,pro,True,13573.84,10670,organic
+C-001428,David,Anderson,david_anderson5780@hey.com,,F,1984-11-30,Denver,CO,US,2024-03-24,free,True,6973.53,16491,social
+C-001429,Vince,Lewis,vincelewis8608@yahoo.com,+1-447-696-6587,F,,Seattle,WA,US,2023-04-29,pro,True,14451.07,41524,paid_ad
+C-001430,Frank,Martinez,frank.martinez7756@gmail.com,+1-636-686-2285,NB,1963-01-02,Detroit,MI,US,2023-04-23,pro,True,3412.86,43256,
+C-001431,Zane,Johnson,zanejohnson8849@protonmail.com,+1-832-158-8003,,1978-05-01,Houston,TX,US,2023-12-23,enterprise,True,2677.12,37297,organic
+C-001432,Jack,Taylor,jack.taylor3924@gmail.com,+1-713-719-7079,NB,1977-08-30,Denver,CO,US,2022-07-04,basic,True,13099.27,2530,organic
+C-001433,Uma,Wright,uma.wright3165@outlook.com,+1-317-730-5219,,1987-01-01,Dallas,TX,US,2024-02-27,pro,True,27.04,9173,referral
+C-001434,Ivy,Young,ivy.young61@protonmail.com,,F,1984-08-10,Chicago,IL,US,2022-05-09,free,False,9504.18,46818,partner
+C-001435,Wendy,Sanchez,wendysanchez2431@yahoo.com,+1-404-960-7923,,1994-06-27,New York,NY,US,2023-04-09,basic,False,5001.2,33568,paid_ad
+C-001436,Fiona,Torres,fiona.torres857@icloud.com,,NB,1977-10-12,San Antonio,TX,US,2024-04-02,enterprise,True,3632.4,31140,paid_ad
+C-001437,Ian,Lee,ian_lee890@gmail.com,+1-688-471-9382,,,Charlotte,NC,US,2022-01-09,basic,False,2387.07,41276,referral
+C-001438,Grace,Williams,grace.williams1528@yahoo.com,,,1963-02-14,Detroit,MI,US,2024-06-08,basic,True,6798.49,49799,
+C-001439,Eve,Miller,eve_miller6502@hey.com,+1-716-411-3504,NB,,Miami,FL,US,2022-02-17,basic,False,11934.12,20961,social
+C-001440,Quinn,Robinson,quinn_robinson8072@icloud.com,+1-268-765-6769,M,,Houston,TX,US,2024-01-29,pro,False,3854.28,40033,social
+C-001441,Eve,Williams,evewilliams9011@protonmail.com,,F,1962-04-21,Nashville,TN,US,2022-11-06,pro,True,10156.61,45388,paid_ad
+C-001442,Yara,Brown,yarabrown8081@icloud.com,+1-409-182-1390,,,Chicago,IL,US,2023-11-04,pro,True,258.38,45416,partner
+C-001443,David,Perez,davidperez3552@gmail.com,+1-629-755-2073,M,,Minneapolis,MN,US,2024-08-22,free,True,6503.71,23433,paid_ad
+C-001444,Pete,Martin,pete.martin9620@hey.com,+1-277-779-8294,,1965-06-05,Portland,OR,US,2023-09-14,free,True,13316.45,10665,referral
+C-001445,Alice,Walker,alice_walker109@icloud.com,+1-280-452-5748,,,Portland,OR,US,2023-06-21,enterprise,True,14008.12,25723,organic
+C-001446,Ian,Allen,ian.allen857@outlook.com,+1-540-780-5619,M,1965-02-27,Los Angeles,CA,US,2022-05-08,free,True,12739.21,46031,paid_ad
+C-001447,Luna,Ramirez,luna.ramirez7483@yahoo.com,+1-930-562-3609,F,2004-06-21,Chicago,IL,US,2024-06-18,free,False,8934.68,42895,referral
+C-001448,Marco,Lopez,marco.lopez8872@icloud.com,+1-410-617-6562,M,1979-05-29,Atlanta,GA,US,2024-06-28,basic,True,7640.45,2354,paid_ad
+C-001449,Mia,Martinez,mia.martinez6482@yahoo.com,+1-817-445-1434,M,2000-05-19,Orlando,FL,US,2024-05-24,enterprise,True,6724.13,38428,organic
+C-001450,Wendy,Rodriguez,wendyrodriguez6285@yahoo.com,+1-831-199-5698,M,1965-10-22,Charlotte,NC,US,2022-05-18,basic,True,11898.42,225,paid_ad
+C-001451,Jack,Hernandez,jack_hernandez8578@protonmail.com,+1-928-263-2705,M,1963-09-19,Chicago,IL,US,2024-01-26,basic,True,4701.81,39145,organic
+C-001452,Jack,Moore,jack.moore9893@hey.com,+1-356-646-3871,,,Houston,TX,US,2024-08-20,enterprise,True,13741.54,18645,
+C-001453,Carol,Martinez,carolmartinez9775@icloud.com,,M,1981-11-03,Los Angeles,CA,US,2022-09-06,enterprise,True,5623.99,28446,partner
+C-001454,Mia,White,miawhite8587@outlook.com,+1-684-960-3785,M,1975-09-17,Boston,MA,US,2024-11-19,free,False,13730.28,22985,organic
+C-001455,Nora,Thompson,nora_thompson9796@yahoo.com,+1-643-590-5571,,1964-01-15,Detroit,MI,US,2022-05-06,enterprise,False,11170.62,1305,partner
+C-001456,Yara,Perez,yara_perez5185@gmail.com,+1-365-985-7562,NB,,Houston,TX,US,2022-06-21,pro,True,11951.17,34175,referral
+C-001457,Eve,Garcia,eve_garcia3983@gmail.com,+1-403-381-1962,F,1986-03-03,San Antonio,TX,US,2022-12-28,basic,True,12181.36,9707,paid_ad
+C-001458,Leo,Ramirez,leoramirez2666@icloud.com,+1-242-127-6592,M,1981-02-20,Nashville,TN,US,2023-10-24,enterprise,True,12580.74,31721,partner
+C-001459,Fiona,Martin,fiona.martin6047@protonmail.com,,M,1974-07-10,Chicago,IL,US,2022-04-10,enterprise,True,7514.04,14027,social
+C-001460,Carol,Young,carolyoung3268@yahoo.com,+1-878-251-2323,F,1998-12-24,Miami,FL,US,2024-11-05,basic,True,10855.58,49544,paid_ad
+C-001461,Rita,Scott,ritascott8399@yahoo.com,,NB,1993-04-27,Austin,TX,US,2024-11-30,free,True,3594.15,36565,referral
+C-001462,Xander,Torres,xander.torres8736@outlook.com,,NB,1983-01-31,New York,NY,US,2024-03-27,pro,True,714.56,30260,
+C-001463,Karen,Anderson,karenanderson8945@icloud.com,,F,,Austin,TX,US,2022-04-17,basic,False,11272.09,12987,paid_ad
+C-001464,Olivia,Lopez,olivialopez5485@gmail.com,,F,1991-07-01,New York,NY,US,2024-08-25,basic,True,12896.73,5728,social
+C-001465,Rita,Miller,rita_miller8936@yahoo.com,+1-686-919-7415,M,,Atlanta,GA,US,2022-10-07,enterprise,True,404.75,42006,social
+C-001466,Grace,Smith,grace.smith4478@icloud.com,+1-781-710-3800,M,,Denver,CO,US,2022-06-02,pro,True,14920.1,39930,social
+C-001467,Marco,Garcia,marco_garcia5131@hey.com,+1-947-820-7495,,,Nashville,TN,US,2024-11-12,pro,True,9746.59,12117,referral
+C-001468,Wendy,Hill,wendy_hill3900@hey.com,+1-842-690-7996,,1978-05-14,Chicago,IL,US,2024-03-23,basic,True,7209.9,35778,partner
+C-001469,Julia,Martin,julia_martin1469@yahoo.com,,M,1963-03-15,Atlanta,GA,US,2024-12-05,basic,True,4067.34,30669,organic
+C-001470,Noah,Taylor,noahtaylor3822@yahoo.com,+1-460-455-9054,M,2002-12-15,Dallas,TX,US,2023-01-24,free,False,1108.81,41338,partner
+C-001471,Hank,Flores,hank_flores5734@protonmail.com,+1-239-593-1058,F,1983-01-10,Dallas,TX,US,2023-10-30,pro,True,4584.97,42896,partner
+C-001472,Olivia,Johnson,oliviajohnson2922@outlook.com,+1-245-416-9935,NB,1960-02-22,Dallas,TX,US,2023-05-14,pro,True,3310.69,40310,referral
+C-001473,Tina,White,tina.white720@icloud.com,+1-615-477-5969,,,Phoenix,AZ,US,2024-03-21,enterprise,True,4571.04,40153,referral
+C-001474,Pete,Hill,pete_hill6357@protonmail.com,+1-925-507-5261,M,,San Antonio,TX,US,2022-05-14,basic,True,9666.41,16065,referral
+C-001475,Leo,Young,leoyoung9779@outlook.com,+1-337-180-6598,F,1984-08-30,Portland,OR,US,2023-10-21,enterprise,True,14677.65,31635,paid_ad
+C-001476,Ethan,Perez,ethan.perez2219@hey.com,+1-391-708-4083,M,1984-11-04,Austin,TX,US,2022-08-24,pro,True,2408.42,49019,
+C-001477,Luna,Taylor,luna_taylor6291@icloud.com,+1-760-937-7848,NB,,Portland,OR,US,2022-04-29,free,True,5387.47,23605,referral
+C-001478,Alice,Wilson,alice_wilson2649@gmail.com,+1-751-836-1897,,,Phoenix,AZ,US,2023-03-25,free,False,4238.6,34301,paid_ad
+C-001479,Sam,Harris,sam_harris7128@gmail.com,+1-505-210-8895,F,1981-08-13,Chicago,IL,US,2022-04-16,pro,True,5862.2,10854,paid_ad
+C-001480,Marco,Gonzalez,marco.gonzalez8544@outlook.com,+1-695-358-7764,NB,1999-07-18,Denver,CO,US,2024-10-10,basic,False,7280.98,4161,
+C-001481,Gavin,King,gavin.king416@icloud.com,,M,,Los Angeles,CA,US,2023-07-30,basic,True,9533.92,11131,social
+C-001482,Uma,Wright,uma.wright6129@hey.com,+1-818-779-4852,NB,1981-05-29,Miami,FL,US,2022-11-13,free,True,12712.49,31320,partner
+C-001483,Eve,Gonzalez,evegonzalez8644@gmail.com,+1-517-403-7177,F,1969-05-30,Detroit,MI,US,2022-11-23,basic,True,14021.03,25751,partner
+C-001484,Bella,Martin,bella.martin7068@hey.com,+1-697-516-5819,NB,2005-09-27,Portland,OR,US,2024-05-14,free,True,5453.13,39581,paid_ad
+C-001485,Zane,Brown,zane.brown8236@icloud.com,+1-648-965-4533,F,1975-10-31,Denver,CO,US,2024-05-27,enterprise,True,4873.08,18641,organic
+C-001486,Diana,Williams,diana_williams296@gmail.com,+1-408-285-1515,NB,,San Antonio,TX,US,2023-11-11,enterprise,False,1777.47,14446,referral
+C-001487,Harper,Davis,harper_davis3214@outlook.com,+1-613-189-3926,M,1970-10-22,Los Angeles,CA,US,2024-06-24,enterprise,False,4654.94,8151,referral
+C-001488,Mia,Lopez,mia_lopez2883@gmail.com,+1-276-181-1256,NB,2004-06-27,Orlando,FL,US,2024-07-21,basic,True,89.19,34581,organic
+C-001489,Nora,Anderson,nora.anderson8310@icloud.com,+1-669-137-1704,NB,1970-03-08,Atlanta,GA,US,2024-06-17,enterprise,True,12790.96,14644,partner
+C-001490,Ian,Thompson,ianthompson5534@hey.com,+1-867-969-1485,M,1982-03-13,Detroit,MI,US,2024-10-17,pro,False,7607.56,43995,paid_ad
+C-001491,Marco,Lee,marco.lee6682@gmail.com,,M,,Houston,TX,US,2024-04-11,pro,True,6835.46,6148,social
+C-001492,Eve,Perez,eveperez184@gmail.com,+1-560-468-8379,NB,1977-05-13,Seattle,WA,US,2023-03-08,pro,True,4896.74,49693,
+C-001493,Gavin,Garcia,gavingarcia9238@protonmail.com,+1-850-118-1951,M,1977-02-27,Boston,MA,US,2024-06-24,free,True,8290.1,15901,
+C-001494,Yara,Lopez,yara_lopez7071@hey.com,+1-699-591-7032,,1966-10-24,Houston,TX,US,2022-10-14,basic,True,11314.98,4634,paid_ad
+C-001495,Bob,Davis,bobdavis2974@yahoo.com,+1-535-520-7236,,1990-08-04,Dallas,TX,US,2024-07-21,enterprise,True,6722.75,24475,partner
+C-001496,Aiden,Smith,aidensmith6355@icloud.com,,NB,2001-07-30,Portland,OR,US,2022-02-06,pro,True,4249.78,3656,organic
+C-001497,Luna,Young,luna.young2772@icloud.com,+1-726-768-9087,,1990-01-29,Boston,MA,US,2024-10-25,enterprise,True,11944.28,42094,social
+C-001498,Luna,Smith,luna.smith2471@hey.com,+1-547-341-5893,F,1994-02-23,Atlanta,GA,US,2022-02-13,pro,True,1497.7,23420,social
+C-001499,Aiden,Williams,aidenwilliams3118@outlook.com,,,1971-02-21,Portland,OR,US,2022-03-14,free,True,4294.3,38454,
+C-001500,Caleb,Garcia,caleb_garcia921@hey.com,+1-891-235-5303,NB,1983-12-03,Phoenix,AZ,US,2024-05-25,free,True,5400.01,20584,organic

@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pi Segmentation Engine</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<style>
+@keyframes spin{to{transform:rotate(360deg)}}
+.spinner{animation:spin 1s linear infinite}
+@keyframes fadeIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+.toast-enter{animation:fadeIn .3s ease}
+@keyframes slideIn{from{transform:translateX(-100%);opacity:0}to{transform:translateX(0);opacity:1}}
+.slide-in{animation:slideIn .2s ease}
+pre code{white-space:pre-wrap;word-break:break-all}
+</style>
+</head>
+<body class="bg-gray-50">
+<div id="root"></div>
+
+<script type="text/babel">
+const { useState, useEffect, useCallback, createContext, useContext, useRef } = React;
+
+/* ════════════════════════════════════════════
+   API Client
+   ════════════════════════════════════════════ */
+const api = {
+  async get(path) {
+    const r = await fetch(path);
+    if (!r.ok) { const e = await r.json().catch(()=>({})); throw {status:r.status,...e}; }
+    return r.json();
+  },
+  async post(path, body) {
+    const r = await fetch(path, {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+    if (!r.ok) { const e = await r.json().catch(()=>({})); throw {status:r.status,...e}; }
+    return r.json();
+  },
+  async postFile(path, file) {
+    const fd = new FormData(); fd.append('file', file);
+    const r = await fetch(path, {method:'POST',body:fd});
+    if (!r.ok) { const e = await r.json().catch(()=>({})); throw {status:r.status,...e}; }
+    return r.json();
+  },
+  async del(path) {
+    const r = await fetch(path, {method:'DELETE'});
+    if (!r.ok) { const e = await r.json().catch(()=>({})); throw {status:r.status,...e}; }
+    return r.json();
+  },
+  async patch(path, body) {
+    const r = await fetch(path, {method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+    if (!r.ok) { const e = await r.json().catch(()=>({})); throw {status:r.status,...e}; }
+    return r.json();
+  }
+};
+
+/* ════════════════════════════════════════════
+   Toast System
+   ════════════════════════════════════════════ */
+const ToastCtx = createContext();
+function ToastProvider({children}) {
+  const [toasts, setToasts] = useState([]);
+  const add = useCallback((msg, type='info') => {
+    const id = Date.now();
+    setToasts(t=>[...t,{id,msg,type}]);
+    setTimeout(()=>setToasts(t=>t.filter(x=>x.id!==id)),4000);
+  },[]);
+  const colors = {success:'bg-green-50 border-green-400 text-green-800',error:'bg-red-50 border-red-400 text-red-800',info:'bg-blue-50 border-blue-400 text-blue-800'};
+  return <ToastCtx.Provider value={add}>
+    {children}
+    <div className="fixed top-4 right-4 z-50 space-y-2" style={{maxWidth:400}}>
+      {toasts.map(t=><div key={t.id} className={`toast-enter border-l-4 rounded-lg p-3 shadow-lg ${colors[t.type]||colors.info}`}>
+        <p className="text-sm font-medium">{t.msg}</p>
+      </div>)}
+    </div>
+  </ToastCtx.Provider>;
+}
+function useToast(){return useContext(ToastCtx);}
+
+/* ════════════════════════════════════════════
+   Shared Components
+   ════════════════════════════════════════════ */
+function Spinner({text}){
+  return <div className="flex items-center justify-center py-12">
+    <svg className="spinner h-8 w-8 text-indigo-600 mr-3" viewBox="0 0 24 24" fill="none"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"/><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg>
+    {text && <span className="text-gray-500">{text}</span>}
+  </div>;
+}
+
+function Badge({children, color='gray'}) {
+  const c = {gray:'bg-gray-100 text-gray-700',blue:'bg-blue-100 text-blue-700',green:'bg-green-100 text-green-700',red:'bg-red-100 text-red-700',yellow:'bg-yellow-100 text-yellow-800',purple:'bg-purple-100 text-purple-700',indigo:'bg-indigo-100 text-indigo-700'};
+  return <span className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${c[color]||c.gray}`}>{children}</span>;
+}
+
+function StatusBadge({status}) {
+  const m = {draft:['Draft','gray'],proposed:['Proposed','blue'],approved:['Approved','green'],rejected:['Rejected','red'],active:['Active','green'],profiled:['Profiled','green'],uploaded:['Uploaded','yellow']};
+  const [label,color] = m[status]||[status,'gray'];
+  return <Badge color={color}>{label}</Badge>;
+}
+
+function Modal({open,onClose,title,children,wide}) {
+  if(!open) return null;
+  return <div className="fixed inset-0 z-40 flex items-center justify-center" onClick={onClose}>
+    <div className="fixed inset-0 bg-black/50"/>
+    <div className={`relative bg-white rounded-xl shadow-2xl ${wide?'max-w-4xl':'max-w-lg'} w-full mx-4 max-h-[85vh] flex flex-col`} onClick={e=>e.stopPropagation()}>
+      <div className="flex items-center justify-between px-6 py-4 border-b">
+        <h3 className="text-lg font-semibold text-gray-900">{title}</h3>
+        <button onClick={onClose} className="text-gray-400 hover:text-gray-600 text-xl leading-none">&times;</button>
+      </div>
+      <div className="px-6 py-4 overflow-auto flex-1">{children}</div>
+    </div>
+  </div>;
+}
+
+function EmptyState({icon,title,desc}) {
+  return <div className="text-center py-12">
+    <div className="text-gray-300 mb-4">{icon||<svg className="mx-auto h-12 w-12" fill="none" viewBox="0 0 24 24" strokeWidth={1} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>}</div>
+    <h3 className="text-sm font-medium text-gray-900">{title}</h3>
+    {desc && <p className="mt-1 text-sm text-gray-500">{desc}</p>}
+  </div>;
+}
+
+function Card({children,className=''}){
+  return <div className={`bg-white rounded-xl shadow-sm border border-gray-200 ${className}`}>{children}</div>;
+}
+
+/* ════════════════════════════════════════════
+   ICONS (inline SVGs)
+   ════════════════════════════════════════════ */
+const Icons = {
+  dashboard: <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg>,
+  dataset: <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125v-3.75"/></svg>,
+  link: <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m9.553-4.554a4.5 4.5 0 00-1.242-7.244l-4.5-4.5a4.5 4.5 0 00-6.364 6.364l1.757 1.757" transform="translate(0,4)"/></svg>,
+  entity: <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/></svg>,
+  segment: <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M12 3c2.755 0 5.455.232 8.083.678.533.09.917.556.917 1.096v1.044a2.25 2.25 0 01-.659 1.591l-5.432 5.432a2.25 2.25 0 00-.659 1.591v2.927a2.25 2.25 0 01-1.244 2.013L9.75 21v-6.568a2.25 2.25 0 00-.659-1.591L3.659 7.409A2.25 2.25 0 013 5.818V4.774c0-.54.384-1.006.917-1.096A48.32 48.32 0 0112 3z"/></svg>,
+  golden: <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"/></svg>,
+  sparkle: <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.455 2.456L21.75 6l-1.036.259a3.375 3.375 0 00-2.455 2.456z"/></svg>,
+  settings: <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z"/><path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>,
+  upload: <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"/></svg>,
+  arrow: <svg className="w-4 h-4 inline" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>,
+  check: <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>,
+  x: <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>,
+  trash: <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M14.74 9l-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 01-2.244 2.077H8.084a2.25 2.25 0 01-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 00-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 013.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 00-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 00-7.5 0"/></svg>,
+  eye: <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>,
+  code: <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5"/></svg>,
+  play: <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z"/></svg>,
+  plus: <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>,
+};
+
+/* ════════════════════════════════════════════
+   DASHBOARD PAGE
+   ════════════════════════════════════════════ */
+function DashboardPage() {
+  const [stats, setStats] = useState(null);
+  useEffect(()=>{
+    Promise.all([api.get('/api/datasets'),api.get('/api/registry/entities'),api.get('/api/segments'),api.get('/api/relationships')])
+      .then(([d,e,s,r])=>setStats({datasets:(d.items||[]).length,entities:(e.entities||[]).length,segments:(s.items||[]).length,relationships:(r.items||[]).length}))
+      .catch(()=>setStats({datasets:0,entities:0,segments:0,relationships:0}));
+  },[]);
+  if(!stats) return <Spinner text="Loading dashboard..."/>;
+  const cards = [
+    {label:'Datasets',value:stats.datasets,color:'bg-blue-500',icon:Icons.dataset},
+    {label:'Entities',value:stats.entities,color:'bg-purple-500',icon:Icons.entity},
+    {label:'Segments',value:stats.segments,color:'bg-green-500',icon:Icons.segment},
+    {label:'Relationships',value:stats.relationships,color:'bg-orange-500',icon:Icons.link},
+  ];
+  return <div>
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+      {cards.map(c=><Card key={c.label} className="p-6">
+        <div className="flex items-center">
+          <div className={`${c.color} text-white p-3 rounded-lg mr-4`}>{c.icon}</div>
+          <div><p className="text-sm text-gray-500">{c.label}</p><p className="text-3xl font-bold text-gray-900">{c.value}</p></div>
+        </div>
+      </Card>)}
+    </div>
+    <Card className="p-6">
+      <h3 className="text-lg font-semibold text-gray-900 mb-4">Getting Started</h3>
+      <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
+        {['Upload CSV datasets','View schemas & types','Infer relationships','Build segments','Materialize & export'].map((s,i)=>
+          <div key={i} className="flex items-center"><span className="flex-shrink-0 w-8 h-8 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-sm font-bold mr-3">{i+1}</span><span className="text-sm text-gray-700">{s}</span></div>
+        )}
+      </div>
+    </Card>
+  </div>;
+}
+
+/* ════════════════════════════════════════════
+   DATASETS PAGE
+   ════════════════════════════════════════════ */
+function DatasetsPage() {
+  const toast = useToast();
+  const [datasets, setDatasets] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [uploading, setUploading] = useState(false);
+  const [dragOver, setDragOver] = useState(false);
+  const [expanded, setExpanded] = useState(null);
+  const [profiles, setProfiles] = useState({});
+  const fileRef = useRef();
+
+  const load = useCallback(()=>{
+    api.get('/api/datasets').then(d=>setDatasets(d.items||[])).catch(()=>{}).finally(()=>setLoading(false));
+  },[]);
+  useEffect(load,[load]);
+
+  const upload = async(file)=>{
+    if(!file) return;
+    setUploading(true);
+    try {
+      const r = await api.postFile('/api/datasets/upload', file);
+      toast(`Uploaded ${file.name}: ${r.row_count} rows`, 'success');
+      load();
+    } catch(e) { toast(e.detail||'Upload failed','error'); }
+    setUploading(false);
+  };
+
+  const toggleExpand = async(dsId)=>{
+    if(expanded===dsId){setExpanded(null);return;}
+    setExpanded(dsId);
+    if(!profiles[dsId]){
+      try{const r=await api.get(`/api/datasets/${dsId}/profiles`);setProfiles(p=>({...p,[dsId]:r.items||[]}));}catch(e){}
+    }
+  };
+
+  if(loading) return <Spinner text="Loading datasets..."/>;
+
+  return <div>
+    {/* Upload Zone */}
+    <Card className="p-8 mb-6">
+      <div className={`border-2 border-dashed rounded-lg p-8 text-center transition-colors cursor-pointer ${dragOver?'border-indigo-500 bg-indigo-50':'border-gray-300 hover:border-gray-400'}`}
+        onDragOver={e=>{e.preventDefault();setDragOver(true)}} onDragLeave={()=>setDragOver(false)}
+        onDrop={e=>{e.preventDefault();setDragOver(false);upload(e.dataTransfer.files[0])}}
+        onClick={()=>fileRef.current?.click()}>
+        {uploading ? <Spinner text="Uploading..."/> : <>
+          <div className="text-gray-400 mb-3 flex justify-center">{Icons.upload}</div>
+          <p className="text-gray-600 font-medium">Drop a CSV file here or click to browse</p>
+          <p className="text-gray-400 text-sm mt-1">Supports .csv files</p>
+        </>}
+        <input ref={fileRef} type="file" accept=".csv" className="hidden" onChange={e=>upload(e.target.files[0])}/>
+      </div>
+    </Card>
+
+    {/* Dataset List */}
+    {datasets.length===0 ? <EmptyState title="No datasets" desc="Upload a CSV file to get started"/> :
+    <Card>
+      <table className="w-full">
+        <thead><tr className="border-b bg-gray-50">
+          {['Name','Table','Rows','Columns','Status','Created',''].map(h=><th key={h} className="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">{h}</th>)}
+        </tr></thead>
+        <tbody className="divide-y divide-gray-100">
+          {datasets.map(ds=><React.Fragment key={ds.dataset_id}>
+            <tr className="hover:bg-gray-50 cursor-pointer" onClick={()=>toggleExpand(ds.dataset_id)}>
+              <td className="px-4 py-3 text-sm font-medium text-gray-900">{ds.name}</td>
+              <td className="px-4 py-3 text-sm text-gray-500 font-mono text-xs">{ds.table_name}</td>
+              <td className="px-4 py-3 text-sm text-gray-700">{(ds.row_count||0).toLocaleString()}</td>
+              <td className="px-4 py-3 text-sm text-gray-700">{ds.column_count||'—'}</td>
+              <td className="px-4 py-3"><StatusBadge status={ds.status}/></td>
+              <td className="px-4 py-3 text-sm text-gray-500">{ds.created_at?.split('T')[0]||ds.created_at?.split(' ')[0]}</td>
+              <td className="px-4 py-3 text-sm text-gray-400">{expanded===ds.dataset_id?'▲':'▼'}</td>
+            </tr>
+            {expanded===ds.dataset_id && <tr><td colSpan={7} className="px-4 py-4 bg-gray-50">
+              {!profiles[ds.dataset_id] ? <Spinner text="Loading profiles..."/> :
+              <table className="w-full text-sm">
+                <thead><tr className="border-b">
+                  {['Column','Type','Semantic','Confidence','Null Rate','Distinct','PK','PII'].map(h=><th key={h} className="px-3 py-2 text-left text-xs font-medium text-gray-500">{h}</th>)}
+                </tr></thead>
+                <tbody className="divide-y">
+                  {profiles[ds.dataset_id].map(p=><tr key={p.column_name}>
+                    <td className="px-3 py-2 font-mono text-xs">{p.column_name}</td>
+                    <td className="px-3 py-2">{p.data_type}</td>
+                    <td className="px-3 py-2"><Badge color="purple">{p.semantic_type||'—'}</Badge></td>
+                    <td className="px-3 py-2">{p.semantic_confidence!=null?(p.semantic_confidence*100).toFixed(0)+'%':'—'}</td>
+                    <td className="px-3 py-2">{p.null_rate!=null?(p.null_rate*100).toFixed(1)+'%':'—'}</td>
+                    <td className="px-3 py-2">{p.distinct_count?.toLocaleString()}</td>
+                    <td className="px-3 py-2">{p.is_pk_candidate?<Badge color="green">PK</Badge>:'—'}</td>
+                    <td className="px-3 py-2">{p.pii_tier!=='none'?<Badge color="red">{p.pii_tier}</Badge>:<span className="text-gray-400">none</span>}</td>
+                  </tr>)}
+                </tbody>
+              </table>}
+            </td></tr>}
+          </React.Fragment>)}
+        </tbody>
+      </table>
+    </Card>}
+  </div>;
+}
+
+/* ════════════════════════════════════════════
+   RELATIONSHIPS PAGE
+   ════════════════════════════════════════════ */
+function RelationshipsPage() {
+  const toast = useToast();
+  const [proposals, setProposals] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [inferring, setInferring] = useState(false);
+  const [filter, setFilter] = useState('all');
+  const [minConf, setMinConf] = useState(0.85);
+
+  const load = useCallback(()=>{
+    api.get('/api/relationships').then(d=>setProposals(d.items||[])).catch(()=>{}).finally(()=>setLoading(false));
+  },[]);
+  useEffect(load,[load]);
+
+  const runInference = async()=>{
+    setInferring(true);
+    try{const r=await api.post('/api/relationships/infer');toast(`Found ${r.proposals?.length||0} proposals`,'success');load();}
+    catch(e){toast(e.detail||'Inference failed','error');}
+    setInferring(false);
+  };
+
+  const bulkApprove = async()=>{
+    try{const r=await api.post(`/api/review/bulk-approve?min_confidence=${minConf}`);toast(`Approved ${r.approved_count} proposals`,'success');load();}
+    catch(e){toast(e.detail||'Bulk approve failed','error');}
+  };
+
+  const decide = async(id, action)=>{
+    try{await api.post(`/api/review/proposals/${id}/decide`,{action,reason:'Manual review'});toast(`Proposal ${action}`,'success');load();}
+    catch(e){toast(e.detail||'Action failed','error');}
+  };
+
+  const filtered = filter==='all'?proposals:proposals.filter(p=>p.status===filter);
+  const counts = {all:proposals.length,proposed:proposals.filter(p=>p.status==='proposed').length,approved:proposals.filter(p=>p.status==='approved').length,rejected:proposals.filter(p=>p.status==='rejected').length};
+
+  if(loading) return <Spinner text="Loading relationships..."/>;
+
+  return <div>
+    {/* Action Bar */}
+    <Card className="p-4 mb-6">
+      <div className="flex flex-wrap items-center gap-4">
+        <button onClick={runInference} disabled={inferring} className="inline-flex items-center px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 disabled:opacity-50 text-sm font-medium">
+          {inferring?<><svg className="spinner w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"/><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg>Inferring...</>:'Run Inference'}
+        </button>
+        <div className="flex items-center gap-2">
+          <button onClick={bulkApprove} className="inline-flex items-center px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 text-sm font-medium text-gray-700">Bulk Approve</button>
+          <span className="text-xs text-gray-500">confidence &ge;</span>
+          <input type="number" value={minConf} onChange={e=>setMinConf(+e.target.value)} step={0.05} min={0.5} max={1} className="w-16 px-2 py-1 border rounded text-sm"/>
+        </div>
+      </div>
+    </Card>
+
+    {/* Filter Tabs */}
+    <div className="border-b border-gray-200 mb-6">
+      <div className="flex space-x-6">
+        {['all','proposed','approved','rejected'].map(f=>
+          <button key={f} onClick={()=>setFilter(f)} className={`pb-3 text-sm font-medium border-b-2 transition-colors ${filter===f?'border-indigo-600 text-indigo-600':'border-transparent text-gray-500 hover:text-gray-700'}`}>
+            {f.charAt(0).toUpperCase()+f.slice(1)} <span className="ml-1 bg-gray-100 text-gray-600 px-2 py-0.5 rounded-full text-xs">{counts[f]}</span>
+          </button>
+        )}
+      </div>
+    </div>
+
+    {/* Proposal Cards */}
+    {filtered.length===0 ? <EmptyState title="No proposals" desc={filter!=='all'?'Try a different filter':'Run inference to discover relationships'}/> :
+    <div className="space-y-4">
+      {filtered.map(p=>{
+        const evidence = typeof p.evidence==='string'?JSON.parse(p.evidence):p.evidence||{};
+        const conf = p.confidence||0;
+        const confColor = conf>=0.8?'bg-green-500':conf>=0.5?'bg-yellow-500':'bg-red-500';
+        return <Card key={p.proposal_id} className="p-5">
+          <div className="flex items-start justify-between">
+            <div className="flex-1">
+              <div className="flex items-center gap-2 mb-2">
+                <span className="font-mono text-sm font-medium text-gray-900">{(p.child_table||'').split('.').pop()}.{p.child_column}</span>
+                <span className="text-gray-400">{Icons.arrow}</span>
+                <span className="font-mono text-sm font-medium text-gray-900">{(p.parent_table||'').split('.').pop()}.{p.parent_column}</span>
+                {p.cardinality && <Badge color="indigo">{p.cardinality}</Badge>}
+                <StatusBadge status={p.status}/>
+              </div>
+              {/* Confidence Bar */}
+              <div className="flex items-center gap-3 mb-3">
+                <span className="text-xs text-gray-500 w-20">Confidence</span>
+                <div className="flex-1 h-2 bg-gray-100 rounded-full max-w-xs">
+                  <div className={`h-2 rounded-full ${confColor}`} style={{width:`${conf*100}%`}}/>
+                </div>
+                <span className="text-sm font-medium text-gray-700">{(conf*100).toFixed(0)}%</span>
+              </div>
+              {/* Evidence */}
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                {[['Inclusion', evidence.inclusion_ratio||p.inclusion_ratio],['Uniqueness', evidence.parent_uniqueness||p.parent_uniqueness],['Name Score', evidence.name_score||p.name_score],['Matched', evidence.matched_rows||p.matched_rows]].map(([l,v])=>
+                  <div key={l}><span className="text-xs text-gray-500 block">{l}</span><span className="text-sm font-medium">{typeof v==='number'?(v<10?v.toFixed(2):v.toLocaleString()):'—'}</span></div>
+                )}
+              </div>
+            </div>
+            {p.status==='proposed' && <div className="flex gap-2 ml-4">
+              <button onClick={()=>decide(p.proposal_id,'approved')} className="inline-flex items-center px-3 py-1.5 bg-green-600 text-white rounded-lg hover:bg-green-700 text-sm">{Icons.check}<span className="ml-1">Approve</span></button>
+              <button onClick={()=>decide(p.proposal_id,'rejected')} className="inline-flex items-center px-3 py-1.5 bg-red-600 text-white rounded-lg hover:bg-red-700 text-sm">{Icons.x}<span className="ml-1">Reject</span></button>
+            </div>}
+          </div>
+        </Card>;
+      })}
+    </div>}
+  </div>;
+}
+
+/* ════════════════════════════════════════════
+   ENTITIES PAGE
+   ════════════════════════════════════════════ */
+function EntitiesPage() {
+  const [entities, setEntities] = useState([]);
+  const [loading, setLoading] = useState(true);
+  useEffect(()=>{api.get('/api/registry/entities').then(d=>setEntities(d.entities||[])).catch(()=>{}).finally(()=>setLoading(false));},[]);
+
+  if(loading) return <Spinner text="Loading entities..."/>;
+  if(!entities.length) return <EmptyState title="No entities" desc="Upload datasets and approve relationships first"/>;
+
+  return <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+    {entities.map(ent=><Card key={ent.entity_id} className="overflow-hidden">
+      <div className="px-5 py-4 border-b bg-gray-50 flex items-center justify-between">
+        <div>
+          <h3 className="text-lg font-semibold text-gray-900">{ent.entity_name}</h3>
+          <p className="text-xs font-mono text-gray-500 mt-0.5">{ent.physical_table}</p>
+        </div>
+        <Badge color="purple">{ent.entity_name}</Badge>
+      </div>
+      <div className="px-5 py-3 border-b">
+        <div className="grid grid-cols-2 gap-4 text-sm">
+          <div><span className="text-gray-500">ID Column:</span> <span className="font-mono font-medium">{ent.id_column}</span></div>
+          <div><span className="text-gray-500">Timestamp:</span> <span className="font-mono font-medium">{ent.timestamp_column||'—'}</span></div>
+        </div>
+      </div>
+      {/* Fields */}
+      <div className="px-5 py-3">
+        <h4 className="text-xs font-medium text-gray-500 uppercase mb-2">Fields ({(ent.fields||[]).length})</h4>
+        <div className="max-h-48 overflow-auto">
+          <table className="w-full text-xs">
+            <thead><tr className="border-b">{['Name','Type','Semantic','PII'].map(h=><th key={h} className="py-1 px-2 text-left text-gray-500">{h}</th>)}</tr></thead>
+            <tbody>{(ent.fields||[]).map(f=><tr key={f.field_id} className="border-b border-gray-50">
+              <td className="py-1 px-2 font-mono">{f.logical_name}</td>
+              <td className="py-1 px-2 text-gray-600">{f.data_type}</td>
+              <td className="py-1 px-2">{f.semantic_type?<Badge color="blue">{f.semantic_type}</Badge>:'—'}</td>
+              <td className="py-1 px-2">{f.pii_tier!=='none'?<Badge color="red">{f.pii_tier}</Badge>:'—'}</td>
+            </tr>)}</tbody>
+          </table>
+        </div>
+      </div>
+      {/* Relationships */}
+      {(ent.relationships||[]).length>0 && <div className="px-5 py-3 border-t bg-gray-50">
+        <h4 className="text-xs font-medium text-gray-500 uppercase mb-2">Relationships</h4>
+        {ent.relationships.map(r=><div key={r.rel_id} className="flex items-center gap-2 text-sm mb-1">
+          {Icons.arrow}<span className="font-medium">{r.name||'—'}</span>
+          <Badge color="indigo">{r.cardinality}</Badge>
+          <span className="text-xs text-gray-400 font-mono ml-auto truncate max-w-xs">{r.join_clause}</span>
+        </div>)}
+      </div>}
+    </Card>)}
+  </div>;
+}
+
+/* ════════════════════════════════════════════
+   CONDITION BUILDER (Recursive)
+   ════════════════════════════════════════════ */
+const OPERATORS = ['eq','neq','gt','gte','lt','lte','in','not_in','is_null','is_not_null','contains','not_contains','between'];
+const AGG_OPS = ['eq','neq','gt','gte','lt','lte','between'];
+const AGG_FUNCS = ['count','sum','avg','min','max','count_distinct'];
+const OP_LABELS = {eq:'=',neq:'!=',gt:'>',gte:'>=',lt:'<',lte:'<=',in:'in',not_in:'not in',is_null:'is null',is_not_null:'is not null',contains:'contains',not_contains:'not contains',between:'between'};
+
+function ConditionBuilder({value, onChange, entities, depth=0}) {
+  const type = value?.type || 'field';
+  const setField = (k,v)=>onChange({...value,[k]:v});
+  const entList = entities.map(e=>e.entity_name);
+  const getFields = (eName)=>(entities.find(e=>e.entity_name===eName)?.fields||[]).map(f=>f.logical_name);
+  const borderColor = type==='and'?'border-indigo-400':type==='or'?'border-amber-400':type==='not'?'border-red-400':'border-gray-200';
+
+  return <div className={`${depth>0?'border-l-4 pl-4 ml-2':''} ${depth>0?borderColor:''} space-y-3`}>
+    {/* Type Selector */}
+    <div className="flex items-center gap-2">
+      <select value={type} onChange={e=>{
+        const t=e.target.value;
+        if(t==='field') onChange({type:'field',entity:entList[0]||'',field:'',operator:'eq',value:''});
+        else if(t==='aggregate') onChange({type:'aggregate',entity:entList[0]||'',function:'count',field:null,operator:'gte',value:1});
+        else if(t==='event') onChange({type:'event',event_name:'',performed:true,min_count:1});
+        else if(t==='and') onChange({type:'and',conditions:[{type:'field',entity:entList[0]||'',field:'',operator:'eq',value:''}]});
+        else if(t==='or') onChange({type:'or',conditions:[{type:'field',entity:entList[0]||'',field:'',operator:'eq',value:''}]});
+        else if(t==='not') onChange({type:'not',condition:{type:'field',entity:entList[0]||'',field:'',operator:'eq',value:''}});
+      }} className="px-3 py-1.5 border rounded-lg text-sm bg-white font-medium">
+        <option value="field">Field</option><option value="aggregate">Aggregate</option><option value="event">Event</option>
+        <option value="and">AND Group</option><option value="or">OR Group</option><option value="not">NOT</option>
+      </select>
+      {depth>0 && type==='and' && <Badge color="indigo">ALL must match</Badge>}
+      {depth>0 && type==='or' && <Badge color="yellow">ANY must match</Badge>}
+      {depth>0 && type==='not' && <Badge color="red">Must NOT match</Badge>}
+    </div>
+
+    {/* Field Condition */}
+    {type==='field' && <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
+      <select value={value.entity||''} onChange={e=>setField('entity',e.target.value)} className="px-2 py-1.5 border rounded text-sm">
+        {entList.map(n=><option key={n}>{n}</option>)}
+      </select>
+      <select value={value.field||''} onChange={e=>setField('field',e.target.value)} className="px-2 py-1.5 border rounded text-sm">
+        <option value="">Select field...</option>
+        {getFields(value.entity).map(f=><option key={f}>{f}</option>)}
+      </select>
+      <select value={value.operator||'eq'} onChange={e=>setField('operator',e.target.value)} className="px-2 py-1.5 border rounded text-sm">
+        {OPERATORS.map(o=><option key={o} value={o}>{OP_LABELS[o]}</option>)}
+      </select>
+      {!['is_null','is_not_null'].includes(value.operator) &&
+        (value.operator==='between' ?
+          <div className="flex gap-1">
+            <input placeholder="from" value={value.value??''} onChange={e=>setField('value',smartParse(e.target.value))} className="w-1/2 px-2 py-1.5 border rounded text-sm"/>
+            <input placeholder="to" value={value.value_end??''} onChange={e=>setField('value_end',smartParse(e.target.value))} className="w-1/2 px-2 py-1.5 border rounded text-sm"/>
+          </div> :
+          value.operator==='in'||value.operator==='not_in' ?
+          <input placeholder="val1, val2, ..." value={Array.isArray(value.value)?value.value.join(', '):value.value??''} onChange={e=>setField('value',e.target.value.split(',').map(s=>smartParse(s.trim())))} className="px-2 py-1.5 border rounded text-sm"/> :
+          <input placeholder="value" value={value.value??''} onChange={e=>setField('value',smartParse(e.target.value))} className="px-2 py-1.5 border rounded text-sm"/>
+        )
+      }
+    </div>}
+
+    {/* Aggregate Condition */}
+    {type==='aggregate' && <div className="space-y-2">
+      <div className="grid grid-cols-2 md:grid-cols-5 gap-2">
+        <select value={value.entity||''} onChange={e=>setField('entity',e.target.value)} className="px-2 py-1.5 border rounded text-sm">
+          {entList.map(n=><option key={n}>{n}</option>)}
+        </select>
+        <select value={value.function||'count'} onChange={e=>setField('function',e.target.value)} className="px-2 py-1.5 border rounded text-sm">
+          {AGG_FUNCS.map(f=><option key={f}>{f}</option>)}
+        </select>
+        {value.function!=='count' && <select value={value.field||''} onChange={e=>setField('field',e.target.value)} className="px-2 py-1.5 border rounded text-sm">
+          <option value="">Select field...</option>
+          {getFields(value.entity).map(f=><option key={f}>{f}</option>)}
+        </select>}
+        <select value={value.operator||'gte'} onChange={e=>setField('operator',e.target.value)} className="px-2 py-1.5 border rounded text-sm">
+          {AGG_OPS.map(o=><option key={o} value={o}>{OP_LABELS[o]}</option>)}
+        </select>
+        <input type="number" placeholder="threshold" value={value.value??''} onChange={e=>setField('value',+e.target.value)} className="px-2 py-1.5 border rounded text-sm"/>
+      </div>
+      {/* Optional filter */}
+      <div className="flex items-center gap-2">
+        <label className="text-xs text-gray-500"><input type="checkbox" className="mr-1" checked={!!value.filter} onChange={e=>{
+          if(e.target.checked) setField('filter',{type:'field',entity:value.entity||entList[0],field:'',operator:'eq',value:''});
+          else {const v={...value};delete v.filter;onChange(v);}
+        }}/>Filter rows</label>
+        <label className="text-xs text-gray-500"><input type="checkbox" className="mr-1" checked={!!value.time_window} onChange={e=>{
+          if(e.target.checked) setField('time_window',{field:'',last_n_days:30});
+          else {const v={...value};delete v.time_window;onChange(v);}
+        }}/>Time window</label>
+      </div>
+      {value.filter && <div className="ml-4 p-2 bg-gray-50 rounded border"><span className="text-xs text-gray-500 block mb-1">Filter:</span>
+        <ConditionBuilder value={value.filter} onChange={f=>setField('filter',f)} entities={entities} depth={depth+1}/>
+      </div>}
+      {value.time_window && <div className="ml-4 flex items-center gap-2">
+        <span className="text-xs text-gray-500">Last</span>
+        <input type="number" value={value.time_window.last_n_days||30} onChange={e=>setField('time_window',{...value.time_window,last_n_days:+e.target.value})} className="w-20 px-2 py-1 border rounded text-sm"/>
+        <span className="text-xs text-gray-500">days, field:</span>
+        <input placeholder="timestamp field" value={value.time_window.field||''} onChange={e=>setField('time_window',{...value.time_window,field:e.target.value})} className="w-40 px-2 py-1 border rounded text-sm"/>
+      </div>}
+    </div>}
+
+    {/* Event Condition */}
+    {type==='event' && <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
+      <input placeholder="Event name" value={value.event_name||''} onChange={e=>setField('event_name',e.target.value)} className="px-2 py-1.5 border rounded text-sm"/>
+      <select value={value.performed===false?'false':'true'} onChange={e=>setField('performed',e.target.value==='true')} className="px-2 py-1.5 border rounded text-sm">
+        <option value="true">Performed</option><option value="false">Not performed</option>
+      </select>
+      <input type="number" placeholder="Min count" value={value.min_count??1} onChange={e=>setField('min_count',+e.target.value)} className="px-2 py-1.5 border rounded text-sm" min={0}/>
+    </div>}
+
+    {/* AND/OR Group */}
+    {(type==='and'||type==='or') && <div className="space-y-3">
+      {(value.conditions||[]).map((c,i)=><div key={i} className="flex items-start gap-2">
+        <div className="flex-1">
+          <ConditionBuilder value={c} onChange={nc=>{const cs=[...value.conditions];cs[i]=nc;setField('conditions',cs);}} entities={entities} depth={depth+1}/>
+        </div>
+        {value.conditions.length>1 && <button onClick={()=>{const cs=value.conditions.filter((_,j)=>j!==i);setField('conditions',cs);}} className="mt-1 text-red-400 hover:text-red-600">{Icons.x}</button>}
+      </div>)}
+      <button onClick={()=>setField('conditions',[...(value.conditions||[]),{type:'field',entity:entList[0]||'',field:'',operator:'eq',value:''}])} className="inline-flex items-center text-sm text-indigo-600 hover:text-indigo-800">
+        {Icons.plus}<span className="ml-1">Add condition</span>
+      </button>
+    </div>}
+
+    {/* NOT */}
+    {type==='not' && <div>
+      <ConditionBuilder value={value.condition||{type:'field',entity:entList[0]||'',field:'',operator:'eq',value:''}} onChange={c=>setField('condition',c)} entities={entities} depth={depth+1}/>
+    </div>}
+  </div>;
+}
+
+function smartParse(v) {
+  if(v===''||v===null||v===undefined) return '';
+  if(v==='true') return true;
+  if(v==='false') return false;
+  const n = Number(v);
+  if(!isNaN(n) && v.trim()!=='') return n;
+  return v;
+}
+
+/* ════════════════════════════════════════════
+   SEGMENTS PAGE
+   ════════════════════════════════════════════ */
+function SegmentsPage() {
+  const toast = useToast();
+  const [entities, setEntities] = useState([]);
+  const [segments, setSegments] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [name, setName] = useState('');
+  const [desc, setDesc] = useState('');
+  const [baseEntity, setBaseEntity] = useState('Customer');
+  const [condition, setCondition] = useState({type:'field',entity:'Customer',field:'',operator:'eq',value:''});
+  const [preview, setPreview] = useState(null);
+  const [previewing, setPreviewing] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [sqlModal, setSqlModal] = useState(null);
+  const [membersModal, setMembersModal] = useState(null);
+  const [promoteModal, setPromoteModal] = useState(null);
+
+  const loadAll = useCallback(()=>{
+    Promise.all([api.get('/api/registry/entities'),api.get('/api/segments')])
+      .then(([e,s])=>{setEntities(e.entities||[]);setSegments(s.items||[]);})
+      .catch(()=>{}).finally(()=>setLoading(false));
+  },[]);
+  useEffect(loadAll,[loadAll]);
+
+  const doPreview = async()=>{
+    setPreviewing(true); setPreview(null);
+    try{const r=await api.post('/api/segments/preview',{base_entity:baseEntity,condition});setPreview(r);}
+    catch(e){toast(e.detail||'Preview failed','error');}
+    setPreviewing(false);
+  };
+
+  const doSave = async()=>{
+    if(!name.trim()){toast('Segment name is required','error');return;}
+    setSaving(true);
+    try{await api.post('/api/segments',{name,description:desc,base_entity:baseEntity,condition});toast('Segment saved','success');setName('');loadAll();}
+    catch(e){toast(e.detail||'Save failed','error');}
+    setSaving(false);
+  };
+
+  const doMaterialize = async(sid)=>{
+    try{const r=await api.post(`/api/segments/${sid}/materialize`);toast(`Materialized: ${r.count} members in ${r.execution_ms}ms`,'success');loadAll();}
+    catch(e){toast(e.detail||'Materialize failed','error');}
+  };
+
+  const viewSql = async(sid)=>{
+    try{const r=await api.get(`/api/segments/${sid}/sql`);setSqlModal(r.sql);}
+    catch(e){toast(e.detail||'Failed to get SQL','error');}
+  };
+
+  const viewMembers = async(sid)=>{
+    try{const r=await api.get(`/api/segments/${sid}/members?limit=50`);setMembersModal(r.members||[]);}
+    catch(e){toast(e.detail||'Failed to get members','error');}
+  };
+
+  const doPromote = async(sid, sname)=>{
+    try{await api.post('/api/golden-queries',{segment_id:sid,name:sname||'Golden Query'});toast('Promoted to golden query','success');setPromoteModal(null);}
+    catch(e){toast(e.detail||'Promotion failed','error');}
+  };
+
+  if(loading) return <Spinner text="Loading..."/>;
+
+  return <div>
+    {/* Builder */}
+    <Card className="p-6 mb-6">
+      <h3 className="text-lg font-semibold text-gray-900 mb-4">Segment Builder</h3>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+        <input placeholder="Segment name *" value={name} onChange={e=>setName(e.target.value)} className="px-3 py-2 border rounded-lg text-sm"/>
+        <input placeholder="Description (optional)" value={desc} onChange={e=>setDesc(e.target.value)} className="px-3 py-2 border rounded-lg text-sm"/>
+        <select value={baseEntity} onChange={e=>{setBaseEntity(e.target.value);setCondition({...condition,entity:e.target.value});}} className="px-3 py-2 border rounded-lg text-sm">
+          {entities.map(e=><option key={e.entity_name}>{e.entity_name}</option>)}
+        </select>
+      </div>
+
+      <div className="border rounded-lg p-4 mb-4 bg-gray-50">
+        <h4 className="text-sm font-medium text-gray-700 mb-3">Condition</h4>
+        <ConditionBuilder value={condition} onChange={setCondition} entities={entities}/>
+      </div>
+
+      <div className="flex items-center gap-3">
+        <button onClick={doPreview} disabled={previewing} className="inline-flex items-center px-4 py-2 bg-white border border-gray-300 rounded-lg hover:bg-gray-50 text-sm font-medium disabled:opacity-50">
+          {previewing?<><svg className="spinner w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"/><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg>Previewing...</>:<>{Icons.eye}<span className="ml-2">Preview</span></>}
+        </button>
+        <button onClick={doSave} disabled={saving} className="inline-flex items-center px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 text-sm font-medium disabled:opacity-50">Save Segment</button>
+      </div>
+
+      {/* Preview Result */}
+      {preview && <div className="mt-4 p-4 bg-indigo-50 border border-indigo-200 rounded-lg">
+        <div className="flex items-center gap-6 mb-3">
+          <div><span className="text-xs text-gray-500">Members</span><p className="text-2xl font-bold text-indigo-700">{(preview.count||0).toLocaleString()}</p></div>
+          <div><span className="text-xs text-gray-500">Execution</span><p className="text-lg font-semibold text-gray-700">{preview.execution_ms}ms</p></div>
+        </div>
+        {preview.sample_ids?.length>0 && <div className="mb-3"><span className="text-xs text-gray-500">Sample IDs:</span><div className="flex flex-wrap gap-1 mt-1">{preview.sample_ids.slice(0,10).map(id=><span key={id} className="px-2 py-0.5 bg-white rounded text-xs font-mono border">{id}</span>)}</div></div>}
+        {preview.sql && <details className="mt-2"><summary className="text-xs text-indigo-600 cursor-pointer font-medium">View SQL</summary><pre className="mt-2 bg-gray-900 text-green-400 p-3 rounded-lg text-xs overflow-auto"><code>{preview.sql}</code></pre></details>}
+      </div>}
+    </Card>
+
+    {/* Saved Segments */}
+    <Card>
+      <div className="px-6 py-4 border-b"><h3 className="text-lg font-semibold text-gray-900">Saved Segments ({segments.length})</h3></div>
+      {segments.length===0 ? <div className="p-6"><EmptyState title="No segments" desc="Build and save a segment above"/></div> :
+      <table className="w-full">
+        <thead><tr className="border-b bg-gray-50">
+          {['Name','Entity','Status','Members','Created','Actions'].map(h=><th key={h} className="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase">{h}</th>)}
+        </tr></thead>
+        <tbody className="divide-y">
+          {segments.map(s=><tr key={s.segment_id} className="hover:bg-gray-50">
+            <td className="px-4 py-3 text-sm font-medium text-gray-900">{s.name}</td>
+            <td className="px-4 py-3 text-sm"><Badge color="purple">{s.base_entity}</Badge></td>
+            <td className="px-4 py-3"><StatusBadge status={s.status}/></td>
+            <td className="px-4 py-3 text-sm font-medium">{s.member_count!=null?s.member_count.toLocaleString():'—'}</td>
+            <td className="px-4 py-3 text-sm text-gray-500">{(s.created_at||'').split('T')[0]||(s.created_at||'').split(' ')[0]}</td>
+            <td className="px-4 py-3">
+              <div className="flex gap-1">
+                <button onClick={()=>doMaterialize(s.segment_id)} className="p-1.5 text-indigo-600 hover:bg-indigo-50 rounded" title="Materialize">{Icons.play}</button>
+                <button onClick={()=>viewSql(s.segment_id)} className="p-1.5 text-gray-500 hover:bg-gray-100 rounded" title="View SQL">{Icons.code}</button>
+                {s.status==='active' && <button onClick={()=>viewMembers(s.segment_id)} className="p-1.5 text-gray-500 hover:bg-gray-100 rounded" title="View Members">{Icons.eye}</button>}
+                {s.status==='active' && <button onClick={()=>setPromoteModal(s)} className="p-1.5 text-yellow-600 hover:bg-yellow-50 rounded" title="Promote to Golden">{Icons.golden}</button>}
+              </div>
+            </td>
+          </tr>)}
+        </tbody>
+      </table>}
+    </Card>
+
+    {/* SQL Modal */}
+    <Modal open={!!sqlModal} onClose={()=>setSqlModal(null)} title="Compiled SQL" wide>
+      <pre className="bg-gray-900 text-green-400 p-4 rounded-lg text-sm overflow-auto"><code>{sqlModal}</code></pre>
+    </Modal>
+
+    {/* Members Modal */}
+    <Modal open={!!membersModal} onClose={()=>setMembersModal(null)} title="Segment Members (first 50)">
+      {membersModal && <div className="max-h-96 overflow-auto">
+        <table className="w-full text-sm"><thead><tr className="border-b"><th className="py-2 px-3 text-left text-gray-500">#</th><th className="py-2 px-3 text-left text-gray-500">Member ID</th></tr></thead>
+        <tbody>{membersModal.map((m,i)=><tr key={i} className="border-b border-gray-50"><td className="py-1.5 px-3 text-gray-400">{i+1}</td><td className="py-1.5 px-3 font-mono text-xs">{m}</td></tr>)}</tbody></table>
+      </div>}
+    </Modal>
+
+    {/* Promote Modal */}
+    <Modal open={!!promoteModal} onClose={()=>setPromoteModal(null)} title="Promote to Golden Query">
+      {promoteModal && <div>
+        <p className="text-sm text-gray-600 mb-4">Promote <strong>{promoteModal.name}</strong> ({promoteModal.member_count} members) as a golden query?</p>
+        <div className="flex gap-3 justify-end">
+          <button onClick={()=>setPromoteModal(null)} className="px-4 py-2 border rounded-lg text-sm">Cancel</button>
+          <button onClick={()=>doPromote(promoteModal.segment_id,promoteModal.name)} className="px-4 py-2 bg-yellow-500 text-white rounded-lg hover:bg-yellow-600 text-sm font-medium">Promote</button>
+        </div>
+      </div>}
+    </Modal>
+  </div>;
+}
+
+/* ════════════════════════════════════════════
+   GOLDEN QUERIES PAGE
+   ════════════════════════════════════════════ */
+function GoldenQueriesPage() {
+  const toast = useToast();
+  const [items, setItems] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [deleting, setDeleting] = useState(null);
+
+  const load = useCallback(()=>{
+    api.get('/api/golden-queries').then(d=>setItems(d.items||[])).catch(()=>{}).finally(()=>setLoading(false));
+  },[]);
+  useEffect(load,[load]);
+
+  const doDelete = async(id)=>{
+    try{await api.del(`/api/golden-queries/${id}`);toast('Golden query deleted','success');setDeleting(null);load();}
+    catch(e){toast(e.detail||'Delete failed','error');}
+  };
+
+  if(loading) return <Spinner text="Loading golden queries..."/>;
+  if(!items.length) return <EmptyState title="No golden queries" desc="Promote materialized segments from the Segments page"/>;
+
+  return <div className="space-y-4">
+    {items.map(gq=><Card key={gq.golden_id} className="p-5">
+      <div className="flex items-start justify-between">
+        <div>
+          <div className="flex items-center gap-2 mb-1">
+            <span className="text-yellow-500">{Icons.golden}</span>
+            <h3 className="text-lg font-semibold text-gray-900">{gq.name}</h3>
+            <Badge color="purple">{gq.base_entity}</Badge>
+          </div>
+          {gq.description && <p className="text-sm text-gray-500 mb-2">{gq.description}</p>}
+          <div className="flex items-center gap-4 text-sm">
+            <span className="text-gray-500">Members: <span className="font-medium text-gray-900">{(gq.member_count||0).toLocaleString()}</span></span>
+            <span className="text-gray-500">Created: {(gq.created_at||'').split('T')[0]||(gq.created_at||'').split(' ')[0]}</span>
+          </div>
+          <details className="mt-3"><summary className="text-xs text-indigo-600 cursor-pointer font-medium">View condition</summary>
+            <pre className="mt-2 bg-gray-900 text-green-400 p-3 rounded text-xs overflow-auto"><code>{JSON.stringify(gq.condition_ast,null,2)}</code></pre>
+          </details>
+        </div>
+        <button onClick={()=>setDeleting(gq)} className="p-2 text-red-400 hover:text-red-600 hover:bg-red-50 rounded">{Icons.trash}</button>
+      </div>
+    </Card>)}
+
+    <Modal open={!!deleting} onClose={()=>setDeleting(null)} title="Delete Golden Query">
+      {deleting && <div>
+        <p className="text-sm text-gray-600 mb-4">Delete <strong>{deleting.name}</strong>? This cannot be undone.</p>
+        <div className="flex gap-3 justify-end">
+          <button onClick={()=>setDeleting(null)} className="px-4 py-2 border rounded-lg text-sm">Cancel</button>
+          <button onClick={()=>doDelete(deleting.golden_id)} className="px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 text-sm font-medium">Delete</button>
+        </div>
+      </div>}
+    </Modal>
+  </div>;
+}
+
+/* ════════════════════════════════════════════
+   AI SUGGEST PAGE
+   ════════════════════════════════════════════ */
+function AISuggestPage() {
+  const toast = useToast();
+  const [goal, setGoal] = useState('');
+  const [result, setResult] = useState(null);
+  const [loading, setLoading] = useState(false);
+  const [saving, setSaving] = useState(false);
+
+  const suggest = async()=>{
+    if(!goal.trim()) return;
+    setLoading(true); setResult(null);
+    try{const r=await api.post('/api/segments/suggest',{goal});setResult(r);}
+    catch(e){
+      if(e.status===503) setResult({status:'unavailable',error:'LLM is not enabled. Set LLM_ENABLED=true and ANTHROPIC_API_KEY in your environment.'});
+      else setResult({status:'error',error:e.detail||'Suggestion failed'});
+    }
+    setLoading(false);
+  };
+
+  const saveSegment = async()=>{
+    if(!result?.condition) return;
+    setSaving(true);
+    try{await api.post('/api/segments',{name:`AI: ${goal.slice(0,50)}`,description:result.explanation||goal,base_entity:result.base_entity||'Customer',condition:result.condition});toast('Segment saved','success');}
+    catch(e){toast(e.detail||'Save failed','error');}
+    setSaving(false);
+  };
+
+  return <div>
+    <Card className="p-6 mb-6">
+      <div className="flex items-center gap-2 mb-4">
+        <span className="text-indigo-500">{Icons.sparkle}</span>
+        <h3 className="text-lg font-semibold text-gray-900">AI Segment Suggestion</h3>
+      </div>
+      <p className="text-sm text-gray-500 mb-4">Describe the audience you want to target in natural language. The AI will generate a segment condition for you.</p>
+      <textarea value={goal} onChange={e=>setGoal(e.target.value)} placeholder="e.g., Find customers who spent more than $5000 and placed at least 3 orders in the last 90 days" rows={3} className="w-full px-3 py-2 border rounded-lg text-sm mb-4 resize-none"/>
+      <button onClick={suggest} disabled={loading||!goal.trim()} className="inline-flex items-center px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 disabled:opacity-50 text-sm font-medium">
+        {loading?<><svg className="spinner w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"/><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg>Thinking...</>:<>{Icons.sparkle}<span className="ml-2">Suggest Segment</span></>}
+      </button>
+    </Card>
+
+    {result && <Card className="p-6">
+      {result.status==='success' && <>
+        <div className="bg-green-50 border border-green-200 rounded-lg p-4 mb-4">
+          <h4 className="text-sm font-medium text-green-800 mb-1">Suggestion ready</h4>
+          <p className="text-sm text-green-700">{result.explanation}</p>
+        </div>
+        <div className="grid grid-cols-2 gap-4 mb-4">
+          <div><span className="text-xs text-gray-500">Base Entity</span><p className="text-lg font-bold">{result.base_entity}</p></div>
+          <div><span className="text-xs text-gray-500">Preview Count</span><p className="text-lg font-bold text-indigo-700">{(result.preview_count||result.preview?.count||0).toLocaleString()}</p></div>
+        </div>
+        <details open className="mb-4"><summary className="text-sm font-medium text-gray-700 cursor-pointer">Generated Condition</summary>
+          <pre className="mt-2 bg-gray-900 text-green-400 p-3 rounded-lg text-xs overflow-auto"><code>{JSON.stringify(result.condition,null,2)}</code></pre>
+        </details>
+        <button onClick={saveSegment} disabled={saving} className="inline-flex items-center px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 text-sm font-medium disabled:opacity-50">
+          {saving?'Saving...':'Save as Segment'}
+        </button>
+      </>}
+      {(result.status==='validation_error'||result.status==='compilation_error') && <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4">
+        <h4 className="text-sm font-medium text-yellow-800 mb-1">Suggestion needs adjustment</h4>
+        <p className="text-sm text-yellow-700 mb-2">{result.error||'The AI generated a condition that could not be validated.'}</p>
+        {result.raw_condition && <pre className="bg-gray-900 text-yellow-300 p-3 rounded text-xs overflow-auto"><code>{JSON.stringify(result.raw_condition,null,2)}</code></pre>}
+      </div>}
+      {(result.status==='unavailable'||result.status==='error') && <div className="bg-red-50 border border-red-200 rounded-lg p-4">
+        <h4 className="text-sm font-medium text-red-800 mb-1">{result.status==='unavailable'?'LLM Not Available':'Error'}</h4>
+        <p className="text-sm text-red-700">{result.error}</p>
+      </div>}
+    </Card>}
+  </div>;
+}
+
+/* ════════════════════════════════════════════
+   DIAGNOSTICS PAGE
+   ════════════════════════════════════════════ */
+function DiagnosticsPage() {
+  const [data, setData] = useState(null);
+  useEffect(()=>{api.get('/api/diagnostics').then(setData).catch(()=>{});},[]);
+  if(!data) return <Spinner text="Loading diagnostics..."/>;
+
+  const Section = ({title,items})=><Card className="p-5">
+    <h3 className="text-sm font-medium text-gray-500 uppercase tracking-wider mb-4">{title}</h3>
+    <dl className="space-y-3">{items.map(([k,v])=><div key={k} className="flex justify-between">
+      <dt className="text-sm text-gray-600">{k}</dt>
+      <dd className="text-sm font-medium text-gray-900">{typeof v==='boolean'?(v?'Yes':'No'):String(v)}</dd>
+    </div>)}</dl>
+  </Card>;
+
+  const ec = data.entity_cache||{};
+  const par = data.parallelism||{};
+  const set = data.settings||{};
+
+  return <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <Section title="Entity Cache" items={[['Version',ec.version],['Cached Version',ec.cached_version],['Cache Warm',ec.is_warm],['Entity Count',ec.entity_count]]}/>
+    <Section title="Parallelism" items={[['Profiler Workers',par.profiler_workers],['Inference Workers',par.inference_workers],['LLM Workers',par.llm_workers]]}/>
+    <Section title="Settings" items={[['LLM Enabled',set.llm_enabled],['Inclusion Threshold',set.inclusion_threshold],['Uniqueness Threshold',set.uniqueness_threshold],['Name Score Threshold',set.name_score_threshold]]}/>
+  </div>;
+}
+
+/* ════════════════════════════════════════════
+   APP SHELL (Sidebar + Router)
+   ════════════════════════════════════════════ */
+const PAGES = [
+  {id:'dashboard',label:'Dashboard',icon:'dashboard'},
+  {id:'datasets',label:'Datasets',icon:'dataset'},
+  {id:'relationships',label:'Relationships',icon:'link'},
+  {id:'entities',label:'Entities',icon:'entity'},
+  {id:'segments',label:'Segments',icon:'segment'},
+  {id:'golden',label:'Golden Queries',icon:'golden'},
+  {id:'suggest',label:'AI Suggest',icon:'sparkle'},
+  {id:'diagnostics',label:'Diagnostics',icon:'settings'},
+];
+
+function App() {
+  const [page, setPage] = useState('dashboard');
+  const [health, setHealth] = useState(null);
+
+  useEffect(()=>{
+    const check=()=>fetch('/health').then(r=>r.json()).then(d=>setHealth(d.status)).catch(()=>setHealth('error'));
+    check(); const iv=setInterval(check,15000); return ()=>clearInterval(iv);
+  },[]);
+
+  const PageComponent = {dashboard:DashboardPage,datasets:DatasetsPage,relationships:RelationshipsPage,entities:EntitiesPage,segments:SegmentsPage,golden:GoldenQueriesPage,suggest:AISuggestPage,diagnostics:DiagnosticsPage}[page]||DashboardPage;
+  const pageTitle = PAGES.find(p=>p.id===page)?.label||'Dashboard';
+
+  return <ToastProvider>
+    <div className="flex h-screen overflow-hidden">
+      {/* Sidebar */}
+      <div className="w-64 bg-slate-900 flex flex-col flex-shrink-0">
+        <div className="px-5 py-5 border-b border-slate-800">
+          <h1 className="text-lg font-bold text-white tracking-tight">Pi Segmentation</h1>
+          <p className="text-xs text-slate-400 mt-0.5">Customer Intelligence Engine</p>
+        </div>
+        <nav className="flex-1 px-3 py-4 space-y-1 overflow-auto">
+          {PAGES.map(p=><button key={p.id} onClick={()=>setPage(p.id)} className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${page===p.id?'bg-indigo-600 text-white':'text-slate-300 hover:bg-slate-800 hover:text-white'}`}>
+            {Icons[p.icon]}{p.label}
+          </button>)}
+        </nav>
+        <div className="px-5 py-4 border-t border-slate-800">
+          <div className="flex items-center gap-2">
+            <div className={`w-2 h-2 rounded-full ${health==='ok'?'bg-green-400':'bg-red-400'}`}/>
+            <span className="text-xs text-slate-400">{health==='ok'?'API Connected':'API Disconnected'}</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Main Content */}
+      <div className="flex-1 overflow-auto">
+        <div className="bg-white border-b px-6 py-4 sticky top-0 z-10">
+          <h2 className="text-xl font-semibold text-gray-900">{pageTitle}</h2>
+        </div>
+        <div className="p-6">
+          <PageComponent/>
+        </div>
+      </div>
+    </div>
+  </ToastProvider>;
+}
+
+/* ════════════════════════════════════════════
+   RENDER
+   ════════════════════════════════════════════ */
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App/>);
+</script>
+</body>
+</html>

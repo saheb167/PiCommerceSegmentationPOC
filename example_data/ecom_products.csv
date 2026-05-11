@@ -1,0 +1,21 @@
+product_sku,product_name,category,base_price,weight_kg,is_active,created_at
+SKU-LAPTOP-001,"MacBook Pro 14""",Electronics,1999.99,2.17,True,2022-03-25
+SKU-LAPTOP-002,Dell XPS 15,Electronics,1499.99,5.59,True,2022-02-17
+SKU-PHONE-001,iPhone 15 Pro,Electronics,1199.99,6.12,True,2022-07-30
+SKU-PHONE-002,Samsung Galaxy S24,Electronics,999.99,1.54,True,2022-10-15
+SKU-HEADPH-001,Sony WH-1000XM5,Electronics,349.99,9.35,True,2022-05-19
+SKU-HEADPH-002,AirPods Pro,Electronics,249.99,3.49,True,2022-01-08
+SKU-WATCH-001,Apple Watch Series 9,Electronics,399.99,4.66,True,2023-09-22
+SKU-TABLET-001,iPad Air,Electronics,599.99,6.53,True,2022-03-02
+SKU-KEYBD-001,Logitech MX Keys,Accessories,99.99,4.11,True,2022-10-21
+SKU-MOUSE-001,Logitech MX Master,Accessories,89.99,5.42,True,2022-06-26
+SKU-MONTR-001,"LG 27"" 4K Monitor",Electronics,449.99,3.99,True,2022-09-07
+SKU-CHAIR-001,Herman Miller Aeron,Furniture,1395.0,8.39,True,2023-11-25
+SKU-DESK-001,Standing Desk Pro,Furniture,699.99,4.95,True,2022-02-27
+SKU-LAMP-001,BenQ ScreenBar,Accessories,109.99,9.78,True,2022-07-23
+SKU-CABLE-001,USB-C Hub 7-in-1,Accessories,49.99,9.01,True,2022-03-13
+SKU-BAG-001,Peak Design Everyday,Accessories,159.99,5.03,True,2022-04-09
+SKU-SPKR-001,Sonos One,Electronics,219.99,0.86,True,2023-12-09
+SKU-WEBCAM-001,Logitech Brio 4K,Electronics,179.99,3.83,True,2022-02-20
+SKU-SSD-001,Samsung T7 2TB,Electronics,179.99,3.6,True,2023-03-13
+SKU-CHARGER-001,Anker 100W GaN,Accessories,69.99,1.09,True,2022-03-29
